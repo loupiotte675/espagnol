@@ -1523,9 +1523,11 @@
   // La ville en cours se prépare en coulisses : la première leçon s'ouvre sans attendre.
   setTimeout(() => chargerVille(villeCourante()).catch(() => {}), 1200);
   // Les voix se rangent dans le téléphone : d'abord le quartier en cours, puis le reste des villes ouvertes.
-  const preparerVoix = () => { const s = prochaineEtape(); SONS.toutPreparer([...(s ? [s.q.id] : []), "commun"], VILLES.filter(villeOuverte).map((v) => v.id)); };
+  // Tout est débloqué, mais on ne remplit pas le téléphone d'un coup (une dizaine de Mo par ville) : seulement la ville en cours et celles où une leçon est faite.
+  const preparerVoix = () => { const s = prochaineEtape(), ici = (Q.find((q) => q.id === D.dernier) || (s && s.q) || Q[0]).ville; SONS.toutPreparer([...(s ? [s.q.id] : []), "commun"], VILLES.filter((v) => v.id === ici || Q.some((q) => q.ville === v.id && q.lecons.some((l) => D.lecons[l.id]))).map((v) => v.id)); };
   setTimeout(preparerVoix, 2500);
   window.addEventListener("online", preparerVoix);
+  window.addEventListener("hashchange", () => setTimeout(preparerVoix, 3000)); // une leçon dans une autre ville : ses sons aussi
 
   // Mise à jour quand on revient sur l'appli un autre jour (vraie date du téléphone).
   let jourAffiche = iso();

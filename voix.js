@@ -52,7 +52,7 @@ window.SONS = (() => {
     enRoute.set(nom, p); const fini = () => enRoute.delete(nom); p.then(fini, fini); return p;
   }
   // Tout télécharger, un paquet après l'autre, les premiers d'abord. Sans réseau : on reprendra plus tard.
-  // villes : seulement celles qui sont ouvertes. Les sons des autres (une trentaine de Mo par ville) attendront qu'on y arrive ; d'ici là, un son demandé arrive par internet.
+  // villes : seulement celles où on apprend. Les sons des autres (une dizaine de Mo par ville) attendront qu'on y arrive ; d'ici là, un son demandé arrive par internet.
   let ordre = [], villes = null, enCours = false;
   async function toutPreparer(dAbord = [], ouvertes = null) {
     await pret; ordre = dAbord; villes = ouvertes; if (enCours) return; enCours = true;
