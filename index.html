@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#4f8ff7">
+  <title>Ciudad Viva</title>
+  <meta name="description" content="Apprendre l'espagnol en explorant une ville, quartier par quartier : leçons courtes, dialogues, missions et révisions.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone-192.png">
+  <link rel="apple-touch-icon" href="icones/icone-180.png">
+  <link rel="preload" href="polices/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="polices/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Navigation principale">
+    <a href="#/" data-tab="ville">
+      <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13M13 10h3M13 14h3M7 12h1M7 16h1"/></svg>
+      <span>Ville</span>
+    </a>
+    <a href="#/revision" data-tab="revision">
+      <svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="15" rx="2"/><path d="M7 3h11a3 3 0 0 1 3 3v12"/></svg>
+      <span>Révision</span><b class="badge" id="badge-revision" hidden></b>
+    </a>
+    <a href="#/progres" data-tab="progres">
+      <svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg>
+      <span>Progrès</span>
+    </a>
+    <a href="#/plus" data-tab="plus">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      <span>Réglages</span>
+    </a>
+  </nav>
+
+  <script src="contenu/guides.js"></script>
+  <script src="contenu/villes.js"></script>
+  <script src="contenu/sommaire.js"></script>
+  <script src="contenu/entrees.js"></script>
+  <script src="avatars.js"></script>
+  <script src="dessins.js"></script>
+  <script src="decoupe.js"></script>
+  <script src="voix.js"></script>
+  <script src="lecons.js"></script>
+  <script src="progression.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
