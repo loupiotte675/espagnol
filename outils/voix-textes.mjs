@@ -4,7 +4,7 @@
 import fs from "node:fs"; import path from "node:path"; import vm from "node:vm";
 export const RACINE = path.resolve(import.meta.dirname, "..");
 
-export const ORDRE = ["A1", "A2", "B1", "B2", "C1"];
+export const ORDRE = ["A1", "A2", "B1", "B2", "C1", "C2"];
 // Ce qu'il faut enregistrer pour une ville : ce que la même voix a déjà dit dans une ville d'avant n'est pas refait.
 export function textesDe(niveau) {
   const r = textesTous(niveau), deja = new Set(ORDRE.slice(0, ORDRE.indexOf(niveau)).flatMap((n) => textesTous(n).textes.map((t) => `${t.voix}|${t.cle}`)));

@@ -1367,7 +1367,7 @@
     // Calendrier des 5 dernières semaines (lundi → dimanche).
     const auj = new Date(), lundi = new Date(auj); lundi.setDate(auj.getDate() - ((auj.getDay() || 7) - 1) - 28);
     const cases = Array.from({ length: 35 }, (_, k) => { const d = new Date(lundi); d.setDate(lundi.getDate() + k); const j = iso(d); return { j, fait: D.jours.includes(j), futur: j > iso(), auj: j === iso() }; });
-    const niveaux = ["A1", "A2", "B1", "B2", "C1"];
+    const niveaux = ["A1", "A2", "B1", "B2", "C1", "C2"];
     app.innerHTML = `
       <header class="entete"><div><h1>Tes progrès</h1><p>Objectif : une série sans sous-titres.</p></div></header>
       <section class="chemin-niveaux">

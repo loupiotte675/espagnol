@@ -30,4 +30,18 @@ window.ENTREES = {
   actus: { entree: ["Lee despacio: el diablo está en los detalles.", "Lis lentement : le diable est dans les détails."], mission: ["Cerramos en una hora. ¡A trabajar!", "On boucle dans une heure. Au travail !"] },
   entretien: { entree: ["Espalda recta y sonrisa. ¡Adelante!", "Dos droit et sourire. Entrez !"], mission: ["Su entrevista empieza ahora mismo.", "Votre entretien commence tout de suite."] },
   labo: { entree: ["Ponte el casco. Es por la leche.", "Mets le casque. C'est à cause du lait."], mission: ["Enséñanos tu invento, por favor.", "Montre-nous ton invention, s'il te plaît."] },
+  // C1, Ciudad Estudio
+  humour: { entree: ["Primera regla: reírse de uno mismo.", "Première règle : rire de soi-même."], mission: ["El público espera. No muerde… casi nunca.", "Le public attend. Il ne mord pas… presque jamais."] },
+  accents: { entree: ["En cada planta se habla de otra manera.", "À chaque étage, on parle autrement."], mission: ["Han venido de veinte países. ¡A entenderse!", "Ils sont venus de vingt pays. À vous de vous comprendre !"] },
+  argot: { entree: ["Tranqui, aquí todos somos colegas.", "Tranquille, ici on est tous potes."], mission: ["Ven, que te presento a la peña.", "Viens, je te présente la bande."] },
+  bar: { entree: ["La primera expresión la pone la casa.", "La première expression est offerte par la maison."], mission: ["El que pierde friega los vasos.", "Celui qui perd fait la vaisselle."] },
+  podcast: { entree: ["Baja la voz, estamos en el aire.", "Baisse la voix, on est à l'antenne."], mission: ["Hoy el micrófono es tuyo.", "Aujourd'hui, le micro est à toi."] },
+  studio: { entree: ["Apaga el móvil. Empieza la serie.", "Éteins ton portable. La série commence."], mission: ["Falta un actor. Te ha tocado.", "Il manque un acteur. C'est tombé sur toi."] },
+  // C2, Ciudad Cervantes
+  ateneo: { entree: ["Habla bajo: los libros duermen.", "Parle bas : les livres dorment."], mission: ["Un poeta necesita ayuda urgente.", "Un poète a besoin d'aide, et vite."] },
+  justicia: { entree: ["Lee la letra pequeña antes de entrar.", "Lis les petites lignes avant d'entrer."], mission: ["Hoy defiendes tú. Ponte la toga.", "Aujourd'hui, c'est toi qui plaides. Mets la robe."] },
+  teatro: { entree: ["Date prisa, están a punto de subir el telón.", "Dépêche-toi, le rideau va se lever."], mission: ["¡El duque está afónico! ¿Te sabes el papel?", "Le duc est aphone ! Tu connais le rôle ?"] },
+  universidad: { entree: ["Siéntate a mi lado, te he guardado sitio.", "Assieds-toi à côté de moi, je t'ai gardé une place."], mission: ["El tribunal ya está sentado. Respira.", "Le jury est déjà installé. Respire."] },
+  parlamento: { entree: ["Cuidado con los leones… y con las promesas.", "Attention aux lions… et aux promesses."], mission: ["La tribuna es tuya, señoría.", "La tribune est à toi, cher collègue."] },
+  mirador: { entree: ["Desde aquí se ve todo el camino.", "D'ici, on voit tout le chemin."], mission: ["Falta el último renglón. Escríbelo tú.", "Il manque la dernière ligne. Écris-la, toi."] },
 };

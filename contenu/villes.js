@@ -2,17 +2,19 @@
 // fichiers : le contenu de la ville, chargé seulement quand on y entre.
 // prevus : les quartiers des prochaines vagues, affichés avec un cadenas.
 window.VILLES = [
-  { id: "A1", nom: "Villasol", sousTitre: "La petite ville où tout commence", couleur: "#ff7a59", mots: 600,
+  { id: "A1", nom: "Villasol", sousTitre: "La petite ville où tout commence", couleur: "#ff7a59", mots: 645,
     quartiers: ["cafe", "gare", "boutique", "supermarche", "rue", "hotel", "restaurant", "meteo"],
     fichiers: ["contenu/outils-contenu.js", "contenu/a1-1.js", "contenu/a1-2.js", "contenu/a1-3.js"] },
-  { id: "A2", nom: "Los Naranjos", sousTitre: "La vie de tous les jours", couleur: "#f2a93b", fonce: "#b8650a", mots: 1500, vague: 2, quartiers: ["appart", "medecin", "banque", "poste", "sport", "aeroport", "fete"],
+  { id: "A2", nom: "Los Naranjos", sousTitre: "La vie de tous les jours", couleur: "#f2a93b", fonce: "#b8650a", mots: 502, vague: 2, quartiers: ["appart", "medecin", "banque", "poste", "sport", "aeroport", "fete"],
     fichiers: ["contenu/outils-contenu.js", "contenu/a2-1.js", "contenu/a2-2.js", "contenu/a2-3.js"] },
-  { id: "B1", nom: "Puerto Azul", sousTitre: "Le port, le travail, les histoires", couleur: "#5b6ee1", mots: 2500, vague: 3, quartiers: ["bureau", "appels", "garage", "plage", "location", "infos"],
+  { id: "B1", nom: "Puerto Azul", sousTitre: "Le port, le travail, les histoires", couleur: "#5b6ee1", mots: 388, vague: 3, quartiers: ["bureau", "appels", "garage", "plage", "location", "infos"],
     fichiers: ["contenu/outils-contenu.js", "contenu/b1-1.js", "contenu/b1-2.js"] },
-  { id: "B2", nom: "Brillantes", sousTitre: "La ville des écrans et des débats", couleur: "#e2557a", mots: 4000, vague: 4, quartiers: ["cinema", "series", "debat", "actus", "entretien", "labo"],
+  { id: "B2", nom: "Brillantes", sousTitre: "La ville des écrans et des débats", couleur: "#e2557a", mots: 384, vague: 4, quartiers: ["cinema", "series", "debat", "actus", "entretien", "labo"],
     fichiers: ["contenu/outils-contenu.js", "contenu/b2-1.js", "contenu/b2-2.js"] },
-  { id: "C1", nom: "Ciudad Estudio", sousTitre: "Comprendre comme un natif", couleur: "#4a3aa8", mots: 8000, vague: 5, fichiers: [], quartiers: [],
-    prevus: [["Le Club de l'humour", "Blagues et sous-entendus", "humour", "#e2557a"], ["Le Tour des accents", "Espagne, Mexique, Argentine…", "accents", "#1f9d74"], ["La Rue de l'argot", "Parler comme dans la rue", "argot", "#7b3fc4"], ["Le Bar des expressions", "Les images de la langue", "bar", "#c2702e"], ["La Radio", "Les podcasts", "podcast", "#3f6fd0"], ["L'Estudio TV", "Boss final : une série sans sous-titres", "studio", "#4a3aa8"]] },
+  { id: "C1", nom: "Ciudad Estudio", sousTitre: "Comprendre comme un natif", couleur: "#4a3aa8", mots: 384, vague: 5, quartiers: ["humour", "accents", "argot", "bar", "podcast", "studio"],
+    fichiers: ["contenu/outils-contenu.js", "contenu/c1-1.js", "contenu/c1-2.js"] },
+  { id: "C2", nom: "Ciudad Cervantes", sousTitre: "La vieille ville des lettres", couleur: "#0f8a7a", mots: 384, vague: 6, quartiers: ["ateneo", "justicia", "teatro", "universidad", "parlamento", "mirador"],
+    fichiers: ["contenu/outils-contenu.js", "contenu/c2-1.js", "contenu/c2-2.js"] },
 ];
 window.VILLES.forEach((v) => { if (v.prevus) v.prevus = v.prevus.map(([nom, situation, dessin, couleur]) => ({ nom, situation, dessin, couleur })); });
 
@@ -58,6 +60,24 @@ window.TESTS = {
     ["« J'en suis à l'épisode trois » :", "Voy por el capítulo tres.", "Estoy al capítulo tres.", "Voy en capítulo tres."], ["Puede que ___ razón.", "tengas", "tienes", "tendrás"], ["« Je suis doué pour cuisiner » :", "Se me da bien cocinar.", "Me doy bien cocinar.", "Soy bien de cocinar."],
     ["Sueño ___ viajar.", "con", "de", "en"], ["« J'ai fini par accepter » :", "Acabé aceptando.", "Acabé de aceptar.", "Acabé por aceptado."], ["Más vale que te ___.", "calles", "callas", "callarás"],
     ["Dentro de diez años, todo ___ cambiado.", "habrá", "ha", "hubo"], ["« C'est ici que tout a commencé » :", "Fue aquí donde empezó todo.", "Fue aquí que empezó todo.", "Es aquí empezó todo."],
+  ],
+  C1: [
+    ["« C'est du gâteau » :", "Es pan comido.", "Es un pastel.", "Es la leche."], ["« Hay gato encerrado » :", "Il y a anguille sous roche.", "Le chat est enfermé dehors.", "Il pleut des cordes."], ["¡Ni que ___ millonario!", "fuera", "soy", "sería"],
+    ["« Vos tenés razón » (Argentine) :", "Tú tienes razón.", "Vosotros tenéis razón.", "Ellos tienen razón."], ["Au Mexique, à des amis :", "¿Ustedes vienen?", "¿Vosotros venís?", "¿Vos venís?"], ["Pour prendre un taxi à Buenos Aires :", "tomar un taxi", "coger un taxi", "sacar un taxi"],
+    ["« No te rayes » :", "Ne te prends pas la tête.", "Ne te coupe pas les cheveux.", "Ne raccroche pas."], ["« Paso de ir » :", "Je n'ai aucune envie d'y aller.", "Je passe te chercher.", "J'y suis déjà allé."], ["À une inconnue dans le train :", "¿Le importaría bajar la voz?", "¡Cierra el pico!", "Calla, tía."],
+    ["___ más lo pienso, menos lo entiendo.", "Cuanto", "Tanto", "Como"], ["Es como si ___ magia.", "fuera", "es", "sea"], ["« Dès son arrivée » :", "nada más llegar", "por llegar", "sin llegar"],
+    ["Ojalá te ___ llamado. (regret)", "hubiera", "haya", "había"], ["Como ___ tarde, me voy. (menace)", "llegues", "llegas", "llegarás"], ["« Quoi qu'il arrive » :", "pase lo que pase", "pasa lo que pasa", "pasará lo que pasa"],
+    ["« Tuviese » équivaut à :", "tuviera", "tuvo", "tenía"], ["Complète : Más vale pájaro en mano…", "que ciento volando", "que gato encerrado", "que mal acompañado"], ["« Tú mismo », dit d'un ton sec :", "À tes risques et périls.", "C'est toi le meilleur.", "Moi aussi."],
+    ["« A lo que iba » :", "Pour revenir à mon sujet", "Là où j'allais hier", "À bientôt"], ["« Fallait le dire avant ! » :", "¡Haberlo dicho antes!", "¡Lo has dicho antes!", "¡Dirás antes!"],
+  ],
+  C2: [
+    ["___ un delito", "cometer", "elaborar", "impartir"], ["Date prisa, ___ llegaremos tarde.", "si no", "sino", "sí no"], ["« Une amie de longue date » :", "una vieja amiga", "una amiga vieja", "una amiga antigua de edad"],
+    ["___ una ley", "infringir", "infligir", "afligir"], ["Lo doy ___ hecho.", "por", "de", "a"], ["« Quien hiciere ruido » :", "Quiconque fera du bruit", "Qui a fait du bruit", "Qui faisait du bruit"],
+    ["« De lo contrario » :", "faute de quoi", "au contraire de lui", "bien sûr"], ["Siempre y cuando se ___ a tiempo.", "pague", "paga", "pagará"], ["« Usted » vient de :", "vuestra merced", "vuestro estado", "usual"],
+    ["¡Quién ___ volar! (vœu)", "pudiera", "puede", "podría"], ["Dondequiera que ___, te esperaré.", "vayas", "vas", "irás"], ["No sabes lo ___ que son.", "bonitas", "bonita", "bonitamente"],
+    ["Si bien ___ razón, exagera.", "tiene", "tenga", "tuviese"], ["___ las luces, empezó la película.", "Apagadas", "Apagado", "Apagando"], ["Le plat est délicieux :", "Está rico.", "Es rico.", "Hay rico."],
+    ["« Crecimiento negativo » :", "ça baisse", "ça monte doucement", "ça stagne"], ["« No da su brazo a torcer » :", "Il ne cède jamais.", "Il s'est blessé.", "Il ne serre pas la main."], ["« No es precisamente barato » :", "C'est cher.", "C'est donné.", "Le prix est précis."],
+    ["À quelqu'un en deuil :", "Te acompaño en el sentimiento.", "Me alegro en el alma.", "Que te mejores."], ["« Ou plutôt » :", "mejor dicho", "más bien dicho que", "dicho sea de paso"],
   ],
 };
 Object.keys(window.TESTS).forEach((n) => { window.TESTS[n] = window.TESTS[n].map(([consigne, ...choix]) => ({ type: "qcm", consigne, choix, bonne: 0 })); });

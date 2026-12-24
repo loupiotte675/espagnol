@@ -4,7 +4,7 @@
 
 ## Le projet
 - Pour un vrai débutant francophone, sur téléphone Android, 15 à 30 minutes par jour. Priorités : lire et écrire, écouter, puis parler.
-- 5 villes reliées par le train : Villasol (A1), Los Naranjos (A2), Puerto Azul (B1), Brillantes (B2), Ciudad Estudio (C1). Une ville entière par vague. État et suite : `SUITE.md`.
+- 6 villes reliées par le train : Villasol (A1), Los Naranjos (A2), Puerto Azul (B1), Brillantes (B2), Ciudad Estudio (C1), Ciudad Cervantes (C2). Toutes écrites et ouvertes. État et suite : `SUITE.md`.
 - Un quartier = une situation : 5 à 8 leçons de 5 minutes, puis une mission. Fin de ville : test de niveau, 70 % pour valider.
 - **Tout est débloqué** : quartiers, leçons, missions et test se font dans l'ordre que je veux. Jamais de cadenas sur du contenu qui existe (seulement sur les villes pas encore faites). L'accueil propose la suite du dernier quartier visité.
 - Mode flemme, défi de la semaine, chaîne qui pardonne 2 jours. Jamais de reproche, de pub, de vies ni de gemmes.
@@ -22,7 +22,7 @@
 - Tout doit rester faisable en mode silencieux.
 
 ## Les voix
-- Kokoro, une voix par personnage (`KOKORO` dans `outils/voix.mjs`), prononciation espagnole pour toutes. Texte ajouté ou modifié : `node outils/voix.mjs A1`, puis `construire.mjs`, qui refuse s'il manque un son.
+- Kokoro, une voix par personnage (`KOKORO` dans `outils/voix.mjs`), prononciation espagnole pour toutes. Texte ajouté ou modifié : `node outils/voix.mjs A1` (ou A2, B1…), puis `construire.mjs`, qui refuse s'il manque un son.
 - Toujours passer par `prononcer`, `dire` ou `direSuite` (app.js). Nouvel endroit qui parle : l'ajouter dans `outils/voix-textes.mjs`.
 
 ## La technique

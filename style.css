@@ -1074,3 +1074,12 @@ select.champ { font-size: 17px; margin-bottom: 14px; }
 .touches { display: flex; justify-content: center; gap: 6px; margin-top: 12px; }
 .touches button { flex: 1 1 0; max-width: 52px; min-width: 0; height: 46px; padding: 0; border: 0; border-radius: 13px; background: #fff; color: var(--encre); font: 700 21px var(--titre); box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--c, var(--violet)) 32%, #fff), 0 4px 0 color-mix(in srgb, var(--c, var(--violet)) 30%, #fff); transition: transform .08s, box-shadow .08s; }
 .touches button:active { transform: translateY(3px); box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--c, var(--violet)) 45%, #fff), 0 1px 0 color-mix(in srgb, var(--c, var(--violet)) 30%, #fff); }
+
+/* Six villes : le nom sur une ligne, les pastilles dessous, sur toute la largeur (faciles à toucher). */
+.barre-villes { flex-direction: column; align-items: stretch; gap: 0; padding: 7px 10px 2px; }
+.barre-villes .ville-titre { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 6px; }
+.barre-villes .ville-titre h2, .barre-villes .ville-titre p { white-space: nowrap; margin: 0; }
+.villes { justify-content: space-between; }
+.villes .rail { flex: 1; }
+.villes .ville-puce { flex: none; width: 42px; }
+@media (max-width: 395px) { .villes .ville-puce b { width: 32px; height: 32px; } .niv-etape { width: 42px; height: 42px; font-size: 15px; } .niv-trait { min-width: 3px; } }

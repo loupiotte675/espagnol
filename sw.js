@@ -1,6 +1,6 @@
 // Hors ligne : tout le code, les polices et les images sont mis en cache à l'installation.
 // Change VERSION à chaque mise à jour de l'appli pour que le téléphone la récupère.
-const VERSION = "espagnol-v5";
+const VERSION = "espagnol-v6";
 const ETAT = "espagnol-etat"; // dernier jour pratiqué, écrit par l'appli pour le rappel du soir
 const VOIX = "espagnol-voix"; // les voix enregistrées (voix.js les range elle-même) : gardées d'une version à l'autre
 const FICHIERS = [ // liste écrite par outils/construire.mjs
@@ -24,6 +24,10 @@ const FICHIERS = [ // liste écrite par outils/construire.mjs
   "contenu/b1-2.js",
   "contenu/b2-1.js",
   "contenu/b2-2.js",
+  "contenu/c1-1.js",
+  "contenu/c1-2.js",
+  "contenu/c2-1.js",
+  "contenu/c2-2.js",
   "contenu/entrees.js",
   "contenu/guides.js",
   "contenu/outils-contenu.js",
@@ -31,6 +35,7 @@ const FICHIERS = [ // liste écrite par outils/construire.mjs
   "contenu/villes.js",
   "contenu/voix-a1.js",
   "contenu/voix-a2.js",
+  "contenu/voix-b1.js",
   "manifest.webmanifest",
   "polices/fredoka.woff2",
   "polices/nunito.woff2",
