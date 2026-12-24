@@ -146,6 +146,41 @@ bañarse | se baigner | Está prohibido bañarse aquí. | Il est interdit de se 
 Qu'a perdu Diego ? | Son maillot | Son portable | Son chemin
 Que feront-ils s'il pleut ? | Ils mangeront | Ils monteront au volcan | Ils dormiront`),
     }),
+    lecon("aero-5", "Visiter une ville", "¿me traes un plano?", {
+      n: [
+        note("<b>Ir</b> et <b>venir</b>, <b>llevar</b> et <b>traer</b> : tout dépend de l'endroit où est celui qui parle. Vers moi : <b>venir</b>, <b>traer</b> (¿me traes agua?). Loin de moi : <b>ir</b>, <b>llevar</b> (te llevo al hotel). Le piège : quand on t'appelle, tu réponds <b>¡voy!</b> (j'arrive !), jamais « vengo ».", "¿Me traes el plano? Está en el coche.", "Tu m'apportes le plan ? Il est dans la voiture.",
+          q("On t'appelle pour manger. Tu réponds :", "¡Ya voy! | ¡Ya vengo! | ¡Ya llevo!"),
+          t("Camarero, ¿me ___ la cuenta?", "Garçon, vous m'apportez l'addition ?", "trae")),
+        note("<b>Cada</b> (chaque) ne change jamais : <b>cada día</b>, <b>cada noche</b>. <b>Todos los</b>, <b>todas las</b> (tous les, toutes les) s'accordent : <b>todos los días</b>, <b>todas las noches</b>.", "Cada barrio tiene su plaza.", "Chaque quartier a sa place.",
+          t("___ ciudad es diferente.", "Chaque ville est différente.", "cada"),
+          q("« Toutes les nuits » :", "todas las noches | cada las noches | todos las noches")),
+      ],
+      mots: `visita guiada | visite guidée | La visita guiada dura una hora. | La visite guidée dure une heure.
+audioguía | audioguide | La audioguía está en francés. | L'audioguide est en français.
+plano | plan (de ville) | ¿Tiene un plano del centro? | Vous avez un plan du centre ?
+mirador | point de vue | Desde el mirador se ve el mar. | Du point de vue, on voit la mer.
+vistas | vue | La habitación tiene vistas al mar. | La chambre a vue sur la mer.
+teleférico | téléphérique | Subimos en teleférico. | Nous montons en téléphérique.
+escapada | escapade, petit voyage | Hicimos una escapada a Toledo. | Nous avons fait une escapade à Tolède.
+hacer cola | faire la queue | Hay que hacer cola para entrar. | Il faut faire la queue pour entrer.
+horario de apertura | horaires d'ouverture | ¿Cuál es el horario de apertura? | Quels sont les horaires d'ouverture ?
+cámara de fotos | appareil photo | Traigo la cámara de fotos. | J'apporte l'appareil photo.
+souvenir | souvenir (objet) | Compré un souvenir para mi madre. | J'ai acheté un souvenir pour ma mère.
+tumbona | transat | Reservé una tumbona en la playa. | J'ai réservé un transat à la plage.
+chanclas | tongs | No entres en la iglesia con chanclas. | N'entre pas dans l'église en tongs.
+flotador | bouée | El niño nada con flotador. | L'enfant nage avec une bouée.
+llavero | porte-clés | Le traje un llavero de Sevilla. | Je lui ai rapporté un porte-clés de Séville.
+bocacalle | rue qui débouche, rue à prendre | Gire en la segunda bocacalle. | Tournez à la deuxième rue.`,
+      d: dial("Au point de vue", 1.14, "A=ana,B=diego", `A | ¿Has traído la cámara de fotos? | Tu as apporté l'appareil photo ?
+B | Claro. Traigo todo lo necesario. | Bien sûr. J'apporte tout le nécessaire.
+A | ¿Y el plano? | Et le plan ?
+B | No lo necesito. Conozco cada calle. | Je n'en ai pas besoin. Je connais chaque rue.
+A | Diego, llevamos una hora andando. | Diego, on marche depuis une heure.
+B | Tranquila, el mirador está detrás de esta bocacalle. | Du calme, le point de vue est derrière cette rue.
+A | Aquí solo hay un aparcamiento. | Ici, il n'y a qu'un parking.
+B | Sí, pero mira qué vistas. | Oui, mais regarde quelle vue.`, `Qu'est-ce que Diego n'a pas apporté ? | Le plan | L'appareil photo | L'audioguide
+Où arrivent-ils ? | À un parking | Au point de vue | À la plage`),
+    }),
   ],
   mission: { titre: "Mission : décoller à l'heure", lieu: "Aeropuerto, mostrador 14", role: "aide les passagers perdus", lignes: [
     dit("Buenos días. ¿Adónde viaja?", "Bonjour. Où voyagez-vous ?"),
@@ -309,6 +344,41 @@ futuro | futur, avenir | Pienso mucho en el futuro. | Je pense beaucoup à l'ave
       l: lect("Le mot de Carmen", "Queridos amigos: gracias por venir a mi fiesta. Lo pasé genial. Hace un año, cuando llegué a Los Naranjos, no conocía a nadie. Vivía sola en un piso vacío y estaba un poco triste. Hoy tengo la casa llena de gente, de ruido y de platos sucios. Mateo: no te preocupes por la tarta. Diego: he encontrado tus gafas en la nevera. Pablo: el vecino de abajo quiere hablar contigo. Espero que podamos repetirlo pronto. ¡Un abrazo a todos! Carmen.", "Chers amis, merci d'être venus à ma fête. Je me suis super bien amusée. Il y a un an, quand je suis arrivée à Los Naranjos, je ne connaissais personne. Je vivais seule dans un appartement vide et j'étais un peu triste. Aujourd'hui, j'ai la maison pleine de gens, de bruit et d'assiettes sales. Mateo : ne t'inquiète pas pour le gâteau. Diego : j'ai trouvé tes lunettes dans le frigo. Pablo : le voisin du dessous veut te parler. J'espère qu'on pourra recommencer bientôt. Je vous embrasse tous ! Carmen.", `Comment était la vie de Carmen il y a un an ? | Solitaire | Pleine de fêtes | Très riche
 Où étaient les lunettes de Diego ? | Dans le frigo | Sur sa tête | Dans le gâteau
 Que veut Carmen ? | Refaire une fête | Déménager | Vendre l'appartement`),
+    }),
+    lecon("fete-5", "Préparer et ranger", "nos falta un poquito", {
+      n: [
+        note("Pour dire que c'est petit, mignon ou gentil, l'espagnol ajoute <b>-ito</b> ou <b>-ita</b> : regalo → <b>regalito</b>, casa → <b>casita</b>, un poco → <b>un poquito</b>. Avec un prénom, c'est affectueux : <b>Anita</b>. Un café devient <b>un cafecito</b>.", "¿Quieres un poquito de tarta?", "Tu veux un petit peu de gâteau ?",
+          q("Un petit cadeau :", "un regalito | un regalito pequeña | un regalazo"),
+          e("un petit peu", "un poquito | un poquitín", "un p…")),
+        note("<b>Faltar</b> (manquer), <b>sobrar</b> (être en trop) et <b>quedar</b> (rester) marchent comme gustar : c'est la chose qui commande. <b>Falta pan</b> (il manque du pain), <b>faltan dos sillas</b> (il manque deux chaises), <b>nos queda una hora</b> (il nous reste une heure).", "Faltan vasos y sobra comida.", "Il manque des verres et il y a trop à manger.",
+          t("___ tres invitados. (faltar)", "Il manque trois invités.", "faltan"),
+          t("Me ___ diez euros. (quedar)", "Il me reste dix euros.", "quedan")),
+      ],
+      mots: `papel de regalo | papier cadeau | Se acabó el papel de regalo. | Il n'y a plus de papier cadeau.
+lazo | nœud, ruban | Pon un lazo rojo en la caja. | Mets un nœud rouge sur la boîte.
+confeti | confettis | Hay confeti en mi pelo. | J'ai des confettis dans les cheveux.
+guirnalda | guirlande | Cuelga la guirnalda en el salón. | Accroche la guirlande dans le salon.
+matasuellos | langue de belle-mère (serpentin) | El niño sopla el matasuellos. | L'enfant souffle dans la langue de belle-mère.
+pajita | paille (pour boire) | Un zumo con pajita, por favor. | Un jus avec une paille, s'il vous plaît.
+vaso de plástico | gobelet en plastique | Solo queda un vaso de plástico. | Il ne reste qu'un gobelet en plastique.
+lista de música | playlist | Pablo prepara la lista de música. | Pablo prépare la playlist.
+juego de mesa | jeu de société | Trae un juego de mesa. | Apporte un jeu de société.
+adivinanza | devinette | Te digo una adivinanza. | Je te dis une devinette.
+recoger la mesa | débarrasser la table | Vamos a recoger la mesa. | On va débarrasser la table.
+bolsa de basura | sac-poubelle | Necesito otra bolsa de basura. | J'ai besoin d'un autre sac-poubelle.
+recogedor | pelle (balai) | La escoba y el recogedor están ahí. | Le balai et la pelle sont là.
+un poquito | un petit peu | Espera un poquito. | Attends un petit peu.
+regalito | petit cadeau | Te he traído un regalito. | Je t'ai apporté un petit cadeau.
+sobran | il y en a en trop | Sobran cuatro sillas. | Il y a quatre chaises en trop.`,
+      d: dial("Avant la fête", 1.14, "A=carmen,B=pablo", `A | ¿Qué falta, Pablo? | Qu'est-ce qu'il manque, Pablo ?
+B | Faltan vasos y sobran sillas. | Il manque des verres et il y a trop de chaises.
+A | ¿Y la lista de música? | Et la playlist ?
+B | Ya está. Tres horas de flamenco. | C'est prêt. Trois heures de flamenco.
+A | ¿Solo flamenco? | Seulement du flamenco ?
+B | No, también hay un poquito de salsa. | Non, il y a aussi un petit peu de salsa.
+A | ¿Y quién va a recoger la mesa después? | Et qui va débarrasser la table après ?
+B | Uy, qué tarde es. ¡Me voy! | Oh là là, qu'il est tard. Je m'en vais !`, `Qu'est-ce qu'il manque ? | Des verres | Des chaises | De la musique
+Que fait Pablo quand on parle de ranger ? | Il s'en va | Il aide | Il danse`),
     }),
   ],
   mission: { titre: "Mission : à la fête", lieu: "Chez Carmen, 22 h", role: "fête son nouvel appartement", lignes: [

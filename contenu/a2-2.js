@@ -144,6 +144,41 @@ vale la pena | ça vaut la peine | Es caro, pero vale la pena. | C'est cher, mai
 Qui lui a prêté de l'argent ? | Sa grand-mère | La banque | Un ami
 Qu'a-t-il acheté finalement ? | Une guitare | La moto | Un taxi`),
     }),
+    lecon("banque-5", "Payer et compter", "¿tiene suelto?", {
+      n: [
+        note("<b>Ya</b> = déjà, <b>todavía no</b> = pas encore, <b>ya no</b> = ne… plus, <b>todavía</b> = encore. Deux couples à apprendre ensemble : <b>ya he pagado</b> / <b>todavía no he pagado</b>, et <b>todavía trabajo aquí</b> / <b>ya no trabajo aquí</b>.", "Ya no uso monedas.", "Je n'utilise plus de pièces.",
+          q("« Je n'ai plus d'argent » :", "Ya no tengo dinero. | Todavía no tengo dinero. | No ya tengo dinero."),
+          t("___ no ha llegado el dinero.", "L'argent n'est pas encore arrivé.", "todavía | aún")),
+        note("<b>Al</b> + infinitif = en faisant, au moment de : <b>al pagar</b> (en payant), <b>al salir</b> (en sortant). C'est plus court que « cuando » + verbe, et il n'y a rien à conjuguer.", "Al salir, cierra la puerta.", "En sortant, ferme la porte.",
+          t("Me di cuenta ___ pagar.", "Je m'en suis rendu compte en payant.", "al"),
+          q("« En arrivant à la maison » :", "al llegar a casa | en llegar a casa | llegado a casa")),
+      ],
+      mots: `cuenta conjunta | compte joint | Tenemos una cuenta conjunta. | Nous avons un compte joint.
+suelto | monnaie, petites pièces | No tengo suelto. | Je n'ai pas de monnaie.
+cambio de moneda | change | Hay una oficina de cambio de moneda. | Il y a un bureau de change.
+moneda extranjera | monnaie étrangère | No aceptan moneda extranjera. | Ils n'acceptent pas la monnaie étrangère.
+cajera | caissière | La cajera cuenta los billetes. | La caissière compte les billets.
+clave | code | He olvidado la clave. | J'ai oublié le code.
+titular de la cuenta | titulaire du compte | ¿Es usted el titular de la cuenta? | Êtes-vous le titulaire du compte ?
+casilla | case (à cocher) | Marque esta casilla. | Cochez cette case.
+en mayúsculas | en majuscules | Escriba su nombre en mayúsculas. | Écrivez votre nom en majuscules.
+cita previa | rendez-vous (pris à l'avance) | Hay que pedir cita previa. | Il faut prendre rendez-vous.
+justificante | justificatif | ¿Me da un justificante? | Vous me donnez un justificatif ?
+por error | par erreur | Pagué dos veces por error. | J'ai payé deux fois par erreur.
+rebaja | réduction, rabais | Me hicieron una rebaja. | On m'a fait un rabais.
+grapa | agrafe | El papel tiene una grapa. | Le papier a une agrafe.
+clip | trombone | Pon un clip en las facturas. | Mets un trombone sur les factures.
+archivador | classeur | Guardo todo en un archivador. | Je range tout dans un classeur.`,
+      d: dial("Le café à un euro", 1.14, "A=lucia,B=javier", `A | Es un euro con veinte. | Ça fait un euro vingt.
+B | ¿Puedo pagar en efectivo? | Je peux payer en espèces ?
+A | Claro que sí. | Bien sûr que oui.
+B | Tome, un billete de cien. | Tenez, un billet de cent.
+A | ¿No tiene suelto? | Vous n'avez pas de monnaie ?
+B | Ya no. Al salir de casa, lo puse todo en la hucha. | Plus maintenant. En sortant de chez moi, j'ai tout mis dans la tirelire.
+A | Pues hoy invita la casa. | Eh bien aujourd'hui, c'est la maison qui offre.
+B | ¡Entonces póngame también una tostada! | Alors mettez-moi aussi une tartine !`, `Pourquoi Javier n'a-t-il pas de monnaie ? | Elle est dans sa tirelire | Il l'a perdue | Il a tout dépensé
+Qui paie le café, finalement ? | Personne, il est offert | Javier, avec cent euros | Un autre client`),
+    }),
   ],
   mission: { titre: "Mission : au guichet", lieu: "Banco Azul", role: "te reçoit au guichet", lignes: [
     dit("Buenos días. ¿En qué puedo ayudarle?", "Bonjour. En quoi puis-je vous aider ?"),
@@ -307,6 +342,40 @@ extraño | étrange | Es un mensaje muy extraño. | C'est un message très étra
       l: lect("Une carte de Berlin", "Querida Lucía: ¡tu paquete ha llegado! Lo abrí ayer por la tarde. El queso está riquísimo y el chorizo también. Pero hay una cosa que no entiendo: en tu carta dices que hay un jamón, y dentro solo encontré un hueso y una servilleta. ¿Qué pasó? Quizá el cartero tenía hambre… Aquí hace frío, pero estoy bien. El mes pasado empecé un trabajo nuevo y ya conozco a mucha gente. Un abrazo muy fuerte, Sara.", "Chère Lucía, ton colis est arrivé ! Je l'ai ouvert hier après-midi. Le fromage est délicieux et le chorizo aussi. Mais il y a une chose que je ne comprends pas : dans ta lettre, tu dis qu'il y a un jambon, et dedans je n'ai trouvé qu'un os et une serviette. Que s'est-il passé ? Le facteur avait peut-être faim… Ici, il fait froid, mais je vais bien. Le mois dernier, j'ai commencé un nouveau travail et je connais déjà beaucoup de monde. Je t'embrasse très fort, Sara.", `Qui a mangé le jambon ? (Souviens-toi…) | Lucía | Le facteur | Sara
 Qu'est-ce qui est nouveau pour Sara ? | Son travail | Sa maison | Son chien`),
     }),
+    lecon("poste-5", "Préparer un paquet", "no lo abras", {
+      n: [
+        note("Interdire à un ami : <b>no</b> + le verbe avec la voyelle échangée, et un <b>s</b> à la fin. Abrir → <b>no abras</b>, tocar → <b>no toques</b>, comer → <b>no comas</b>. Et les petits mots repassent devant : <b>¡ábrelo!</b> mais <b>¡no lo abras!</b>", "No abras el paquete de tu hermana.", "N'ouvre pas le paquet de ta sœur.",
+          q("« Ne le touche pas ! » :", "¡No lo toques! | ¡No tócalo! | ¡No lo tocas!"),
+          t("No ___ eso. (comer, tú)", "Ne mange pas ça.", "comas")),
+        note("À qui c'est ? <b>Mío</b> (à moi), <b>tuyo</b> (à toi), <b>suyo</b> (à lui, à elle, à vous). Ils s'accordent avec l'objet : <b>la caja es mía</b>. Avec l'article, c'est « le mien » : <b>el mío</b>, <b>la tuya</b>.", "Este paquete no es mío, es tuyo.", "Ce paquet n'est pas à moi, il est à toi.",
+          t("Esta carta es ___. (à moi)", "Cette lettre est à moi.", "mía"),
+          q("« Mon colis et le tien » :", "mi paquete y el tuyo | mi paquete y el tu | mi paquete y la tuya")),
+      ],
+      mots: `remitente | expéditeur | Falta el nombre del remitente. | Il manque le nom de l'expéditeur.
+destinatario | destinataire | El destinatario no estaba en casa. | Le destinataire n'était pas chez lui.
+envolver | emballer | Voy a envolver las tazas. | Je vais emballer les tasses.
+envoltorio | emballage | No rompas el envoltorio. | Ne déchire pas l'emballage.
+celo | scotch | Cierra la caja con celo. | Ferme la boîte avec du scotch.
+papel de burbujas | papier bulle | Pon papel de burbujas. | Mets du papier bulle.
+rotulador | feutre | Escribe la dirección con rotulador. | Écris l'adresse au feutre.
+extraviado | égaré | Es un paquete extraviado. | C'est un colis égaré.
+con cuidado | avec soin | Ábrelo con cuidado. | Ouvre-le avec soin.
+báscula | balance (pour peser) | Pon la caja en la báscula. | Mets la boîte sur la balance.
+arriba del todo | tout en haut | La firma va arriba del todo. | La signature va tout en haut.
+no toques | ne touche pas | No toques la caja azul. | Ne touche pas à la boîte bleue.
+el mío | le mien | Tu paquete es más grande que el mío. | Ton colis est plus grand que le mien.
+el tuyo | le tien | Este abrigo no es el tuyo. | Ce manteau n'est pas le tien.
+el suyo | le sien, le vôtre | ¿Este paraguas es el suyo? | Ce parapluie est le vôtre ?`,
+      d: dial("La boîte bleue", 1.14, "A=marta,B=pablo", `A | Pablo, no abras esa caja. | Pablo, n'ouvre pas cette boîte.
+B | ¿Por qué? ¿No es mía? | Pourquoi ? Elle n'est pas à moi ?
+A | No, es para el jefe. | Non, elle est pour le chef.
+B | ¿Y qué hay dentro? | Et qu'est-ce qu'il y a dedans ?
+A | Es una sorpresa. No la toques. | C'est une surprise. N'y touche pas.
+B | Vale, vale. Solo una pregunta. | D'accord, d'accord. Juste une question.
+A | Dime. | Dis-moi.
+B | ¿La sorpresa es de chocolate? Porque ya no queda mucha. | La surprise est en chocolat ? Parce qu'il n'en reste plus beaucoup.`, `Pour qui est la boîte ? | Pour le chef | Pour Pablo | Pour Marta
+Qu'a fait Pablo ? | Il a mangé le chocolat | Il a perdu la boîte | Il a envoyé le colis`),
+    }),
   ],
   mission: { titre: "Mission : le colis de Lucía", lieu: "Correos", role: "fait la queue avec toi", lignes: [
     dit("¡Qué cola! ¿Qué vas a enviar tú?", "Quelle queue ! Qu'est-ce que tu vas envoyer, toi ?"),
@@ -469,6 +538,35 @@ B | Pero no he comido nada de grasa. | Mais je n'ai pas mangé du tout de gras.
 A | ¿Y las patatas fritas que tienes en la mano? | Et les frites que tu as dans la main ?
 B | Son verdura. | Ce sont des légumes.`, `Qu'a vraiment mangé Javier au petit-déjeuner ? | De la tarte | Une pomme crue | Rien
 Que dit-il des frites ? | Que ce sont des légumes | Qu'elles sont à Hugo | Qu'il ne les aime pas`),
+    }),
+    lecon("sport-5", "Se blesser, se remettre", "cada vez mejor", {
+      n: [
+        note("<b>Cada vez más</b> = de plus en plus, <b>cada vez menos</b> = de moins en moins. Et avec les irréguliers : <b>cada vez mejor</b> (de mieux en mieux), <b>cada vez peor</b> (de pire en pire).", "Corro cada vez más rápido.", "Je cours de plus en plus vite.",
+          t("Me duele cada ___ menos.", "J'ai de moins en moins mal.", "vez"),
+          q("« De mieux en mieux » :", "cada vez mejor | cada vez más bueno | de mejor en mejor")),
+        note("<b>Ponerse a</b> + infinitif = se mettre à : <b>me pongo a correr</b>. <b>Estar a punto de</b> + infinitif = être sur le point de : <b>estoy a punto de ganar</b>.", "De pronto se puso a llover.", "Soudain, il s'est mis à pleuvoir.",
+          t("Ana se puso ___ reír.", "Ana s'est mise à rire.", "a"),
+          q("« Je suis sur le point de tomber » :", "Estoy a punto de caer. | Me pongo a caer. | Estoy al punto caer.")),
+      ],
+      mots: `pesas | haltères | Hago pesas dos veces por semana. | Je fais des haltères deux fois par semaine.
+flexiones | pompes | Hoy tocan veinte flexiones. | Aujourd'hui, c'est vingt pompes.
+abdominales | abdos | Odio los abdominales. | Je déteste les abdos.
+bici estática | vélo d'appartement | La bici estática está libre. | Le vélo d'appartement est libre.
+chándal | survêtement | Va al trabajo en chándal. | Il va au travail en survêtement.
+resistencia | endurance | Tienes mucha resistencia. | Tu as beaucoup d'endurance.
+torcerse el tobillo | se tordre la cheville | Es fácil torcerse el tobillo aquí. | C'est facile de se tordre la cheville ici.
+vendaje | bandage | El vendaje está muy apretado. | Le bandage est très serré.
+rodillera | genouillère | Juega con una rodillera. | Il joue avec une genouillère.
+pomada | pommade | Ponte esta pomada por la noche. | Mets cette pommade le soir.
+reposo | repos | Necesitas una semana de reposo. | Tu as besoin d'une semaine de repos.
+fisioterapeuta | kiné | El fisioterapeuta me ayudó mucho. | Le kiné m'a beaucoup aidé.
+tiritas | pansements | ¿Tienes tiritas? | Tu as des pansements ?
+cada vez menos | de moins en moins | Me duele cada vez menos. | J'ai de moins en moins mal.
+a punto de caer | sur le point de tomber | Estaba a punto de caer. | J'étais sur le point de tomber.
+portería | cage, buts | El balón entró en la portería. | Le ballon est entré dans les buts.`,
+      l: lect("Le grand sportif", "Javier decidió ponerse en forma. El lunes se compró un chándal, unas pesas y una rodillera, por si acaso. El martes se puso a hacer flexiones: hizo tres. El miércoles, cuando estaba a punto de subir a la bici estática, sonó el teléfono. Fue corriendo a contestar, se cayó y se torció el tobillo. Ahora lleva un vendaje y tiene que hacer reposo. Ana lo llama cada noche. «¿Cómo estás?» «Cada vez mejor», dice él. «El sofá es mi deporte favorito.»",
+        "Javier a décidé de se mettre en forme. Lundi, il s'est acheté un survêtement, des haltères et une genouillère, au cas où. Mardi, il s'est mis à faire des pompes : il en a fait trois. Mercredi, alors qu'il était sur le point de monter sur le vélo d'appartement, le téléphone a sonné. Il a couru répondre, il est tombé et s'est tordu la cheville. Maintenant, il porte un bandage et doit rester au repos. Ana l'appelle chaque soir. « Comment vas-tu ? » « De mieux en mieux », dit-il. « Le canapé est mon sport préféré. »", `Combien de pompes a-t-il faites ? | Trois | Trente | Aucune
+Comment s'est-il blessé ? | En courant vers le téléphone | En faisant du vélo | En soulevant des haltères`),
     }),
   ],
   mission: { titre: "Mission : ton programme", lieu: "Gimnasio Titán", role: "te prépare un programme", lignes: [

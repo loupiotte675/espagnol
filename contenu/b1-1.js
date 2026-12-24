@@ -146,6 +146,43 @@ en cuanto | dès que | Te aviso en cuanto llegue. | Je te préviens dès que j'a
       l: lect("La sieste au bureau", "Una pequeña empresa de Puerto Azul ha tenido una idea: una sala para dormir la siesta. «Quería que mis empleados fueran más felices», explica el director. Al principio, nadie se atrevía a entrar. Hoy hay lista de espera. Según él, la gente comete menos errores y discute menos. Pero no todo el mundo está convencido. «Es una buena idea —dice una empleada—, pero preferiría que nos subieran el sueldo. Cuando gane más, dormiré mejor en mi casa».", "Une petite entreprise de Puerto Azul a eu une idée : une salle pour faire la sieste. « Je voulais que mes employés soient plus heureux », explique le directeur. Au début, personne n'osait entrer. Aujourd'hui, il y a une liste d'attente. Selon lui, les gens font moins d'erreurs et se disputent moins. Mais tout le monde n'est pas convaincu. « C'est une bonne idée, dit une employée, mais je préférerais qu'on nous augmente. Quand je gagnerai plus, je dormirai mieux chez moi. »", `Quel est le résultat selon le directeur ? | Moins d'erreurs | Plus de ventes | Moins d'employés
 Que voudrait l'employée ? | Un meilleur salaire | Un meilleur lit | Des vacances`),
     }),
+    lecon("bureau-5", "Vendre une idée", "lo que propongo es…", {
+      n: [
+        note("<b>Lo que</b> = ce que, ce qui. <b>Lo que</b> necesito es tiempo = ce dont j'ai besoin, c'est de temps. On met <b>lo que… es…</b> pour attirer l'attention.", "Lo que propongo es muy sencillo.", "Ce que je propose est très simple.",
+          t("No entiendo ___ dices.", "Je ne comprends pas ce que tu dis.", "lo que"),
+          q("« Ce qui me plaît, c'est l'équipe » :", "Lo que me gusta es el equipo. | El que me gusta es el equipo. | Que me gusta es el equipo.")),
+        note("<b>Seguir</b> ou <b>continuar</b> + gérondif = continuer à : <b>sigo trabajando</b> = je continue à travailler, je travaille encore. Pour le contraire : <b>sigo sin</b> + infinitif : <b>sigo sin entender</b> = je ne comprends toujours pas.", "Seguimos buscando clientes.", "On cherche toujours des clients.",
+          t("Sigo ___ aquí. (trabajar)", "Je travaille toujours ici.", "trabajando"),
+          q("« Je ne sais toujours pas » :", "Sigo sin saber. | Sigo no sabiendo. | Sigo a saber.")),
+      ],
+      mots: `mejora | amélioration | Es una mejora importante. | C'est une amélioration importante.
+ventas | ventes | Las ventas han subido mucho. | Les ventes ont beaucoup augmenté.
+cartel | affiche | Hay un cartel en la puerta. | Il y a une affiche sur la porte.
+gráfico | graphique | El gráfico es muy claro. | Le graphique est très clair.
+diapositiva | diapositive | Esta es la última diapositiva. | C'est la dernière diapositive.
+micrófono | micro | El micrófono no funciona. | Le micro ne marche pas.
+público objetivo | public visé | El público objetivo son los jóvenes. | Le public visé, ce sont les jeunes.
+campaña | campagne | La campaña empieza en mayo. | La campagne commence en mai.
+marca | marque | Es una marca muy conocida. | C'est une marque très connue.
+calidad | qualité | La calidad es muy buena. | La qualité est très bonne.
+cálculo | calcul | Hay un error en el cálculo. | Il y a une erreur dans le calcul.
+rentable | rentable | El negocio ya es rentable. | L'affaire est déjà rentable.
+viable | réalisable | El plan parece viable. | Le plan semble réalisable.
+sugerencia | suggestion | Tengo una sugerencia. | J'ai une suggestion.
+convencer al jefe | convaincre le chef | Hay que convencer al jefe. | Il faut convaincre le chef.
+seguir trabajando | continuer à travailler | Hay que seguir trabajando. | Il faut continuer à travailler.`,
+      d: dial("Trois minutes pour convaincre", 1.18, "A=marta,B=hugo", `A | Tienes tres minutos. Adelante. | Tu as trois minutes. Vas-y.
+B | Lo que propongo es abrir también los domingos. | Ce que je propose, c'est d'ouvrir aussi le dimanche.
+A | ¿Los domingos? El equipo sigue estando cansado. | Le dimanche ? L'équipe est toujours fatiguée.
+B | Por eso buscaremos a dos personas más. | C'est pour ça qu'on cherchera deux personnes de plus.
+A | ¿Y eso es rentable? | Et c'est rentable ?
+B | Mira el gráfico: las ventas del sábado se han duplicado. | Regarde le graphique : les ventes du samedi ont doublé.
+A | Sigo sin verlo claro, pero la idea me gusta. | Je ne vois toujours pas bien, mais l'idée me plaît.
+B | ¿Hacemos una prueba de un mes? | On fait un essai d'un mois ?
+A | Hecho. Pero el primer domingo vienes tú. | Marché conclu. Mais le premier dimanche, c'est toi qui viens.`, `Que propose Hugo ? | D'ouvrir le dimanche | De fermer le samedi | De changer de magasin
+Pourquoi montre-t-il le graphique ? | Les ventes du samedi ont doublé | Les ventes ont baissé | L'équipe est trop grande
+Que décide Marta ? | Un essai d'un mois | De refuser | D'attendre un an`),
+    }),
   ],
   mission: { titre: "Mission : survivre au bureau", lieu: "Oficina del Puerto", role: "est ton chef d'équipe", lignes: [
     dit("¡Buenos días! Quiero que conozcas al equipo. ¿Preparado?", "Bonjour ! Je veux que tu rencontres l'équipe. Prêt ?"),
@@ -307,6 +344,34 @@ B | Mi madre. Dice que le falta sal. | Ma mère. Elle dit que ça manque de sel.
 A | Apágalo y come antes de que se enfríe. | Éteins ça et mange avant que ça refroidisse.`, `Que faisait Pablo ? | Il publiait une photo | Il appelait sa mère | Il jouait
 Que dit sa mère ? | Que la soupe manque de sel | Qu'il doit rentrer | Qu'elle veut la recette`),
     }),
+    lecon("appels-5", "Prendre un message", "dígaselo, por favor", {
+      n: [
+        note("Deux pronoms collés à la fin de l'ordre : <b>dímelo</b> = dis-le-moi, <b>dámelo</b> = donne-le-moi. D'abord la personne, puis la chose. Et on ajoute un accent, pour garder la voix au même endroit.", "Si lo sabes, dímelo.", "Si tu le sais, dis-le-moi.",
+          q("« Donne-le-moi » :", "Dámelo. | Dálome. | Me lo da."),
+          t("¿Tienes el número? ___. (enviar, tú, me + lo)", "Tu as le numéro ? Envoie-le-moi.", "Envíamelo")),
+        note("<b>Le</b> + <b>lo</b> ne vont pas ensemble : <b>le</b> devient <b>se</b>. Díga<b>se</b>lo = dites-le-lui. <b>Se lo</b> digo mañana = je le lui dis demain.", "Dígaselo, por favor.", "Dites-le-lui, s'il vous plaît.",
+          q("« Je le lui envoie » :", "Se lo envío. | Le lo envío. | Lo le envío."),
+          t("Es para Ana. ¿___ lo das tú?", "C'est pour Ana. Tu le lui donnes, toi ?", "Se")),
+      ],
+      mots: `apuntar | noter | Voy a apuntar su número. | Je vais noter votre numéro.
+extensión 12 | poste 12 | Marque la extensión 12. | Composez le poste 12.
+llamada perdida | appel manqué | Tengo una llamada perdida. | J'ai un appel manqué.
+prefijo telefónico | indicatif | El prefijo telefónico de España es 34. | L'indicatif de l'Espagne est 34.
+fijo | téléphone fixe | Ya no tengo fijo en casa. | Je n'ai plus de fixe à la maison.
+línea ocupada | ligne occupée | Siempre está la línea ocupada. | La ligne est toujours occupée.
+operadora | standardiste | La operadora fue muy amable. | La standardiste a été très aimable.
+deletrear | épeler | ¿Puede deletrear su apellido? | Pouvez-vous épeler votre nom ?
+arroba | arobase | Es ana, arroba, correo punto es. | C'est ana, arobase, correo point es.
+guion bajo | tiret du bas | Lleva un guion bajo en medio. | Il y a un tiret du bas au milieu.
+mayúscula | majuscule | Se escribe con mayúscula. | Ça s'écrit avec une majuscule.
+minúsculas | minuscules | Todo en minúsculas, por favor. | Tout en minuscules, s'il vous plaît.
+altavoz del móvil | haut-parleur du portable | Pon el altavoz del móvil. | Mets le haut-parleur du portable.
+silencio incómodo | silence gênant | Hubo un silencio incómodo. | Il y a eu un silence gênant.
+devolver la llamada | rappeler (en réponse) | Le voy a devolver la llamada. | Je vais vous rappeler.
+de su parte | de votre part | Se lo digo de su parte. | Je le lui dis de votre part.`,
+      l: lect("Le message mal pris", "Mi compañero Diego apunta los mensajes en papelitos. Ayer encontré uno en mi mesa: «Ha llamado López. Devolver la llamada. Urgente». Hay cuatro López entre mis clientes. Llamé al primero: no había llamado, pero me contó sus vacaciones. El segundo tenía la línea ocupada. El tercero me colgó. El cuarto era simpático, pero tampoco había sido él. Al final se lo pregunté a Diego. «Ah —me dijo—, López, la de la pizzería. Tu pizza estaba lista».", "Mon collègue Diego note les messages sur des petits papiers. Hier j'en ai trouvé un sur mon bureau : « López a appelé. Rappeler. Urgent ». J'ai quatre López parmi mes clients. J'ai appelé le premier : il n'avait pas appelé, mais il m'a raconté ses vacances. Le deuxième avait la ligne occupée. Le troisième m'a raccroché au nez. Le quatrième était sympathique, mais ce n'était pas lui non plus. À la fin, je l'ai demandé à Diego. « Ah, m'a-t-il dit, López, celle de la pizzeria. Ta pizza était prête. »", `Qu'est-ce qui manquait dans le message ? | Quel López avait appelé | L'heure de la réunion | Le nom de Diego
+Qui avait appelé ? | La pizzeria | Un client | Le directeur`),
+    }),
   ],
   mission: { titre: "Mission : l'appel difficile", lieu: "Central de Llamadas", role: "répond au service client", lignes: [
     dit("Atención al cliente, ¿dígame?", "Service client, j'écoute ?"),
@@ -465,6 +530,44 @@ además | en plus | Además, estaba lloviendo. | En plus, il pleuvait.`,
       l: lect("Déclaration d'accident", "El martes por la mañana circulaba por la avenida del Puerto. Llovía mucho y había poca visibilidad. Sin embargo, iba despacio. En ese momento, una gaviota entró por la ventanilla con un bocadillo. Aunque frené enseguida, choqué contra un banco. No hubo heridos. La gaviota se marchó sin dejar sus datos, pero dejó el bocadillo. Un testigo, el señor Soto, lo vio todo. Todavía se está riendo. Adjunto fotos de los daños y del bocadillo.", "Mardi matin, je circulais sur l'avenue du Port. Il pleuvait beaucoup et la visibilité était mauvaise. Cependant, je roulais lentement. À ce moment-là, une mouette est entrée par la vitre avec un sandwich. J'ai freiné aussitôt, mais j'ai heurté un banc. Il n'y a pas eu de blessés. La mouette est partie sans laisser ses coordonnées, mais elle a laissé le sandwich. Un témoin, monsieur Soto, a tout vu. Il rit encore. Je joins des photos des dégâts et du sandwich.", `Qu'est-ce qui a causé l'accident ? | Une mouette | La vitesse | Un piéton
 Contre quoi la voiture a-t-elle heurté ? | Un banc | Un arbre | Une autre voiture
 Qui est monsieur Soto ? | Un témoin | L'assureur | Le conducteur`),
+    }),
+    lecon("garage-5", "Tout s'est cassé", "se me ha caído", {
+      n: [
+        note("Quand un accident arrive sans le vouloir : <b>se me ha caído</b> = ça m'est tombé des mains. On ne dit pas « je l'ai cassé », mais « ça s'est cassé à moi » : <b>se me ha roto</b>. C'est poli, et bien pratique !", "Se me ha caído el móvil.", "Mon portable m'est tombé des mains.",
+          t("Se ___ ha roto el vaso. (à moi)", "J'ai cassé le verre sans le vouloir.", "me"),
+          q("« Tu as oublié tes clés » (sans le vouloir) :", "Se te han olvidado las llaves. | Te olvidas a las llaves. | Se han olvidado a ti.")),
+        note("Le verbe s'accorde avec <b>la chose</b>, pas avec toi : se me ha roto <b>el vaso</b>, se me <b>han</b> roto <b>las gafas</b>.", "Se nos han acabado las pilas.", "On n'a plus de piles.",
+          t("Se me ___ perdido las llaves. (haber)", "J'ai perdu mes clés.", "han"),
+          q("Choisis :", "Se le ha caído el casco. | Se le han caído el casco. | Se lo ha caído el casco.")),
+      ],
+      mots: `reventar | éclater | La rueda va a reventar. | Le pneu va éclater.
+arranque | démarrage | El arranque es lento. | Le démarrage est lent.
+faros | phares | Enciende los faros. | Allume les phares.
+parabrisas | pare-brise | El parabrisas está sucio. | Le pare-brise est sale.
+retrovisor | rétroviseur | Mira por el retrovisor. | Regarde dans le rétroviseur.
+intermitente | clignotant | Pon el intermitente. | Mets le clignotant.
+claxon | klaxon | No toques el claxon. | Ne klaxonne pas.
+pedal | pédale | El pedal está duro. | La pédale est dure.
+marcha atrás | marche arrière | Mete la marcha atrás. | Passe la marche arrière.
+casco | casque | Ponte el casco. | Mets ton casque.
+pinchar una rueda | crever un pneu | Es fácil pinchar una rueda aquí. | On crève facilement un pneu ici.
+rozar | frôler, érafler | Cuidado, vas a rozar la pared. | Attention, tu vas érafler le mur.
+abolladura | bosse (sur une voiture) | Tiene una abolladura en la puerta. | Il y a une bosse sur la portière.
+desguace | casse auto | Lo llevaron al desguace. | On l'a emmenée à la casse.
+revisión | contrôle, entretien | El coche necesita una revisión. | La voiture a besoin d'un entretien.
+quedarse sin gasolina | tomber en panne d'essence | Es horrible quedarse sin gasolina de noche. | C'est horrible de tomber en panne d'essence la nuit.`,
+      d: dial("Rien n'est de ma faute", 1.18, "A=mateo,B=ana", `A | ¿Qué le ha pasado al coche? | Qu'est-ce qui est arrivé à la voiture ?
+B | Nada grave. Se me ha roto un faro. | Rien de grave. Un phare s'est cassé.
+A | ¿Y el retrovisor? | Et le rétroviseur ?
+B | Se me ha caído. | Il est tombé.
+A | ¿Solo? | Tout seul ?
+B | Bueno, había una pared cerca. | Bon, il y avait un mur pas loin.
+A | ¿Y esta abolladura? | Et cette bosse ?
+B | Esa ya estaba. Creo. | Celle-là, elle y était déjà. Je crois.
+A | Ana, el coche es nuevo. | Ana, la voiture est neuve.
+B | Por eso, se me había olvidado que era más ancho. | Justement, j'avais oublié qu'elle était plus large.`, `Que dit Ana du phare ? | Il s'est cassé | Il est neuf | Il est allumé
+Quel est le vrai problème ? | Elle a frotté un mur | La voiture est vieille | On lui a volé le rétroviseur
+Quelle est son excuse à la fin ? | La voiture est plus large que l'ancienne | Il faisait nuit | Elle n'a pas le permis`),
     }),
   ],
   mission: { titre: "Mission : sauver la voiture", lieu: "El Taller de Diego", role: "t'accompagne au garage et joue le mécano", lignes: [

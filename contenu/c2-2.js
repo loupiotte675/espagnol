@@ -141,6 +141,35 @@ B | O sea, que la gramática salva vidas. | Donc la grammaire sauve des vies.
 A | Y las complica. «Vamos a comer, Diego» y «Vamos a comer Diego» no son la misma cena. | Et elle les complique. « On va manger, Diego » et « On va manger Diego », ce n'est pas le même dîner.`, `Qu'a fait le messager ? | Il a déplacé la virgule | Il a brûlé la lettre | Il a libéré le prisonnier lui-même
 Quelle est la différence entre les deux dîners ? | Diego est invité, ou il est au menu | Le lieu change | L'heure change`),
     }),
+    lecon("universidad-5", "Résumer sans trahir", "a juicio del autor", {
+      n: [
+        note("Rendre la pensée d'un autre sans la prendre à son compte : <b>a juicio del autor</b>, <b>según sostiene</b>, <b>a decir de</b>. Et choisir le verbe : <b>afirma</b> (neutre), <b>sostiene</b> (il défend), <b>pretende</b> (tu n'y crois pas), <b>demuestra</b> (tu y crois).", "A juicio del autor, la crisis era evitable.", "De l'avis de l'auteur, la crise était évitable.",
+          q("Tu n'es pas convaincu par l'auteur :", "pretende que | demuestra que | prueba que"),
+          t("A ___ del autor, no hay solución.", "De l'avis de l'auteur, il n'y a pas de solution.", "juicio")),
+        note("Condenser : on remplace une phrase entière par un <b>nom</b> qui l'attrape. « Los precios subieron. <b>Dicha subida</b>… » ou « <b>este fenómeno</b>, <b>tal decisión</b>, <b>semejante postura</b>… » On évite ainsi de répéter.", "Tal decisión sorprendió a todos.", "Une telle décision surprit tout le monde.",
+          t("Dimitió. ___ decisión sorprendió. (telle)", "Il démissionna. Une telle décision surprit.", "Tal", "Dicha", "Semejante"),
+          q("« Los alumnos protestaron. … duró un mes. »", "Dicha protesta | El dicho alumno | Lo protestado")),
+      ],
+      mots: `síntesis | synthèse | Es una síntesis excelente. | C'est une excellente synthèse.
+condensar | condenser | Hay que condensar cinco páginas en una. | Il faut condenser cinq pages en une.
+parafrasear | paraphraser | Mejor parafrasear que copiar. | Mieux vaut paraphraser que copier.
+bibliografía | bibliographie | Falta la bibliografía. | Il manque la bibliographie.
+nota al pie | note de bas de page | Lo aclara una nota al pie. | Une note de bas de page l'explique.
+corpus | corpus | El corpus incluye cien cartas. | Le corpus comprend cent lettres.
+semejante | pareil, semblable | Nunca vi semejante error. | Je n'ai jamais vu une erreur pareille.
+extrapolar | extrapoler | No conviene extrapolar los datos. | Il ne faut pas extrapoler les données.
+inferir | inférer, déduire | De ahí podemos inferir la causa. | On peut en déduire la cause.
+postulado | postulat | Parte de un postulado falso. | Il part d'un postulat faux.
+corroborar | corroborer | Otro estudio puede corroborar la idea. | Une autre étude peut corroborer l'idée.
+empírico | empirique | Falta un estudio empírico. | Il manque une étude empirique.
+sucinto | succinct | Hizo un resumen sucinto. | Il fit un résumé succinct.
+prolijo | prolixe | Su estilo es prolijo. | Son style est prolixe.
+soslayado | esquivé, éludé | Es un problema soslayado por todos. | C'est un problème éludé par tous.
+a juicio de | de l'avis de | A juicio de muchos, tiene razón. | De l'avis de beaucoup, il a raison.`,
+      l: lect("Compte rendu d'un livre sur la lenteur", "En su último ensayo, la autora sostiene que la prisa no es una consecuencia de la vida moderna, sino su ideología. A su juicio, hemos confundido la velocidad con la importancia: quien no corre parece no tener nada que hacer. Dicha confusión explicaría, según ella, desde la comida rápida hasta los mensajes sin saludo. El argumento seduce, aunque se apoya en un corpus discutible, a saber, las quejas de sus propios amigos. Tampoco se detiene en quienes corren por necesidad, no por moda. Con todo, el libro cumple lo que promete. Lo terminé en cuatro meses; no recuerdo mejor homenaje a su tesis.", "Dans son dernier essai, l'autrice soutient que la hâte n'est pas une conséquence de la vie moderne, mais son idéologie. À son avis, nous avons confondu la vitesse et l'importance : qui ne court pas semble n'avoir rien à faire. Cette confusion expliquerait, selon elle, aussi bien la restauration rapide que les messages sans bonjour. L'argument séduit, bien qu'il s'appuie sur un corpus discutable, à savoir les plaintes de ses propres amis. Elle ne s'arrête pas non plus sur ceux qui courent par nécessité, et non par mode. Malgré tout, le livre tient sa promesse. Je l'ai fini en quatre mois ; je ne vois pas de meilleur hommage à sa thèse.", `Quelle est la thèse de l'autrice ? | La hâte est une idéologie | Il faut manger lentement | Les amis se plaignent trop
+Quelle critique lui fait-on ? | Ses preuves sont fragiles | Le livre est trop court | Elle court trop
+Quel est le trait final ? | Il a lu le livre très lentement | Il ne l'a pas fini | Il l'a lu en courant`),
+    }),
   ],
   mission: { titre: "Mission : la soutenance", lieu: "Aula Magna", role: "préside le jury avec un grand sourire", lignes: [
     dit("Bienvenido. Su tesis: «Elogio de la pereza». Preséntela.", "Bienvenue. Votre thèse : « Éloge de la paresse ». Présentez-la."),
@@ -298,6 +327,44 @@ B | Apoyo la moción. | J'appuie la motion.
 C | Primer acuerdo de la legislatura. | Premier accord de la législature.`, `Que reproche Pablo à Carmen ? | D'être longue et confuse | D'être brève | De mentir
 Sur quoi s'accordent-ils ? | Le dîner | Le budget | La loi`),
     }),
+    lecon("parlamento-5", "Répondre sous le feu", "no me ha dejado terminar", {
+      n: [
+        note("Tenir tête sans crier : <b>Permítame que termine</b> (laissez-moi finir), <b>Con todos mis respetos</b>, <b>No ponga en mi boca palabras que no he dicho</b>. <b>Permitir que</b>, <b>dejar que</b> + subjonctif.", "No ponga en mi boca lo que no he dicho.", "Ne me faites pas dire ce que je n'ai pas dit.",
+          t("Permítame que se lo ___. (explicar)", "Permettez-moi de vous l'expliquer.", "explique"),
+          q("On déforme tes propos :", "No ponga palabras en mi boca. | Tiene usted buena boca. | Cierre la boca.")),
+        note("Esquiver en élégance, ou repérer l'esquive : <b>Me alegra que me haga esa pregunta</b> (je gagne du temps), <b>Lo verdaderamente importante es…</b> (je change de sujet), <b>No me consta</b> (je ne suis pas au courant… officiellement).", "Me alegra que me haga esa pregunta.", "Je suis ravi que vous me posiez cette question.",
+          q("« Lo verdaderamente importante es otra cosa » :", "Il esquive la question | Il répond franchement | Il s'excuse"),
+          t("Me alegra que me ___ esa pregunta. (hacer, usted)", "Je suis ravi que vous me posiez la question.", "haga")),
+      ],
+      mots: `alusión | allusion, mise en cause | Pido la palabra por alusión personal. | Je demande la parole car j'ai été mis en cause.
+contraataque | contre-attaque | Preparó un contraataque verbal. | Il prépara une contre-attaque verbale.
+evasiva | réponse évasive | Respondió con otra evasiva. | Il répondit par une autre esquive.
+comparecencia | audition, déclaration publique | La comparecencia duró dos horas. | L'audition dura deux heures.
+bancada | travée, groupe de députés | Aplaudió toda la bancada. | Toute la travée applaudit.
+hemiciclo | hémicycle | El hemiciclo estaba medio vacío. | L'hémicycle était à moitié vide.
+abucheo | huées | Se oyó un largo abucheo. | On entendit de longues huées.
+improperio | injure | Retiró el improperio. | Il retira l'injure.
+intachable | irréprochable | Su conducta es intachable. | Sa conduite est irréprochable.
+desfachatez | culot, effronterie | ¡Qué desfachatez! | Quel culot !
+tergiversación | déformation des propos | Eso es una tergiversación. | C'est une déformation de mes propos.
+cesión | concession, cession | No habrá ninguna cesión más. | Il n'y aura plus aucune concession.
+bajeza | bassesse | Eso es una bajeza. | C'est une bassesse.
+retractarse | se rétracter | No piensa retractarse. | Il n'a pas l'intention de se rétracter.
+encararse con | affronter, tenir tête à | Se atrevió a encararse con el ministro. | Il osa tenir tête au ministre.
+salvar los muebles | sauver les meubles | Solo intenta salvar los muebles. | Il essaie seulement de sauver les meubles.`,
+      d: dial("Séance de questions", 1.3, "A=elena,B=javier", `A | Señor ministro, ¿dónde está el puente que prometió? | Monsieur le ministre, où est le pont que vous avez promis ?
+B | Me alegra que me haga esa pregunta. | Je suis ravi que vous me posiez cette question.
+A | Es la sexta vez que se la hago. | C'est la sixième fois que je vous la pose.
+B | Lo verdaderamente importante es el río. | Ce qui importe vraiment, c'est la rivière.
+A | El río ya estaba, señoría. | La rivière était déjà là, cher collègue.
+B | Permítame que termine: gracias a este Gobierno, sigue estando. | Laissez-moi finir : grâce à ce gouvernement, elle y est toujours.
+A | ¿Es usted consciente de su desfachatez? | Avez-vous conscience de votre culot ?
+B | No me consta. | Je n'en ai pas connaissance.
+A | Entonces, ¿habrá puente o no? | Alors, il y aura un pont, oui ou non ?
+B | Habrá, sin ninguna duda, dos orillas. | Il y aura, sans aucun doute, deux rives.`, `Comment le ministre esquive-t-il ? | Il parle de la rivière | Il quitte la salle | Il accuse les travaux
+De quoi se vante-t-il ? | D'une chose qu'il n'a pas faite | D'avoir fini le pont | D'avoir nagé
+Que veut dire « habrá dos orillas » ? | Il n'y aura pas de pont | Il y aura deux ponts | Le pont est prêt`),
+    }),
   ],
   mission: { titre: "Mission : ton discours", lieu: "Tribuna del Parlamento", role: "a écrit la moitié du discours, le reste est à toi", lignes: [
     dit("Trescientos escaños te miran. Abre con fuerza.", "Trois cents sièges te regardent. Ouvre avec force."),
@@ -450,6 +517,35 @@ C | Pues mañana lo espero. Hay rebajas. | Eh bien demain, je l'attends. C'est l
 D | No es un adiós. Es un hasta luego con muchas subordinadas. | Ce n'est pas un adieu. C'est un à bientôt avec beaucoup de subordonnées.`, `De qui parlent-ils ? | De toi, l'élève | De Pablo | D'un client perdu
 Quelle confusion avait amusé Carmen ? | Camisa et cama | Café et leche | Tren et andén
 Que veut dire Mateo ? | On n'a jamais fini d'apprendre une langue | Il faut se lever tôt | La langue est neuve`),
+    }),
+    lecon("mirador-5", "Le temps retrouvé", "olía a pan y a lluvia", {
+      n: [
+        note("Les cinq sens ouvrent la mémoire : <b>oler a</b>, <b>saber a</b>, <b>sonar a</b> (sentir, avoir le goût, faire penser à). Toujours <b>a</b>, sans article : <b>olía a pan</b>, <b>sabía a verano</b>.", "La casa olía a pan y a lluvia.", "La maison sentait le pain et la pluie.",
+          t("Aquella sopa sabía ___ infancia.", "Cette soupe avait un goût d'enfance.", "a"),
+          q("« Ça sent le brûlé » :", "Huele a quemado. | Huele el quemado. | Siente quemado.")),
+        note("<b>Soler</b> à l'imparfait dit l'habitude perdue : <b>solía sentarse</b> aquí = il s'asseyait toujours ici. Et <b>quedar</b> dit ce qui reste : <b>apenas quedaba</b> el olor.", "Solíamos cenar en el patio.", "Nous dînions d'habitude dans la cour.",
+          t("Mi abuelo ___ silbar al volver a casa. (soler)", "Mon grand-père sifflait d'habitude en rentrant.", "solía"),
+          q("« Solía » marque :", "une habitude passée | une action unique | un ordre")),
+      ],
+      mots: `evocar | évoquer | Basta un olor para evocar una casa. | Une odeur suffit à évoquer une maison.
+evocador | évocateur | Es un título evocador. | C'est un titre évocateur.
+niñez | enfance | Pasó la niñez junto al río. | Il passa son enfance près de la rivière.
+desdibujarse | s'estomper | Su cara empieza a desdibujarse. | Son visage commence à s'estomper.
+reminiscencia | réminiscence | Es una reminiscencia de otra época. | C'est une réminiscence d'une autre époque.
+tacto áspero | toucher rugueux | Recuerdo el tacto áspero de sus manos. | Je me souviens du toucher rugueux de ses mains.
+jazmín | jasmin | El patio olía a jazmín. | La cour sentait le jasmin.
+mecedora | fauteuil à bascule | La mecedora sigue junto a la ventana. | Le fauteuil à bascule est toujours près de la fenêtre.
+desvencijado | délabré, branlant | Había un piano desvencijado. | Il y avait un piano délabré.
+herrumbre | rouille | La verja está llena de herrumbre. | La grille est pleine de rouille.
+verja | grille (portail) | Empujé la verja despacio. | Je poussai doucement la grille.
+penumbroso | plongé dans la pénombre | Era un pasillo penumbroso. | C'était un couloir plongé dans la pénombre.
+crepúsculo | crépuscule | Volvíamos con el crepúsculo. | Nous rentrions au crépuscule.
+arrullo | berceuse, roucoulement | Me dormía con el arrullo del agua. | Je m'endormais bercé par l'eau.
+irrecuperable | irrécupérable | Aquel tiempo es irrecuperable. | Ce temps-là est irrécupérable.
+atesorar | garder comme un trésor | Hay que atesorar estos momentos. | Il faut garder ces moments comme un trésor.`,
+      l: lect("La maison de la rue du Puits", "Volví a la casa cuarenta años después, con la llave oxidada y sin demasiadas esperanzas. La verja se quejó como solía. Todo era más pequeño: el patio, el limonero, la mecedora en la que mi abuela solía desgranar guisantes y chismes. Las voces se habían desdibujado; intenté evocar la suya y solo me vino el ruido de los guisantes al caer en el barreño. Iba a marcharme cuando empezó a llover, y entonces, del suelo, de las piedras, subió aquel olor. Olía a tierra, a jazmín, a merienda. Durante un segundo no hubo cuarenta años. Alguien, estoy seguro, me gritó desde la cocina que me limpiara los zapatos. Me los limpié.", "Je suis retourné à la maison quarante ans après, avec la clé rouillée et sans grand espoir. La grille s'est plainte comme à son habitude. Tout était plus petit : la cour, le citronnier, le fauteuil à bascule où ma grand-mère écossait d'habitude les petits pois et les commérages. Les voix s'étaient estompées ; j'ai essayé d'évoquer la sienne et seul m'est venu le bruit des petits pois tombant dans la bassine. J'allais partir quand il s'est mis à pleuvoir, et alors, du sol, des pierres, est montée cette odeur. Ça sentait la terre, le jasmin, le goûter. Pendant une seconde, il n'y a pas eu quarante ans. Quelqu'un, j'en suis sûr, m'a crié depuis la cuisine de m'essuyer les pieds. Je me les suis essuyés.", `Qu'est-ce qui ramène le souvenir ? | L'odeur après la pluie | Une photo | La voix de la voisine
+Que reste-t-il de la voix de la grand-mère ? | Seulement le bruit des petits pois | Tout | Une chanson
+Que montre la dernière phrase ? | Il redevient l'enfant qu'il était | Il est maniaque | Il a marché dans la boue`),
     }),
   ],
   mission: { titre: "Mission finale : la dernière page", lieu: "El Mirador de las Letras", role: "regarde le coucher de soleil avec toi", lignes: [

@@ -137,6 +137,44 @@ bienestar | bien-être | El bienestar no se compra. | Le bien-être ne s'achète
       l: lect("La sieste, encore elle", "Un estudio reciente revela que una siesta de veinte minutos mejora la memoria. Los investigadores, que siguieron a tres mil voluntarios durante seis años, advierten sin embargo de que dormir más de una hora puede tener el efecto contrario. «Insistimos en que sea corta», recalca la directora del estudio, quien reconoce que ella misma no siempre cumple la regla. La investigación también ha descubierto un dato inesperado: los participantes más felices no eran los que más dormían, sino los que lo hacían sin sentirse culpables.", "Une étude récente révèle qu'une sieste de vingt minutes améliore la mémoire. Les chercheurs, qui ont suivi trois mille volontaires pendant six ans, avertissent toutefois que dormir plus d'une heure peut avoir l'effet contraire. « Nous insistons pour qu'elle soit courte », souligne la directrice de l'étude, qui reconnaît qu'elle-même ne respecte pas toujours la règle. La recherche a aussi découvert une donnée inattendue : les participants les plus heureux n'étaient pas ceux qui dormaient le plus, mais ceux qui le faisaient sans se sentir coupables.", `Quelle est la durée idéale ? | Vingt minutes | Une heure | Plus d'une heure
 Qui étaient les plus heureux ? | Ceux qui dormaient sans culpabiliser | Ceux qui dormaient le plus | Ceux qui ne dormaient pas`),
     }),
+    lecon("actus-5", "Interviewer un témoin", "¿qué fue lo que vio?", {
+      n: [
+        note("Pour insister dans une question : <b>¿Qué fue lo que…?</b> = qu'est-ce que c'est que… ? <b>¿Qué fue lo que vio?</b> Et dans la réponse : <b>Lo que vi fue…</b> ou <b>Fue entonces cuando…</b> = c'est alors que…", "Fue entonces cuando oí el ruido.", "C'est alors que j'ai entendu le bruit.",
+          t("¿Qué fue ___ te dijo?", "Qu'est-ce qu'il t'a dit au juste ?", "lo que"),
+          q("« C'est là que je l'ai vu » :", "Fue allí donde lo vi. | Fue allí que lo vi. | Es allí cual lo vi.")),
+        note("Le discours rapporté des questions : avec <b>qué, dónde, cuándo</b>, on garde le mot : me preguntó <b>dónde</b> vivía. Pour oui/non, on met <b>si</b> : me preguntó <b>si</b> lo conocía.", "Le pregunté si había visto algo.", "Je lui ai demandé s'il avait vu quelque chose.",
+          t("Me preguntó ___ tenía miedo.", "Il m'a demandé si j'avais peur.", "si"),
+          q("« ¿Dónde estabas? » → Me preguntó…", "dónde estaba | si dónde estaba | que dónde estuve")),
+      ],
+      mots: `corresponsal | correspondant (de presse) | Es corresponsal en París. | Il est correspondant à Paris.
+enviado especial | envoyé spécial | Habla nuestro enviado especial. | Notre envoyé spécial nous parle.
+primicia | scoop | Tenemos la primicia. | On a le scoop.
+rueda de prensa | conférence de presse | La rueda de prensa es a las diez. | La conférence de presse est à dix heures.
+portavoz | porte-parole | El portavoz no quiso contestar. | Le porte-parole n'a pas voulu répondre.
+declaración | déclaration | Hizo una breve declaración. | Il a fait une brève déclaration.
+sin comentarios | sans commentaire | El ministro dijo: sin comentarios. | Le ministre a dit : sans commentaire.
+exclusiva | exclusivité | La revista compró la exclusiva. | Le magazine a acheté l'exclusivité.
+desgarrador | déchirant | Fue un relato desgarrador. | Ce fut un récit déchirant.
+damnificado | sinistré | Cada damnificado recibirá ayuda. | Chaque sinistré recevra une aide.
+catástrofe | catastrophe | Se evitó una catástrofe. | On a évité une catastrophe.
+de primera mano | de première main | Es información de primera mano. | C'est une information de première main.
+fuente fiable | source fiable | Necesito una fuente fiable. | Il me faut une source fiable.
+hemeroteca | archives de presse | Lo encontré en la hemeroteca. | Je l'ai trouvé dans les archives de presse.
+emitir | diffuser | Van a emitir la entrevista hoy. | Ils vont diffuser l'interview aujourd'hui.
+grabadora | enregistreur | Encendió la grabadora. | Il a allumé l'enregistreur.`,
+      d: dial("Un témoin très précis", 1.22, "A=ana,B=pablo", `A | Estamos con un testigo. ¿Qué fue lo que vio usted? | Nous sommes avec un témoin. Qu'avez-vous vu exactement ?
+B | Pues mire, yo estaba comprando el pan. | Eh bien, j'étais en train d'acheter le pain.
+A | ¿Y fue entonces cuando oyó la explosión? | Et c'est alors que vous avez entendu l'explosion ?
+B | No, fue entonces cuando subieron el precio. | Non, c'est alors qu'ils ont augmenté le prix.
+A | Le preguntaba si había visto el accidente. | Je vous demandais si vous aviez vu l'accident.
+B | ¿Qué accidente? | Quel accident ?
+A | El del camión, aquí, hace una hora. | Celui du camion, ici, il y a une heure.
+B | Ah, no. Yo acabo de llegar. | Ah, non. Je viens d'arriver.
+A | Devolvemos la conexión al estudio. | Nous rendons l'antenne au studio.
+B | ¿Puedo saludar a mi madre? | Je peux saluer ma mère ?`, `De quoi parle vraiment Pablo ? | Du prix du pain | De l'explosion | Du camion
+Pourquoi est-ce un mauvais témoin ? | Il vient d'arriver | Il ment | Il a peur
+Que veut-il à la fin ? | Saluer sa mère | De l'argent | Du pain`),
+    }),
   ],
   mission: { titre: "Mission : boucler le journal", lieu: "Redacción del Diario", role: "corrige avec toi avant l'impression", lignes: [
     dit("¡Una hora para cerrar! ¿Qué ponemos en portada?", "Une heure avant le bouclage ! On met quoi à la une ?"),
@@ -292,6 +330,35 @@ oficio | métier | Es un oficio muy antiguo. | C'est un métier très ancien.`,
       l: lect("Portrait : Carmen, de la boutique à la tour", "Hace diez años, Carmen vendía camisetas en Villasol. «Se me daba bien hablar con la gente, pero soñaba con algo más», recuerda. Estudió por las noches, durmió poco y acabó aceptando unas prácticas sin sueldo. La primera empresa que montó fracasó en ocho meses. «Lloré un fin de semana entero. El lunes empecé desde cero». Hoy dirige el departamento de personal de una torre de cristal y dice que su secreto es sencillo: «No contrato currículums, contrato personas. Una vez elegí a un chico solo porque me dijo que trabajaba fatal bajo presión. Es el mejor que tengo».", "Il y a dix ans, Carmen vendait des T-shirts à Villasol. « J'étais douée pour parler avec les gens, mais je rêvais de plus », se souvient-elle. Elle a étudié le soir, peu dormi et fini par accepter un stage non payé. La première entreprise qu'elle a montée a échoué en huit mois. « J'ai pleuré tout un week-end. Le lundi, j'ai recommencé de zéro. » Aujourd'hui, elle dirige le service du personnel d'une tour de verre et dit que son secret est simple : « Je n'embauche pas des CV, j'embauche des personnes. Une fois, j'ai choisi un garçon juste parce qu'il m'a dit qu'il travaillait très mal sous pression. C'est le meilleur que j'aie. »", `Qu'est devenue sa première entreprise ? | Elle a échoué | Elle est célèbre | Elle l'a vendue
 De qui parle-t-elle à la fin ? | De Pablo | De Mateo | De son mari
 Quel est son secret ? | Embaucher des personnes, pas des CV | Dormir beaucoup | Payer peu`),
+    }),
+    lecon("entretien-5", "Le jour où tout va mal", "de haber sabido…", {
+      n: [
+        note("Garder la face avec des regrets polis : <b>tenía que haber</b> + participe = j'aurais dû : <b>tenía que haberme</b> preparado mejor. Et <b>no tenía por qué</b> = rien ne m'obligeait à.", "Tenía que haber llegado antes.", "J'aurais dû arriver plus tôt.",
+          t("Tenía que ___ llamado. (haber)", "J'aurais dû appeler.", "haber"),
+          q("« Tu n'étais pas obligé de venir » :", "No tenías por qué venir. | No tenías que por venir. | No tuviste porque venir.")),
+        note("<b>A no ser que</b> et <b>como</b> + subjonctif : <b>como</b> llegues tarde, te vas = si jamais tu arrives en retard, tu pars (menace !). Avec l'indicatif, <b>como</b> = puisque : <b>como llegué</b> tarde, me fui.", "Como no contestes, me enfado.", "Si tu ne réponds pas, je me fâche.",
+          q("Quelle phrase est une menace ?", "Como lo rompas, lo pagas. | Como está roto, no lo pago. | Lo rompió como siempre."),
+          t("Como no ___, me voy solo. (venir, tú)", "Si tu ne viens pas, je pars seul.", "vengas")),
+      ],
+      mots: `seleccionador | recruteur | El seleccionador miraba el reloj. | Le recruteur regardait sa montre.
+sala de espera | salle d'attente | La sala de espera estaba llena. | La salle d'attente était pleine.
+apretón de manos | poignée de main | Un buen apretón de manos ayuda. | Une bonne poignée de main aide.
+quedarse mudo | rester muet | Es normal quedarse mudo de los nervios. | C'est normal de rester muet à cause du trac.
+titubear | hésiter en parlant | Contestó sin titubear. | Il a répondu sans hésiter.
+trabarse | bafouiller | Suele trabarse cuando habla en público. | Il bafouille souvent quand il parle en public.
+aplomo | aplomb, assurance | Respondió con aplomo. | Elle a répondu avec aplomb.
+metedura de pata | gaffe | Fue una metedura de pata enorme. | Ce fut une énorme gaffe.
+salir del paso | s'en sortir, se débrouiller | Contó un chiste para salir del paso. | Il a raconté une blague pour s'en sortir.
+puntualidad | ponctualité | Aquí se valora la puntualidad. | Ici, on apprécie la ponctualité.
+vestimenta | tenue vestimentaire | La vestimenta es libre. | La tenue est libre.
+referencias | références | Me pidieron referencias. | On m'a demandé des références.
+sobrecualificado | surqualifié | Dicen que estoy sobrecualificado. | On dit que je suis surqualifié.
+incorporación inmediata | prise de poste immédiate | Buscan una incorporación inmediata. | Ils cherchent une prise de poste immédiate.
+segunda oportunidad | deuxième chance | Me dieron una segunda oportunidad. | On m'a donné une deuxième chance.
+descartar | écarter, éliminer | Van a descartar a dos candidatos. | Ils vont écarter deux candidats.`,
+      l: lect("L'entretien catastrophe", "Tenía que haberme levantado a las siete. Me levanté a las nueve. En el taxi me di cuenta de que llevaba un zapato negro y otro marrón. Ya en la sala de espera, un hombre muy amable me ofreció un café; se lo tiré encima. «No se preocupe», dijo, y desapareció. Cuando por fin me llamaron, allí estaba él, con la camisa manchada: era el seleccionador. Intenté decir algo inteligente, pero me quedé mudo. Entonces miró mis zapatos y se echó a reír. Levantó un pie: llevaba un calcetín azul y otro verde. «Empieza usted el lunes —me dijo—. Pero como vuelva a traer café, lo despido».", "J'aurais dû me lever à sept heures. Je me suis levé à neuf heures. Dans le taxi, je me suis rendu compte que je portais une chaussure noire et l'autre marron. Dans la salle d'attente, un homme très aimable m'a proposé un café ; je le lui ai renversé dessus. « Ne vous en faites pas », a-t-il dit, et il a disparu. Quand on m'a enfin appelé, il était là, la chemise tachée : c'était le recruteur. J'ai essayé de dire quelque chose d'intelligent, mais je suis resté muet. Alors il a regardé mes chaussures et a éclaté de rire. Il a levé un pied : il portait une chaussette bleue et l'autre verte. « Vous commencez lundi, m'a-t-il dit. Mais si jamais vous rapportez du café, je vous renvoie. »", `Qui était l'homme au café ? | Le recruteur | Un autre candidat | Le chauffeur de taxi
+Qu'est-ce qui les rapproche ? | Ils se sont tous deux habillés de travers | Ils aiment le café | Ils sont en retard
+Que signifie la dernière phrase ? | Une menace pour rire | Un refus | Une promesse d'augmentation`),
     }),
   ],
   mission: { titre: "Mission : l'entretien d'embauche", lieu: "Torre Talento, planta 12", role: "te fait passer l'entretien", lignes: [
@@ -453,6 +520,44 @@ B | O sea, que llego tarde, como siempre. | Donc j'arrive en retard, comme d'hab
 A | Tal vez tus nietos vean allí la primera puesta de sol azul. | Tes petits-enfants y verront peut-être leur premier coucher de soleil bleu.
 B | Eso sí que me ha convencido. ¿Dejan llevar dos paraguas? | Ça, ça m'a convaincue. On peut prendre deux parapluies ?`, `Que manque-t-il à Mars pour Ana ? | La mer | Le sable | Le soleil
 Qu'est-ce qui la convainc ? | Le coucher de soleil bleu | Le prix | Ses petits-enfants y habitent`),
+    }),
+    lecon("labo-5", "Les objets connectés", "cada vez que lo enciendo…", {
+      n: [
+        note("<b>Hacer que</b> + subjonctif = faire que, faire + infinitif : la alarma <b>hace que</b> todos <b>se despierten</b>. Avec <b>permitir que</b>, <b>evitar que</b>, <b>impedir que</b>, c'est pareil : subjonctif.", "El sensor evita que se abra la puerta.", "Le capteur évite que la porte s'ouvre.",
+          t("Esto permite que ___ más rápido. (ir, nosotros)", "Cela permet que nous allions plus vite.", "vayamos"),
+          q("Choisis :", "Hace que funcione mejor. | Hace que funciona mejor. | Hace funcione mejor.")),
+        note("<b>Dejar de</b> = arrêter de, <b>volver a</b> = refaire, <b>ponerse a</b> = se mettre à, <b>acabar</b> + gérondif = finir par : <b>acabé apagándolo</b> = j'ai fini par l'éteindre.", "Acabé leyendo las instrucciones.", "J'ai fini par lire la notice.",
+          t("Acabamos ___ a pie. (volver)", "On a fini par rentrer à pied.", "volviendo"),
+          q("« J'ai fini par comprendre » :", "Acabé entendiendo. | Acabé de entender ayer. | Acabé a entender.")),
+      ],
+      mots: `sensor | capteur | El sensor detecta el humo. | Le capteur détecte la fumée.
+mando a distancia | télécommande | He perdido el mando a distancia. | J'ai perdu la télécommande.
+termostato | thermostat | El termostato marca veinte grados. | Le thermostat indique vingt degrés.
+detector | détecteur | El detector no para de sonar. | Le détecteur n'arrête pas de sonner.
+reloj inteligente | montre connectée | Mi reloj inteligente cuenta mis pasos. | Ma montre connectée compte mes pas.
+asistente de voz | assistant vocal | El asistente de voz no me entiende. | L'assistant vocal ne me comprend pas.
+batería agotada | batterie à plat | Tengo la batería agotada. | Ma batterie est à plat.
+emparejar | appairer, associer | Hay que emparejar los auriculares. | Il faut appairer les écouteurs.
+huella dactilar | empreinte digitale | Se abre con la huella dactilar. | Ça s'ouvre avec l'empreinte digitale.
+cámara de vigilancia | caméra de surveillance | Hay una cámara de vigilancia. | Il y a une caméra de surveillance.
+electrodoméstico | appareil électroménager | Cada electrodoméstico gasta luz. | Chaque appareil électroménager consomme de l'électricité.
+robot de cocina | robot de cuisine | El robot de cocina hace la sopa. | Le robot de cuisine fait la soupe.
+impresión en 3D | impression 3D | La impresión en 3D es lenta. | L'impression 3D est lente.
+realidad virtual | réalité virtuelle | La realidad virtual me marea. | La réalité virtuelle me donne le tournis.
+apagado automático | arrêt automatique | Tiene apagado automático. | Il a un arrêt automatique.
+manual de uso | mode d'emploi | Nadie lee el manual de uso. | Personne ne lit le mode d'emploi.`,
+      d: dial("La maison trop intelligente", 1.22, "A=diego,B=lucia", `A | Casa, enciende la luz. | Maison, allume la lumière.
+B | ¿Con quién hablas? | Tu parles à qui ?
+A | Con la casa. Es inteligente. | À la maison. Elle est intelligente.
+B | Pues seguimos a oscuras. | Eh bien, on est toujours dans le noir.
+A | Cada vez que se lo pido, pone la lavadora. | Chaque fois que je le lui demande, elle met la machine à laver.
+B | ¿Y no hay un interruptor? | Et il n'y a pas d'interrupteur ?
+A | Lo quité. Era antiguo. | Je l'ai enlevé. C'était vieux jeu.
+B | ¿Y cómo haces para ver? | Et comment tu fais pour voir ?
+A | Acabo abriendo la nevera. | Je finis par ouvrir le frigo.
+B | Muy inteligente todo. | Tout ça est très intelligent.`, `Que fait la maison quand on demande la lumière ? | Elle lance la machine à laver | Elle ouvre le frigo | Elle répond non
+Pourquoi n'y a-t-il pas d'interrupteur ? | Diego l'a enlevé | Il est cassé | Lucía l'a pris
+Comment s'éclaire-t-il ? | Avec le frigo | Avec une bougie | Avec son portable`),
     }),
   ],
   mission: { titre: "Mission : présenter l'invention", lieu: "El Laboratorio 404", role: "teste les inventions, bras en l'air", lignes: [

@@ -146,6 +146,34 @@ B | ¿Hay otra playa cerca? | Il y a une autre plage près d'ici ?
 A | Sí, pero allí está Elena con cuarenta voluntarios. | Oui, mais là-bas il y a Elena avec quarante bénévoles.`, `Que cherchait Javier ? | La solitude | Ses voisins | Une guitare
 Qui est tout près de lui ? | Pablo et sa guitare | Elena | Personne`),
     }),
+    lecon("plage-5", "Camping et montagne", "cuanto más subes…", {
+      n: [
+        note("<b>Cuanto más… más…</b> = plus… plus… : <b>cuanto más</b> subes, <b>más</b> frío hace = plus tu montes, plus il fait froid. Et <b>cuanto menos… menos…</b> = moins… moins…", "Cuanto más camino, más hambre tengo.", "Plus je marche, plus j'ai faim.",
+          t("___ más practicas, mejor hablas.", "Plus tu pratiques, mieux tu parles.", "Cuanto"),
+          q("« Plus je dors, plus je suis fatigué » :", "Cuanto más duermo, más cansado estoy. | Más duermo, más cansado estoy. | Tanto más duermo que cansado.")),
+        note("<b>Tan… que</b> avec un adjectif, <b>tanto/tanta/tantos/tantas… que</b> avec un nom : estaba <b>tan</b> cansado <b>que</b> me dormí ; había <b>tantas</b> estrellas <b>que</b> no dormí.", "Hacía tanto calor que nos bañamos.", "Il faisait si chaud qu'on s'est baignés.",
+          t("Había ___ mosquitos que nos fuimos.", "Il y avait tellement de moustiques qu'on est partis.", "tantos"),
+          q("Choisis :", "Era tan bonito que lloré. | Era tanto bonito que lloré. | Era tan bonito como lloré.")),
+      ],
+      mots: `mochilero | routard | El mochilero duerme en la playa. | Le routard dort sur la plage.
+fogata | feu de camp | Hicimos una fogata. | On a fait un feu de camp.
+cantimplora | gourde | La cantimplora está vacía. | La gourde est vide.
+cima | sommet | Llegamos a la cima a las ocho. | On est arrivés au sommet à huit heures.
+refugio | refuge | Dormimos en un refugio. | On a dormi dans un refuge.
+picnic | pique-nique | Hacemos un picnic en el bosque. | On fait un pique-nique dans la forêt.
+nevera portátil | glacière | La bebida está en la nevera portátil. | La boisson est dans la glacière.
+prismáticos | jumelles | Vi un águila con los prismáticos. | J'ai vu un aigle avec les jumelles.
+excursionista | randonneur | Un excursionista nos ayudó. | Un randonneur nous a aidés.
+sudor | sueur | Tengo la frente llena de sudor. | J'ai le front plein de sueur.
+ampolla | ampoule (au pied) | Tengo una ampolla en el pie. | J'ai une ampoule au pied.
+repelente | anti-moustique | Olvidé el repelente. | J'ai oublié l'anti-moustique.
+empinado | raide, pentu | El camino es muy empinado. | Le chemin est très raide.
+estrellado | étoilé | El cielo estaba estrellado. | Le ciel était étoilé.
+montar la tienda | monter la tente | Tardamos una hora en montar la tienda. | On a mis une heure à monter la tente.
+al aire libre | en plein air | Me gusta dormir al aire libre. | J'aime dormir en plein air.`,
+      l: lect("La nuit au sommet", "Subimos a la cima de noche para ver salir el sol. El camino era tan empinado que nadie hablaba. Cuanto más subíamos, más frío hacía. A las cinco llegamos y nos sentamos en silencio. Había tantas estrellas que mi hermano apagó la linterna. A las siete, por fin, todo se volvió naranja. Hice cien fotos. Al bajar, me di cuenta: había dejado el dedo delante de la cámara en todas. Mi hermano se rio tanto que se cayó. «No importa —me dijo—, las mejores fotos las llevamos dentro».", "On est montés au sommet de nuit pour voir le lever du soleil. Le chemin était si raide que personne ne parlait. Plus on montait, plus il faisait froid. À cinq heures on est arrivés et on s'est assis en silence. Il y avait tant d'étoiles que mon frère a éteint la lampe. À sept heures, enfin, tout est devenu orange. J'ai fait cent photos. En redescendant, je m'en suis rendu compte : j'avais laissé mon doigt devant l'objectif sur toutes. Mon frère a tellement ri qu'il est tombé. « Ce n'est pas grave, m'a-t-il dit, les meilleures photos, on les porte en nous. »", `Pourquoi personne ne parlait ? | Le chemin était trop raide | Ils étaient fâchés | Il pleuvait
+Quel est le problème des photos ? | Un doigt devant l'objectif | Il faisait trop noir | L'appareil est tombé`),
+    }),
   ],
   mission: { titre: "Mission : ta meilleure histoire", lieu: "La Playa del Faro", role: "veut tout savoir de tes vacances", lignes: [
     dit("¡Siéntate en la sombra! Cuéntame tu último viaje.", "Assieds-toi à l'ombre ! Raconte-moi ton dernier voyage."),
@@ -306,6 +334,45 @@ B | Me suena esa historia. | Cette histoire me dit quelque chose.
 A | Lo mejor es que todavía lo buscan en Portugal. | Le mieux, c'est qu'on le cherche encore au Portugal.`, `Depuis quand la princesse attend-elle ? | Le XVe siècle | Un an | Hier
 À qui fait penser le fiancé ? | À Diego et son raccourci | À Mateo | À Pablo`),
     }),
+    lecon("location-5", "Comparer et choisir", "más caro de lo que pensaba", {
+      n: [
+        note("Pour comparer avec une idée ou une phrase : <b>más… de lo que</b> + verbe. Es <b>más caro de lo que</b> pensaba = c'est plus cher que je ne pensais. (Avec un simple nom, c'est <b>que</b> : más caro <b>que</b> el tren.)", "Es más fácil de lo que parece.", "C'est plus facile que ça en a l'air.",
+          t("Es más grande de ___ creía.", "C'est plus grand que je ne croyais.", "lo que"),
+          q("« C'est mieux que je ne pensais » :", "Es mejor de lo que pensaba. | Es mejor que pensaba de. | Es más mejor que lo pensaba.")),
+        note("Avec un <b>nombre</b>, c'est <b>más de</b> : <b>más de</b> cien euros = plus de cent euros. Mais <b>no… más que</b> = ne… que : <b>no</b> tengo <b>más que</b> diez euros = je n'ai que dix euros.", "Cuesta más de doscientos euros.", "Ça coûte plus de deux cents euros.",
+          t("Tardamos más ___ tres horas.", "On a mis plus de trois heures.", "de"),
+          q("« Je n'ai que cinq minutes » :", "No tengo más que cinco minutos. | Tengo más de cinco minutos. | No tengo más de que cinco minutos.")),
+      ],
+      mots: `tarifa | tarif | La tarifa incluye el seguro. | Le tarif inclut l'assurance.
+recargo | supplément | Hay un recargo por la noche. | Il y a un supplément la nuit.
+kilometraje | kilométrage | El kilometraje es ilimitado. | Le kilométrage est illimité.
+ilimitado | illimité | El tiempo no es ilimitado. | Le temps n'est pas illimité.
+depósito lleno | plein (réservoir) | Hay que devolverlo con el depósito lleno. | Il faut la rendre avec le plein.
+cambio manual | boîte manuelle | Prefiero el cambio manual. | Je préfère la boîte manuelle.
+todoterreno | tout-terrain, 4×4 | Alquilamos un todoterreno. | On a loué un 4×4.
+furgoneta | camionnette, fourgonnette | Cabe todo en la furgoneta. | Tout rentre dans la fourgonnette.
+caravana | caravane | Viajan en caravana. | Ils voyagent en caravane.
+silla infantil | siège enfant | Necesito una silla infantil. | J'ai besoin d'un siège enfant.
+arañado | rayé | El lado izquierdo está arañado. | Le côté gauche est rayé.
+comparar | comparer | Voy a comparar los precios. | Je vais comparer les prix.
+rebajado | en promotion | Está rebajado esta semana. | C'est en promotion cette semaine.
+conveniente | pratique, qui convient | Es la hora más conveniente. | C'est l'heure qui convient le mieux.
+de sobra | largement, en trop | Tenemos tiempo de sobra. | On a largement le temps.
+tener prisa | être pressé | No me gusta tener prisa. | Je n'aime pas être pressé.`,
+      d: dial("Le prix qui grossit", 1.2, "A=carmen,B=pablo", `A | El coche cuesta veinte euros al día. | La voiture coûte vingt euros par jour.
+B | ¡Es más barato de lo que pensaba! | C'est moins cher que je ne pensais !
+A | Más el seguro, claro. | Plus l'assurance, bien sûr.
+B | Claro. | Bien sûr.
+A | Y hay un recargo por recogerlo aquí. | Et il y a un supplément pour la prendre ici.
+B | ¿Dónde más se puede recoger? | On peut la prendre où, sinon ?
+A | En ningún sitio. | Nulle part.
+B | ¿Cuánto es en total? | Ça fait combien en tout ?
+A | Un poco más de setenta. | Un peu plus de soixante-dix.
+B | No tengo más que cincuenta. | Je n'ai que cinquante.
+A | Entonces le recomiendo una bicicleta. | Alors je vous recommande un vélo.`, `Que pense Pablo du premier prix ? | C'est moins cher que prévu | C'est trop cher | C'est normal
+Pourquoi le supplément est-il absurde ? | On ne peut la prendre nulle part ailleurs | La voiture est rayée | Il n'y a pas d'assurance
+Combien a Pablo ? | Cinquante euros | Soixante-dix euros | Vingt euros`),
+    }),
   ],
   mission: { titre: "Mission : la route des villages", lieu: "Coches Rápidos", role: "tient l'agence et reste au téléphone", lignes: [
     dit("¡Buenas! ¿Qué tipo de coche buscas?", "Salut ! Quel type de voiture cherches-tu ?"),
@@ -465,6 +532,35 @@ A | Según la policía, vinieron cuatro personas. | Selon la police, quatre pers
 B | Sí, pero aplaudieron como si fueran cuatro mil. | Oui, mais elles ont applaudi comme si elles étaient quatre mille.
 A | Una era tu madre. | L'une d'elles était ta mère.`, `Combien de personnes sont venues ? | Quatre | Quatre mille | Aucune
 Quand a eu lieu le concert ? | Au début du mois | Hier | À la fin du mois`),
+    }),
+    lecon("infos-5", "Un fait divers", "resulta que…", {
+      n: [
+        note("Raconter une info, c'est trois temps : le <b>décor</b> à l'imparfait (<b>dormía</b>), l'<b>événement</b> au passé simple (<b>entró</b>), et ce qui s'était passé <b>avant</b> au plus-que-parfait (<b>había olvidado</b>).", "El ladrón se durmió en la casa que había robado.", "Le voleur s'est endormi dans la maison qu'il avait cambriolée.",
+          t("La policía llegó, pero el ladrón ya ___ salido. (haber)", "La police est arrivée, mais le voleur était déjà sorti.", "había"),
+          q("Pour le décor (« il pleuvait ») :", "llovía | llovió | había llovido")),
+        note("Pour lancer l'histoire à l'oral : <b>resulta que…</b> = figure-toi que…, <b>por lo visto</b> = apparemment, <b>al final</b> = finalement. Un bon récit en a toujours un !", "Por lo visto, nadie lo oyó.", "Apparemment, personne ne l'a entendu.",
+          q("« Figure-toi que c'était son frère » :", "Resulta que era su hermano. | Resultado de su hermano. | Se resulta su hermano."),
+          t("Por lo ___, fue un error.", "Apparemment, c'était une erreur.", "visto")),
+      ],
+      mots: `atraco | braquage | Hubo un atraco en el banco. | Il y a eu un braquage à la banque.
+atracador | braqueur | El atracador llevaba gafas. | Le braqueur portait des lunettes.
+patrulla | patrouille | Llegó una patrulla. | Une patrouille est arrivée.
+vecinos asustados | voisins effrayés | Hay muchos vecinos asustados. | Il y a beaucoup de voisins effrayés.
+ileso | indemne | El conductor salió ileso. | Le conducteur s'en est sorti indemne.
+incidente | incident | Fue un incidente sin gravedad. | C'était un incident sans gravité.
+bomberos | pompiers | Llamaron a los bomberos. | On a appelé les pompiers.
+sirena | sirène | Oí una sirena a lo lejos. | J'ai entendu une sirène au loin.
+derrumbe | effondrement | El derrumbe fue de noche. | L'effondrement a eu lieu la nuit.
+rescatado | sauvé, secouru | El perro fue rescatado. | Le chien a été secouru.
+testimonio | témoignage | Su testimonio es importante. | Son témoignage est important.
+curioso | curieux | Es un caso muy curioso. | C'est une affaire très curieuse.
+anónimo | anonyme | Recibieron un mensaje anónimo. | Ils ont reçu un message anonyme.
+sucedió | s'est passé | Todo sucedió muy rápido. | Tout s'est passé très vite.
+por lo visto | apparemment | Por lo visto, no hay heridos. | Apparemment, il n'y a pas de blessés.
+de pronto | tout à coup | De pronto, se apagó la luz. | Tout à coup, la lumière s'est éteinte.`,
+      l: lect("Le voleur le plus fatigué", "Un hombre fue detenido ayer en Puerto Azul de una forma muy curiosa. Había entrado de noche en una casa vacía. Por lo visto, llevaba dos días sin dormir. Vio el sofá, se sentó «solo un momento» y se durmió. Cuando los dueños volvieron por la mañana, el hombre todavía dormía, con una manta y el gato encima. Llamaron a la policía sin hacer ruido. «Resulta que hasta había fregado los platos», cuenta la dueña. El gato, según los vecinos, está triste desde entonces.", "Un homme a été arrêté hier à Puerto Azul d'une façon très curieuse. Il était entré de nuit dans une maison vide. Apparemment, il n'avait pas dormi depuis deux jours. Il a vu le canapé, s'est assis « juste un moment » et s'est endormi. Quand les propriétaires sont rentrés le matin, l'homme dormait encore, avec une couverture et le chat sur lui. Ils ont appelé la police sans faire de bruit. « Figurez-vous qu'il avait même fait la vaisselle », raconte la propriétaire. Le chat, selon les voisins, est triste depuis.", `Pourquoi s'est-il endormi ? | Il n'avait pas dormi depuis deux jours | Il avait bu | Il attendait le chat
+Qu'avait-il fait avant ? | La vaisselle | Le lit | Un gâteau
+Qui le regrette ? | Le chat | La police | La propriétaire`),
     }),
   ],
   mission: { titre: "Mission : tu présentes le journal", lieu: "Canal Puerto, plató 1", role: "t'aide au journal de 21 h", lignes: [

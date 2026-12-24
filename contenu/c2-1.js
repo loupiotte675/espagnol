@@ -142,6 +142,35 @@ sin cesar | sans cesse | Habla sin cesar. | Il parle sans cesse.`,
 Pourquoi la tante pleurait-elle ? | De rire | De tristesse | À cause du violon
 Quelle est la morale ? | Le bonheur n'est pas raisonnable | Il faut partir tôt | La mer est trop loin`),
     }),
+    lecon("ateneo-5", "Le mot exact", "no es lo mismo oír que escuchar", {
+      n: [
+        note("Les <b>quasi-synonymes</b> : <b>mirar / contemplar / escrutar</b>, du neutre au plus intense ; <b>flaco / delgado / esbelto</b>, du moqueur au flatteur. Le mot juste dit la chose <b>et</b> ce que tu en penses.", "No es delgado: es enjuto.", "Il n'est pas mince : il est sec.",
+          q("Pour complimenter une silhouette :", "esbelta | flaca | escuálida"),
+          q("Du plus neutre au plus péjoratif :", "casa, casucha, tugurio | tugurio, casa, casucha | casucha, casa, tugurio")),
+        note("Les suffixes jugent : <b>-ucho</b> (casucha, papelucho) et <b>-uza</b> (gentuza) méprisent ; <b>-ón</b> grossit (cabezón) ; <b>-azo</b> admire ou frappe (golazo, portazo). Et <b>-illo</b> adoucit ou rapetisse (jefecillo : un petit chef de rien du tout).", "Vive en una casucha.", "Il vit dans une bicoque.",
+          q("« Un golazo » :", "un but magnifique | un petit but | un coup de poing"),
+          q("« Gentuza » :", "de la racaille | des gens bien | une petite foule")),
+      ],
+      mots: `esbelto | svelte | Es alto y esbelto. | Il est grand et svelte.
+escuálido | décharné | Vi un perro escuálido. | J'ai vu un chien décharné.
+contemplar | contempler | Se sentó a contemplar el mar. | Il s'est assis pour contempler la mer.
+escrutar | scruter | No dejaba de escrutar mi cara. | Il ne cessait de scruter mon visage.
+casucha | bicoque | Vivía en una casucha. | Il vivait dans une bicoque.
+tugurio | taudis, bouge | Aquel bar era un tugurio. | Ce bar était un bouge.
+gentuza | racaille | No te juntes con esa gentuza. | Ne fréquente pas cette racaille.
+golazo | but magnifique | Marcó un golazo. | Il a marqué un but magnifique.
+peyorativo | péjoratif | Es un sufijo peyorativo. | C'est un suffixe péjoratif.
+connotación | connotation | La palabra tiene otra connotación. | Le mot a une autre connotation.
+locuaz | loquace | Hoy no estás muy locuaz. | Tu n'es pas très loquace aujourd'hui.
+parlanchín | bavard | Es un niño parlanchín. | C'est un enfant bavard.
+verborrea | logorrhée | Me cansa su verborrea. | Sa logorrhée me fatigue.
+lapidario | lapidaire | Fue breve y lapidario. | Il fut bref et lapidaire.
+escueto | concis, sobre | Mandó un mensaje escueto. | Il a envoyé un message concis.
+retahíla | kyrielle | Soltó una retahíla de excusas. | Il a débité une kyrielle d'excuses.`,
+      l: lect("Le dictionnaire de ma grand-mère", "Mi abuela no tenía diccionario: lo era. Para ella nadie era simplemente flaco. Mi primo era «esbelto», porque le caía bien; el vecino, «escuálido», porque no la saludaba. Una casa podía ser un hogar, un caserón o un tugurio según quién la habitara y cuánto le debiera. Me enseñó, sin pretenderlo, que las palabras no describen el mundo: lo juzgan. El día que presenté a mi novia, esperé su veredicto con el corazón encogido. La escrutó un buen rato, dejó la aguja y dijo, escueta: «Tiene buenas manos». Lloré. Cualquiera habría entendido poca cosa; yo sabía que acababa de concederle el adjetivo más alto de su idioma.", "Ma grand-mère n'avait pas de dictionnaire : elle en était un. Pour elle, personne n'était simplement maigre. Mon cousin était « svelte », parce qu'elle l'aimait bien ; le voisin, « décharné », parce qu'il ne la saluait pas. Une maison pouvait être un foyer, une grande bâtisse ou un taudis selon qui l'habitait et combien il lui devait. Elle m'a appris, sans le vouloir, que les mots ne décrivent pas le monde : ils le jugent. Le jour où j'ai présenté ma fiancée, j'ai attendu son verdict le cœur serré. Elle l'a scrutée un bon moment, a posé son aiguille et a dit, laconique : « Elle a de bonnes mains. » J'ai pleuré. N'importe qui y aurait vu peu de chose ; moi, je savais qu'elle venait de lui accorder l'adjectif le plus haut de sa langue.", `Pourquoi le voisin est-il « escuálido » ? | Il ne la salue pas | Il est malade | Il est très grand
+Quelle leçon tire le narrateur ? | Les mots jugent autant qu'ils décrivent | Les dictionnaires sont inutiles | Il faut parler peu
+Pourquoi pleure-t-il ? | C'était un immense compliment | Elle a refusé la fiancée | Elle s'est piquée`),
+    }),
   ],
   mission: { titre: "Mission : corriger le poète", lieu: "Sala de lectura del Ateneo", role: "relit les textes avec toi", lignes: [
     dit("Un poeta nos trae su manuscrito. Empieza así: «Hice un error».", "Un poète nous apporte son manuscrit. Ça commence par : « Hice un error »."),
@@ -300,6 +329,35 @@ A | Carmen, das más miedo que yo. | Carmen, tu fais plus peur que moi.
 B | Cinco años de Derecho, vecino. | Cinq ans de droit, voisin.`, `Que fait Carmen ? | Elle traduit la colère en langue officielle | Elle refuse d'aider | Elle adoucit au point de renoncer
 Que demande Javier ? | Un remboursement | Des excuses | Un nouveau contrat`),
     }),
+    lecon("justicia-5", "Vérité et doute", "presunto culpable", {
+      n: [
+        note("La justice <b>ne juge pas avant le procès</b> : <b>el presunto autor</b>, <b>el supuesto delito</b>, <b>habría actuado solo</b>. Dans la presse espagnole soignée, on préfère <b>presunto</b> ou <b>al parecer</b> au conditionnel, plus français.", "El presunto ladrón declaró ayer.", "Le voleur présumé a témoigné hier.",
+          q("Avant le jugement, on écrit :", "el presunto estafador | el estafador | el condenado"),
+          t("Fue detenido el ___ autor del robo.", "L'auteur présumé du vol a été arrêté.", "presunto")),
+        note("Le subjonctif du doute au passé : <b>no consta que hubiera estado allí</b> = rien n'établit qu'il ait été là. De même : <b>no se ha demostrado que</b>, <b>nada indica que</b>, <b>de ser cierto</b> (si c'est vrai).", "No consta que lo supiera.", "Rien n'établit qu'il le savait.",
+          t("No consta que ___ firmado. (haber, él, passé)", "Rien n'établit qu'il ait signé.", "hubiera", "hubiese"),
+          q("« De ser cierto » :", "si c'est vrai | c'est certain | d'être sûr")),
+      ],
+      mots: `presunto | présumé | El presunto culpable guardó silencio. | Le coupable présumé a gardé le silence.
+móvil del crimen | mobile du crime | Se ignora el móvil del crimen. | On ignore le mobile du crime.
+indicio | indice | No hay ni un solo indicio. | Il n'y a pas un seul indice.
+falso testimonio | faux témoignage | Lo acusan de falso testimonio. | On l'accuse de faux témoignage.
+careo | confrontation (justice) | El juez ordenó un careo. | Le juge a ordonné une confrontation.
+sobreseer | classer sans suite | Decidieron sobreseer el caso. | Ils ont décidé de classer l'affaire.
+reincidente | récidiviste | El acusado es reincidente. | L'accusé est récidiviste.
+prescribir | être prescrit | El delito está a punto de prescribir. | Le délit est sur le point d'être prescrit.
+fallo del tribunal | jugement du tribunal | Esperan el fallo del tribunal. | Ils attendent le jugement du tribunal.
+inapelable | sans appel | La decisión es inapelable. | La décision est sans appel.
+veredicto | verdict | El veredicto fue unánime. | Le verdict fut unanime.
+unánime | unanime | Hubo un acuerdo unánime. | Il y a eu un accord unanime.
+exculpar | disculper | La carta lo va a exculpar. | La lettre va le disculper.
+inculpar | inculper, incriminer | Intentó inculpar a su socio. | Il a tenté d'incriminer son associé.
+dictamen pericial | rapport d'expert | El dictamen pericial es claro. | Le rapport d'expert est clair.
+a puerta cerrada | à huis clos | El juicio será a puerta cerrada. | Le procès aura lieu à huis clos.`,
+      l: lect("L'affaire du jambon", "Al presunto ladrón lo encontraron dormido junto al hueso. No constaba que hubiera forzado la puerta, ni había más indicio que su sonrisa. El fiscal habló de premeditación; la defensa, de hambre. Un dictamen pericial de once páginas concluyó que el jamón era, en efecto, excelente. Llamado a declarar, el tendero dudó: «De ser él, señoría, lo felicito por el gusto». El juez pidió ver la prueba, pero la prueba, por razones evidentes, ya no existía. El caso quedó sobreseído. A la salida, el acusado, un perro mediano de nombre Trueno, movió la cola con una dignidad inapelable.", "Le voleur présumé fut trouvé endormi à côté de l'os. Rien n'établissait qu'il ait forcé la porte, et il n'y avait d'autre indice que son sourire. Le procureur parla de préméditation ; la défense, de faim. Un rapport d'expert de onze pages conclut que le jambon était, en effet, excellent. Appelé à témoigner, le commerçant hésita : « Si c'est lui, monsieur le juge, je le félicite pour son goût. » Le juge demanda à voir la preuve, mais la preuve, pour des raisons évidentes, n'existait plus. L'affaire fut classée. À la sortie, l'accusé, un chien de taille moyenne nommé Trueno, remua la queue avec une dignité sans appel.", `Qui est l'accusé ? | Un chien | Le commerçant | Un voisin
+Pourquoi n'y a-t-il plus de preuve ? | Elle a été mangée | On l'a volée | Le juge l'a perdue
+Comment finit l'affaire ? | Elle est classée | Il est condamné | Il y a un nouveau procès`),
+    }),
   ],
   mission: { titre: "Mission : défendre Diego", lieu: "Sala 3 del Palacio de Justicia", role: "avocate, elle te laisse plaider", lignes: [
     dit("El caso: una cabra en zona azul. La jueza te mira. Empieza.", "L'affaire : une chèvre en zone bleue. La juge te regarde. Commence."),
@@ -456,6 +514,35 @@ trasfondo | arrière-plan, fond | Tiene un trasfondo político. | Il y a un arri
       l: lect("Pourquoi lire le Quichotte ?", "Se cita mucho y se lee poco. El Quijote empezó como una parodia: un hidalgo que pierde el juicio de tanto leer novelas. Podría haberse quedado en un chiste largo, pero algo ocurrió por el camino. El loco resulta ser el único que toma en serio la justicia, y su escudero, que solo quería una isla, acaba suplicándole que no deje de soñar. Ahí está el truco: Cervantes nos hace reír del personaje durante mil páginas para que, al final, nos avergüence un poco nuestra cordura. No es un monumento. Es un espejo con bigote.", "On le cite beaucoup et on le lit peu. Le Quichotte a commencé comme une parodie : un gentilhomme qui perd la raison à force de lire des romans. Il aurait pu en rester à une longue blague, mais quelque chose s'est produit en chemin. Le fou se révèle être le seul à prendre la justice au sérieux, et son écuyer, qui ne voulait qu'une île, finit par le supplier de ne pas cesser de rêver. Voilà l'astuce : Cervantès nous fait rire du personnage pendant mille pages pour qu'à la fin, nous ayons un peu honte de notre bon sens. Ce n'est pas un monument. C'est un miroir à moustache.", `Pourquoi le héros perd-il la raison ? | À force de lire des romans | Par amour | À la guerre
 Que demande l'écuyer à la fin ? | Que son maître continue de rêver | Une île | De l'argent
 Que veut dire « un espejo con bigote » ? | Le livre nous montre à nous-mêmes, avec humour | Le livre est vieux | Le héros se regarde souvent`),
+    }),
+    lecon("teatro-5", "Romantisme et mélancolie", "volverán las oscuras golondrinas", {
+      n: [
+        note("L'<b>hyperbate</b> déplace les mots pour la musique : « Volverán las oscuras golondrinas » (Bécquer, XIXe siècle) au lieu de « las golondrinas oscuras volverán ». Le verbe d'abord, l'adjectif avant le nom : tout prend de la hauteur.", "Cayó sobre el valle la noche callada.", "Tomba sur la vallée la nuit silencieuse.",
+          q("Remets en prose : « Llora en la sombra un violín » :", "Un violín llora en la sombra. | La sombra llora un violín. | Un violín en sombra de llorar."),
+          t("Volverán las oscuras ___.", "Les sombres hirondelles reviendront.", "golondrinas")),
+        note("L'<b>apostrophe</b> parle à ce qui ne peut pas répondre : <b>¡Oh, luna!, ¿por qué callas?</b> La <b>personnification</b> prête une âme aux choses : <b>el viento susurraba mi nombre</b>.", "¡Oh, noche!, no te vayas.", "Ô nuit, ne t'en va pas.",
+          q("« El reloj bostezaba » est une :", "personnification | hyperbole | comparaison"),
+          q("« ¡Oh, mar! » est une :", "apostrophe | métaphore | ellipse")),
+      ],
+      mots: `melancolía | mélancolie | Una dulce melancolía lo invadió. | Une douce mélancolie l'envahit.
+romanticismo | romantisme | El romanticismo ama las ruinas. | Le romantisme aime les ruines.
+ruinas | ruines | Paseaban entre las ruinas. | Ils se promenaient parmi les ruines.
+suspiros | soupirs | Sus suspiros llenaban la sala. | Ses soupirs emplissaient la salle.
+sepulcro | sépulcre | Dejó flores en el sepulcro. | Elle laissa des fleurs sur le sépulcre.
+espectro | spectre | El espectro cruzó la escena. | Le spectre traversa la scène.
+tormento | tourment | Su amor era un tormento. | Son amour était un tourment.
+desvarío | délire, égarement | Fue un desvarío de juventud. | Ce fut un égarement de jeunesse.
+ardiente | ardent | Le dirigió una mirada ardiente. | Il lui adressa un regard ardent.
+gélido | glacial | Soplaba un viento gélido. | Il soufflait un vent glacial.
+callado | silencieux | El público seguía callado. | Le public restait silencieux.
+lánguido | languissant | Tocó un vals lánguido. | Il joua une valse languissante.
+marchitarse | se faner | Las rosas van a marchitarse. | Les roses vont se faner.
+fatalidad | fatalité | Lo atribuyó a la fatalidad. | Il l'attribua à la fatalité.
+arrebato | accès, élan | Lo rompió en un arrebato de ira. | Il le déchira dans un accès de colère.
+quimera | chimère | Persigue una quimera. | Il poursuit une chimère.`,
+      l: lect("Lettre d'un amant trop poète", "Amada mía: escribo esta carta a la luz de una vela que, como yo, se consume por ti. Cayó sobre la ciudad la noche callada, y en mi ventana el viento, ese viejo chismoso, susurra tu nombre. ¡Oh, luna!, le pregunto, ¿por qué callas? La luna, prudente, no contesta. Sin ti mis días son ruinas, y mis noches, un sepulcro gélido. Volverán las golondrinas, volverán las rosas; pero ¿volverás tú con mi paraguas? Te lo presté el martes, está lloviendo, y mañana tengo dentista. Tuyo hasta la eternidad, o al menos hasta que escampe, Gustavo.", "Ma bien-aimée : j'écris cette lettre à la lumière d'une bougie qui, comme moi, se consume pour toi. Sur la ville est tombée la nuit silencieuse, et à ma fenêtre le vent, ce vieux bavard, murmure ton nom. Ô lune, lui demandé-je, pourquoi te tais-tu ? La lune, prudente, ne répond pas. Sans toi mes jours sont des ruines, et mes nuits un sépulcre glacial. Les hirondelles reviendront, les roses reviendront ; mais toi, reviendras-tu avec mon parapluie ? Je te l'ai prêté mardi, il pleut, et demain j'ai dentiste. À toi pour l'éternité, ou du moins jusqu'à ce que la pluie cesse, Gustavo.", `Que veut vraiment Gustavo ? | Son parapluie | Un rendez-vous | Des roses
+Que fait-il avec la lune ? | Une apostrophe | Une hyperbole | Une citation
+D'où vient le comique ? | Du passage du sublime au banal | Du vent bavard | De la bougie`),
     }),
   ],
   mission: { titre: "Mission : remplacer l'acteur", lieu: "Escenario del Corral", role: "te souffle le texte depuis les coulisses", lignes: [

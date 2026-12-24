@@ -141,6 +141,35 @@ dicho popular | dicton | Es solo un dicho popular. | Ce n'est qu'un dicton.`,
 Quel est le sens du dernier proverbe ? | Un malheur peut mener à du bon | Il faut se lever tôt | Il faut se taire
 Quel doute reste-t-il à la fin ? | S'il avait simplement oublié la suite | S'il aimait le vin | Si le bar marche`),
     }),
+    lecon("bar-5", "L'argent et la chance", "tirar la casa por la ventana", {
+      n: [
+        note("Les images de l'argent : <b>tirar la casa por la ventana</b> = faire des folies, <b>estar forrado</b> = être plein aux as, <b>ser un agarrado</b> = être radin, <b>pagar a escote</b> = payer chacun sa part.", "Para la boda tiraron la casa por la ventana.", "Pour le mariage, ils ont fait des folies.",
+          q("« Pagamos a escote » :", "On paie chacun sa part | On ne paie pas | On paie par carte"),
+          t("Tiraron la casa por la ___.", "Ils ont fait des folies.", "ventana")),
+        note("Et celles de la chance : <b>tocarle a uno el gordo</b> = gagner le gros lot, <b>tener buena estrella</b> = être né sous une bonne étoile, <b>de chiripa</b> = par pur coup de bol. Attention : <b>me ha tocado</b> veut dire « je l'ai gagné » ou « c'est tombé sur moi ».", "Aprobé de chiripa.", "J'ai réussi par pur coup de bol.",
+          q("« Me ha tocado fregar » :", "C'est tombé sur moi de faire la vaisselle | J'ai touché la vaisselle | J'ai gagné une éponge"),
+          t("Acertó ___ chiripa.", "Il a trouvé par pur coup de bol.", "de")),
+      ],
+      mots: `tirar la casa por la ventana | faire des folies | Hoy toca tirar la casa por la ventana. | Aujourd'hui, on fait des folies.
+estar forrado | être plein aux as | Debe de estar forrado. | Il doit être plein aux as.
+agarrado | radin (fam.) | Mi primo es muy agarrado. | Mon cousin est très radin.
+a escote | chacun sa part | Siempre pagamos a escote. | On paie toujours chacun sa part.
+el gordo | le gros lot | Sueña con que le toque el gordo. | Il rêve de gagner le gros lot.
+buena estrella | bonne étoile | Nació con buena estrella. | Il est né sous une bonne étoile.
+de chiripa | par coup de bol | Lo encontré de chiripa. | Je l'ai trouvé par coup de bol.
+de gorra | à l'œil, gratis | Siempre come de gorra. | Il mange toujours à l'œil.
+por un tubo | à foison (fam.) | Tiene problemas por un tubo. | Il a des problèmes à la pelle.
+a tocateja | comptant, rubis sur l'ongle | Pagó la casa a tocateja. | Il a payé la maison comptant.
+salir caro | coûter cher | El error le puede salir caro. | L'erreur peut lui coûter cher.
+estar pelado | être fauché | Es normal estar pelado a fin de mes. | C'est normal d'être fauché à la fin du mois.
+racha | série, passe | Pasa por una mala racha. | Il traverse une mauvaise passe.
+gafe | porte-poisse | No lo invites, es gafe. | Ne l'invite pas, il porte la poisse.
+hucha | tirelire | Rompió la hucha. | Il a cassé sa tirelire.
+propina generosa | pourboire généreux | Dejó una propina generosa. | Il a laissé un pourboire généreux.`,
+      l: lect("Le billet de loterie", "En mi oficina jugamos a la lotería todos los años, a escote. Todos menos Ramiro, que es un agarrado. «Eso nunca toca», repite. El año pasado, ni corto ni perezoso, el jefe le pagó su parte, veinte euros, sin decirle nada. Y tocó. No el gordo, pero sí lo bastante para tirar la casa por la ventana. Cuando Ramiro nos vio brindar, se puso blanco como la pared. El jefe dejó pasar una hora larguísima antes de enseñarle el papel con su nombre. Lloró, nos abrazó a todos y prometió una cena. Han pasado once meses. Seguimos esperando la cena. Algunos milagros, por lo visto, tienen límites.", "À mon bureau, nous jouons à la loterie tous les ans, chacun sa part. Tous sauf Ramiro, qui est un radin. « Ça ne tombe jamais », répète-t-il. L'an dernier, sans hésiter, le chef a payé sa part, vingt euros, sans rien lui dire. Et on a gagné. Pas le gros lot, mais assez pour faire des folies. Quand Ramiro nous a vus trinquer, il est devenu blanc comme un linge. Le chef a laissé passer une très longue heure avant de lui montrer le papier avec son nom. Il a pleuré, nous a tous embrassés et a promis un dîner. Onze mois ont passé. Nous attendons toujours le dîner. Certains miracles, apparemment, ont des limites.", `Pourquoi Ramiro a-t-il gagné ? | Le chef avait payé sa part | Il avait joué en secret | Il a volé le billet
+Pourquoi le chef a-t-il attendu une heure ? | Pour le faire mariner | Il avait perdu le papier | Il était en réunion
+Que montre la fin ? | Ramiro est toujours radin | Le dîner était très bon | Ramiro est parti`),
+    }),
   ],
   mission: { titre: "Mission : le concours de proverbes", lieu: "El Bar de los Refranes", role: "sert et arbitre le concours", lignes: [
     dit("Primera ronda. Yo empiezo y tú terminas: «Más vale pájaro en mano…»", "Premier tour. Je commence, tu finis : « Más vale pájaro en mano… »"),
@@ -301,6 +330,45 @@ B | Prefiero no entrar en detalles. | Je préfère ne pas entrer dans les détai
 A | Si no es indiscreción, ¿te arrepientes? | Si ce n'est pas indiscret, tu regrettes ?
 B | En absoluto. Allí conocí el mejor pastel de mi vida. | Pas du tout. C'est là que j'ai rencontré le meilleur gâteau de ma vie.`, `Comment Diego regardait-il sûrement la carte ? | À l'envers | Sur son téléphone | Avec une loupe
 Quelle technique utilise-t-il d'abord ? | Il gagne du temps | Il s'énerve | Il dit la vérité`),
+    }),
+    lecon("podcast-5", "Parler sans filet", "¿por dónde iba?", {
+      n: [
+        note("À l'oral, on <b>gagne du temps</b> : <b>a ver</b>, <b>pues eso</b>, <b>digamos</b>, <b>cómo te diría yo</b>, <b>es que</b>… On se <b>reprend</b> : <b>quiero decir</b>, <b>bueno, no, mejor dicho</b>. Et si on se perd : <b>¿por dónde iba?</b> = j'en étais où ?", "Perdona, ¿por dónde iba?", "Pardon, j'en étais où ?",
+          q("Tu as perdu le fil :", "¿Por dónde iba? | ¿Adónde voy? | ¿Dónde fui?"),
+          t("Es, ¿cómo te ___ yo?, un poco raro. (dire)", "C'est, comment te dire, un peu bizarre.", "diría")),
+        note("Les phrases orales mettent <b>le sujet d'abord, tout seul</b> : <b>yo, el café, ni probarlo</b> ; <b>mi hermano, lo de madrugar lo lleva fatal</b>. À l'écrit ce serait une faute ; au micro, c'est vivant.", "A mí, lo de madrugar, fatal.", "Moi, me lever tôt, c'est l'horreur.",
+          q("« Lo de Marta, ni idea » :", "L'histoire de Marta, aucune idée | Marta n'a pas d'idée | L'idée est de Marta"),
+          t("Yo, ___ de cocinar, regular.", "Moi, la cuisine, bof.", "lo")),
+      ],
+      mots: `muletilla | tic de langage | Su muletilla es «¿sabes?». | Son tic de langage : « tu vois ? ».
+perder el hilo | perdre le fil | Es fácil perder el hilo. | C'est facile de perdre le fil.
+retomar el hilo | reprendre le fil | Déjame retomar el hilo. | Laisse-moi reprendre le fil.
+de carrerilla | d'une traite, par cœur | Lo dijo de carrerilla. | Il l'a dit d'une traite.
+sin guion | sans texte préparé | Graban el programa sin guion. | Ils enregistrent l'émission sans texte.
+titubeo | hésitation | Se notó un ligero titubeo. | On a senti une légère hésitation.
+sintonía | indicatif musical | Me encanta la sintonía del programa. | J'adore le générique de l'émission.
+cuña publicitaria | spot publicitaire | Hay una cuña publicitaria cada hora. | Il y a un spot publicitaire toutes les heures.
+micrófono abierto | micro ouvert | Habló con el micrófono abierto. | Il a parlé avec le micro ouvert.
+gallo en la voz | couac, fausse note | Le salió un gallo en la voz. | Sa voix a fait un couac.
+carraspear | se racler la gorge | Empezó a carraspear. | Il s'est mis à se racler la gorge.
+afónico | aphone | Me he quedado afónico. | Je suis devenu aphone.
+trabalenguas | virelangue | Este trabalenguas es dificilísimo. | Ce virelangue est très difficile.
+gesticular | gesticuler | No para de gesticular. | Il n'arrête pas de gesticuler.
+espontáneo | spontané | Fue un aplauso espontáneo. | Ce furent des applaudissements spontanés.
+pues eso | voilà, c'est ça | Pues eso, que no vino. | Voilà, il n'est pas venu.`,
+      d: dial("Le fil perdu", 1.3, "A=elena,B=hugo", `A | Bienvenidos. Hoy, sin guion y sin red. | Bienvenue. Aujourd'hui, sans texte et sans filet.
+B | A ver, yo quería hablar de… ¿cómo os diría yo?… del silencio. | Alors, je voulais parler… comment vous dire… du silence.
+A | Muy buen tema para un pódcast. | Très bon sujet pour un podcast.
+B | Pues eso, que hablamos demasiado. Mi vecino, por ejemplo… | Voilà, on parle trop. Mon voisin, par exemple…
+A | Hugo, llevas cuatro minutos con tu vecino. | Hugo, ça fait quatre minutes que tu parles de ton voisin.
+B | Perdón. ¿Por dónde iba? | Pardon. J'en étais où ?
+A | Por el silencio. | Au silence.
+B | Exacto. Hay que saber callarse. Bueno, no, mejor dicho: hay que saber escuchar. | Exactement. Il faut savoir se taire. Enfin non, plutôt : il faut savoir écouter.
+A | Te escucho. | Je t'écoute.
+B | Eh… pues… | Euh… eh bien…
+A | Se le ha ido el hilo otra vez. Ponemos una canción. | Il a encore perdu le fil. On met une chanson.`, `Quel est le paradoxe ? | Il parle sans fin du silence | Il n'aime pas la radio | Il déteste son voisin
+Comment se corrige-t-il ? | Avec « mejor dicho » | Avec « por cierto » | Avec « sin embargo »
+Que se passe-t-il à la fin ? | Il perd encore le fil | Il chante | Il s'en va fâché`),
     }),
   ],
   mission: { titre: "Mission : l'émission de minuit", lieu: "Radio Estudio, cabina 2", role: "te passe le micro en direct", lignes: [
@@ -473,6 +541,45 @@ B | Una escuela de música. Ellas ya desafinan. | Une école de musique. Elles, 
 A | Quién nos iba a decir que papá tenía sentido del humor. | Qui aurait cru que papa avait le sens de l'humour.`, `Que contient la boîte ? | La guitare réparée | De l'argent | Une lettre
 Que vont-ils faire de la maison ? | Une école de musique | La vendre | La démolir
 Que montre la réparation de la guitare ? | Le père regrettait son geste | Il voulait la vendre | Il jouait en secret`),
+    }),
+    lecon("studio-5", "Hors-série : La fiesta", "capítulo especial", {
+      n: [
+        note("Dans une série, les gens <b>ne finissent pas leurs phrases</b> : <b>Como te pille…</b> (si je t'attrape…), <b>Si tú supieras…</b> (si tu savais…), <b>Con lo que yo he hecho…</b> (après tout ce que j'ai fait…). C'est à toi de deviner la suite.", "Si tú supieras…", "Si tu savais…",
+          q("« Como se entere tu madre… » veut dire :", "Ça va barder si elle l'apprend | Ta mère le sait déjà | Comme ta mère"),
+          t("Con ___ que yo he hecho por ti…", "Après tout ce que j'ai fait pour toi…", "lo")),
+        note("Les petits mots qui changent tout : <b>¿a que sí?</b> = pas vrai ?, <b>¿a que no?</b> = chiche !, <b>¡anda ya!</b> = arrête tes bêtises, <b>¡qué va!</b> = pas du tout, <b>¡menos mal!</b> = ouf.", "¡Anda ya, no me lo creo!", "Arrête tes bêtises, je n'y crois pas !",
+          q("« ¿A que no te atreves? » :", "Chiche ! Tu n'oseras pas | Tu n'as pas osé ? | Où vas-tu ?"),
+          q("On te raconte une histoire incroyable :", "¡Anda ya! | ¡Menos mal! | ¡Andando!")),
+      ],
+      mots: `brindis | toast | Propongo un brindis. | Je propose un toast.
+reencuentro | retrouvailles | Fue un reencuentro emotivo. | Ce furent des retrouvailles émouvantes.
+serpentina | serpentin | Tenía una serpentina en el pelo. | Elle avait un serpentin dans les cheveux.
+disfraz | déguisement | Su disfraz era de fantasma. | Il était déguisé en fantôme.
+máscara | masque | Nadie se quitó la máscara. | Personne n'a enlevé son masque.
+anfitrión | hôte | El anfitrión no aparecía. | L'hôte n'apparaissait pas.
+colarse en la fiesta | s'incruster à la fête | Logró colarse en la fiesta. | Il a réussi à s'incruster à la fête.
+de incógnito | incognito | Vino de incógnito. | Il est venu incognito.
+nota anónima | mot anonyme | Había una nota anónima en la copa. | Il y avait un mot anonyme dans la coupe.
+sobresalto | sursaut | Me desperté con un sobresalto. | Je me suis réveillé en sursaut.
+malicia | malice | Sonrió con malicia. | Elle a souri avec malice.
+farsa | farce, mascarade | Todo era una farsa. | Tout était une mascarade.
+delatarse | se trahir | Acabó por delatarse solo. | Il a fini par se trahir tout seul.
+cuchicheo | chuchotement | Se oía un cuchicheo. | On entendait un chuchotement.
+anda ya | arrête tes bêtises | Anda ya, eso no es verdad. | Arrête tes bêtises, ce n'est pas vrai.
+a que sí | pas vrai ? | Es precioso, ¿a que sí? | C'est magnifique, pas vrai ?`,
+      d: dial("La fiesta de máscaras", 1.32, "A=marta,B=javier,C=elena", `A | Alguien de esta sala no ha sido invitado. | Quelqu'un dans cette pièce n'a pas été invité.
+B | ¡Anda ya! Con las máscaras, ¿cómo lo sabes? | Arrête ! Avec les masques, comment tu le sais ?
+A | He contado las copas. Somos trece y yo invité a doce. | J'ai compté les coupes. On est treize et j'en ai invité douze.
+C | A lo mejor contaste mal. | Tu as peut-être mal compté.
+A | Yo no cuento mal. Y además, esta nota… | Je ne compte pas mal. Et puis, ce mot…
+B | ¿Qué dice? | Qu'est-ce qu'il dit ?
+A | «Si tú supieras…». Nada más. | « Si tu savais… ». Rien d'autre.
+C | Qué escalofrío. ¿Y esa letra? | Ça fait froid dans le dos. Et cette écriture ?
+B | Es bonita, ¿a que sí? La erre me salió… | Elle est belle, pas vrai ? Mon « r » est…
+A | ¿Te salió, Javier? | Ton « r », Javier ?
+B | Como se entere mi agente de que me he delatado así… | Si mon agent apprend que je me suis trahi comme ça…`, `Comment Marta sait-elle qu'il y a un intrus ? | Elle a compté les coupes | Elle a vu son visage | On l'a prévenue
+Qui a écrit le mot ? | Javier | Elena | Un inconnu
+Comment se trahit-il ? | Il parle de « son » r | Il enlève son masque | Il s'enfuit`),
     }),
   ],
   mission: { titre: "Mission : boss final, tu entres dans la série", lieu: "El Plató 1", role: "dirige la scène, casque sur la tête", lignes: [

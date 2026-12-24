@@ -1,10 +1,10 @@
 # La suite
 
-Fait : les 6 villes, de A1 à C2 (39 quartiers, 166 leçons, 39 missions, 6 tests).
-Et aussi : le roman (24 chapitres), la série à écouter (8 épisodes), 60 packs de mots, 31 petits textes à écrire, « Mes séries ».
-Mots : 2 687 dans les leçons, 1 200 dans les packs, 109 dans les histoires, soit 3 996.
+Fait : les 6 villes, de A1 à C2 (39 quartiers, 195 leçons, 39 missions, 6 tests).
+Et aussi : le roman (24 chapitres), la série à écouter (8 épisodes), 239 packs de mots, 31 petits textes à écrire, « Mes séries ».
+Mots : 3 150 dans les leçons, 4 780 dans les packs, 109 dans les histoires, soit 8 039.
 
-À enrichir ensuite : le vocabulaire (objectif à long terme : 8 000 mots). Le plus simple : d'autres packs, et une 5e leçon dans les quartiers de B1 à C2, qui en ont 4.
+L'objectif de 8 000 mots est atteint. À enrichir ensuite : d'autres épisodes et chapitres, une 2e mission par quartier.
 
 Contrôles à lancer avant de pousser :
 - `node outils/construire.mjs --version` : contenu, sommaire, liste du service worker.

@@ -143,6 +143,35 @@ A | De haberlo sabido, te habría regalado una mesa. | Si j'avais su, je t'aurai
 B | De haberme regalado una mesa, quizá lo habría leído. | Si tu m'avais offert une table, je l'aurais peut-être lu.`, `À quoi sert le livre ? | À caler la table | À décorer | Il l'a perdu
 Que lui aurait offert Elena ? | Une table | Le film | Un autre livre`),
     }),
+    lecon("cinema-5", "Derrière la caméra", "se rodó en tres semanas", {
+      n: [
+        note("Pour parler d'un film sans dire qui agit, <b>se</b> + verbe : <b>se rodó</b> en Almería = il a été tourné à Almería. Plus naturel que « fue rodada ». Au pluriel : <b>se vendieron</b> mil entradas.", "La escena se repitió veinte veces.", "La scène a été rejouée vingt fois.",
+          t("Se ___ mil entradas en una hora. (vender)", "Mille entrées ont été vendues en une heure.", "vendieron"),
+          q("« Le film a été tourné au Maroc » :", "La película se rodó en Marruecos. | La película rodó en Marruecos. | Se rodaron la película en Marruecos.")),
+        note("<b>Llegar a</b> + infinitif = aller jusqu'à : <b>llegó a</b> dormir en el plató = il est allé jusqu'à dormir sur le plateau. <b>No llegué a</b> verla = je n'ai finalement pas pu la voir.", "El actor llegó a perder veinte kilos.", "L'acteur est allé jusqu'à perdre vingt kilos.",
+          t("No llegué ___ entender el final.", "Je n'ai pas réussi à comprendre la fin.", "a"),
+          q("« Llegó a gritarle » :", "Il est allé jusqu'à lui crier dessus | Il est arrivé en criant | Il a cessé de crier")),
+      ],
+      mots: `rodar una escena | tourner une scène | Tardaron un día en rodar una escena. | Ils ont mis un jour à tourner une scène.
+plató | plateau de tournage | El plató estaba en silencio. | Le plateau était silencieux.
+cámara lenta | ralenti | La caída se ve a cámara lenta. | On voit la chute au ralenti.
+primer plano | gros plan | Hay un primer plano de sus manos. | Il y a un gros plan sur ses mains.
+montaje | montage | El montaje es muy rápido. | Le montage est très rapide.
+decorado | décor | El decorado es de cartón. | Le décor est en carton.
+figurante | figurant | Trabajé de figurante. | J'ai travaillé comme figurant.
+doble de acción | cascadeur, doublure | No salta él, es un doble de acción. | Ce n'est pas lui qui saute, c'est une doublure.
+doblaje | doublage | El doblaje suena raro. | Le doublage sonne bizarre.
+cortometraje | court-métrage | Ganó con un cortometraje. | Il a gagné avec un court-métrage.
+productora | société de production | La productora no tenía dinero. | La production n'avait pas d'argent.
+alfombra roja | tapis rouge | Se cayó en la alfombra roja. | Elle est tombée sur le tapis rouge.
+galardón | récompense, prix | Es el galardón más importante. | C'est la récompense la plus importante.
+toma falsa | bêtisier, prise ratée | Me encanta cada toma falsa. | J'adore chaque prise ratée.
+encasillado | catalogué (acteur) | No quiere quedar encasillado. | Il ne veut pas rester catalogué.
+improvisar | improviser | Le gusta improvisar. | Il aime improviser.`,
+      l: lect("La réplique la plus célèbre", "Nadie esperaba que aquella película barata se convirtiera en un clásico. Se rodó en tres semanas, en un hotel cerrado, con un presupuesto ridículo. La productora llegó a pedir muebles prestados a los vecinos. La frase que todos recordamos, «Aquí ya no queda nadie, solo yo», ni siquiera estaba en el guion. Al actor se le había olvidado el texto y decidió improvisar. El director, que ya iba a gritar «¡corten!», se quedó mudo. «Me di cuenta de que mi guion era peor que su olvido», contó años después al recoger el galardón.", "Personne ne s'attendait à ce que ce film à petit budget devienne un classique. Il a été tourné en trois semaines, dans un hôtel fermé, avec un budget ridicule. La production est allée jusqu'à emprunter des meubles aux voisins. La phrase dont nous nous souvenons tous, « Ici il ne reste plus personne, sauf moi », n'était même pas dans le scénario. L'acteur avait oublié son texte et a décidé d'improviser. Le réalisateur, qui allait déjà crier « coupez ! », est resté muet. « Je me suis rendu compte que mon scénario était moins bon que son oubli », a-t-il raconté des années plus tard en recevant son prix.", `D'où vient la célèbre réplique ? | L'acteur a improvisé | Du scénario | Des voisins
+Que montre l'histoire des meubles ? | Il n'y avait pas d'argent | Le film se passe chez les voisins | L'hôtel était luxueux
+Comment le réalisateur a-t-il réagi ? | Il est resté muet | Il a crié « coupez » | Il a renvoyé l'acteur`),
+    }),
   ],
   mission: { titre: "Mission : la sortie du film", lieu: "Hall du Cine Brillante", role: "débat avec toi après la séance", lignes: [
     dit("¿Y bien? ¿Qué te ha parecido?", "Alors ? Qu'est-ce que tu en as pensé ?"),
@@ -304,6 +333,45 @@ A | Pensaba que tú… | Je pensais que toi…
 B | ¿Me estás tomando el pelo? | Tu te moques de moi ?`, `Combien d'invités au total ? | Quinze, avec le chien | Quatre | Trois
 Qui devait cuisiner, selon Pablo ? | Carmen | Diego | Lui-même`),
     }),
+    lecon("series-5", "La grande théorie", "como si supiera algo", {
+      n: [
+        note("<b>Como si</b> + subjonctif imparfait = comme si : habla <b>como si supiera</b> algo = il parle comme s'il savait quelque chose. Toujours le subjonctif, même pour aujourd'hui.", "Me miró como si me conociera.", "Il m'a regardé comme s'il me connaissait.",
+          t("Actúa como si no ___ nada. (pasar)", "Il fait comme si rien ne se passait.", "pasara", "pasase"),
+          q("« Comme si c'était facile ! » :", "¡Como si fuera fácil! | ¡Como si es fácil! | ¡Como si sería fácil!")),
+        note("Être sûr ou pas : <b>a lo mejor</b> + indicatif, mais <b>puede que</b> / <b>es posible que</b> + subjonctif. A lo mejor <b>es</b> él ; puede que <b>sea</b> él.", "Puede que el asesino sea el mayordomo.", "Il se peut que l'assassin soit le majordome.",
+          t("A lo mejor ___ su hermana gemela. (ser)", "C'est peut-être sa sœur jumelle.", "es"),
+          q("Choisis :", "Puede que tengas razón. | Puede que tienes razón. | A lo mejor tengas razón.")),
+      ],
+      mots: `trama secundaria | intrigue secondaire | La trama secundaria me aburre. | L'intrigue secondaire m'ennuie.
+giro inesperado | retournement inattendu | Hay un giro inesperado al final. | Il y a un retournement inattendu à la fin.
+mayordomo | majordome | El mayordomo lo sabía todo. | Le majordome savait tout.
+protagonista malvada | héroïne méchante | Es una protagonista malvada y divertida. | C'est une héroïne méchante et drôle.
+villano | méchant (de l'histoire) | El villano me da pena. | Le méchant me fait de la peine.
+flashback | flash-back | La escena es un flashback. | La scène est un flash-back.
+desmayo | évanouissement | Fingió un desmayo. | Elle a simulé un évanouissement.
+amnesia | amnésie | El héroe tiene amnesia. | Le héros a une amnésie.
+hermanastro | demi-frère | Resulta que es su hermanastro. | Il se trouve que c'est son demi-frère.
+boda interrumpida | mariage interrompu | Nunca falta una boda interrumpida. | Il ne manque jamais un mariage interrompu.
+pista falsa | fausse piste | Eso es una pista falsa. | Ça, c'est une fausse piste.
+encajar | s'emboîter, coller | Las piezas empiezan a encajar. | Les pièces commencent à s'emboîter.
+adivinar | deviner | No voy a adivinar el final. | Je ne vais pas deviner la fin.
+rebuscado final | fin tirée par les cheveux | Fue un rebuscado final. | Ce fut une fin tirée par les cheveux.
+reparto | distribution (acteurs) | El reparto es magnífico. | La distribution est magnifique.
+cancelar la serie | annuler la série | Van a cancelar la serie. | Ils vont annuler la série.`,
+      d: dial("Le mur aux théories", 1.22, "A=elena,B=javier", `A | ¿Has puesto fotos de la serie en la pared? | Tu as mis des photos de la série au mur ?
+B | Es una investigación. Mira: puede que la viuda no sea viuda. | C'est une enquête. Regarde : il se peut que la veuve ne soit pas veuve.
+A | ¡Si vimos el entierro! | Mais on a vu l'enterrement !
+B | Exacto. Lloraba como si estuviera actuando. | Justement. Elle pleurait comme si elle jouait la comédie.
+A | Es una actriz, Javier. Está actuando. | C'est une actrice, Javier. Elle joue la comédie.
+B | Es lo que quieren que creas. | C'est ce qu'ils veulent que tu croies.
+A | ¿Y el mayordomo? | Et le majordome ?
+B | Una pista falsa. Todo encaja. | Une fausse piste. Tout colle.
+A | ¿Sabes que la han cancelado? | Tu sais qu'ils l'ont annulée ?
+B | ¿Cómo? ¿Sin final? | Quoi ? Sans fin ?
+A | A lo mejor eso también es una pista. | C'est peut-être aussi une piste.`, `Quelle est la théorie de Javier ? | La veuve n'est pas veuve | Le majordome a tué | Elena connaît la fin
+Pourquoi « está actuando » est-il drôle ? | C'est une actrice, c'est normal | Elle pleure vraiment | Elle est au théâtre
+Quelle mauvaise nouvelle apprend-il ? | La série est annulée | La fin est ratée | L'actrice est partie`),
+    }),
   ],
   mission: { titre: "Mission : la salle des scénaristes", lieu: "La Torre de las Series", role: "écrit une série et a besoin d'idées", lignes: [
     dit("A ver, ¿dónde nos quedamos en el guion?", "Voyons, on en était où dans le scénario ?"),
@@ -458,6 +526,35 @@ aplauso | applaudissement | Un aplauso para todos. | Des applaudissements pour t
       l: lect("Éloge du désaccord", "Nos han enseñado que discutir es malo. Sin embargo, fue discutiendo como aprendimos a pensar. Cabe destacar que un buen debate no se gana gritando más, sino escuchando mejor. En cuanto a las redes sociales, tienen un problema: premian la frase corta y castigan el matiz. Dicho esto, no todo está perdido. Cada jueves, en este café, cincuenta desconocidos se llevan la contraria con educación. Nadie cambia de opinión la primera noche. Pero más de uno vuelve a casa con una duda, y eso, en definitiva, ya es una victoria.", "On nous a appris que se disputer, c'est mal. Pourtant, c'est en discutant que nous avons appris à penser. Il faut souligner qu'un bon débat ne se gagne pas en criant plus fort, mais en écoutant mieux. Quant aux réseaux sociaux, ils ont un problème : ils récompensent la phrase courte et punissent la nuance. Cela dit, tout n'est pas perdu. Chaque jeudi, dans ce café, cinquante inconnus se contredisent avec politesse. Personne ne change d'avis le premier soir. Mais plus d'un rentre chez lui avec un doute, et cela, en définitive, c'est déjà une victoire.", `Comment gagne-t-on un bon débat ? | En écoutant mieux | En criant | En étant bref
 Que reproche l'auteur aux réseaux sociaux ? | De punir la nuance | D'être lents | D'être gratuits
 Quelle est la « victoire » ? | Repartir avec un doute | Changer d'avis | Avoir raison`),
+    }),
+    lecon("debat-5", "Chiffres et nuances", "la mayoría de los que…", {
+      n: [
+        note("<b>El que, la que, los que, las que</b> = celui qui, celle qui, ceux qui… : <b>los que</b> piensan así se equivocan. Avec une préposition : la razón <b>por la que</b> he venido = la raison pour laquelle je suis venu.", "Los que protestan tienen sus razones.", "Ceux qui protestent ont leurs raisons.",
+          t("___ que llegan tarde pagan el café. (ceux)", "Ceux qui arrivent en retard paient le café.", "Los"),
+          q("« La raison pour laquelle je le dis » :", "la razón por la que lo digo | la razón por cual lo digo | la razón que por lo digo")),
+        note("Nuancer un chiffre : <b>alrededor de</b> (environ), <b>como mucho</b> (au plus), <b>como mínimo</b> (au moins), <b>apenas</b> (à peine). Apenas un diez por ciento… = à peine dix pour cent…", "Vinieron veinte personas como mucho.", "Vingt personnes sont venues, au plus.",
+          q("« Au moins cent » :", "cien como mínimo | cien como mucho | apenas cien"),
+          t("Cuesta alrededor ___ mil euros.", "Ça coûte environ mille euros.", "de")),
+      ],
+      mots: `estadística | statistique | La estadística no lo dice todo. | La statistique ne dit pas tout.
+matización | nuance, précision | Quiero hacer una matización. | Je veux apporter une nuance.
+postura firme | position ferme | Mantiene una postura firme. | Il garde une position ferme.
+moderador | modérateur | El moderador pidió silencio. | Le modérateur a demandé le silence.
+interrupción | interruption | Hubo otra interrupción. | Il y a eu une autre interruption.
+vehemente | véhément | Es un orador vehemente. | C'est un orateur véhément.
+imparcial | impartial | Nadie es del todo imparcial. | Personne n'est totalement impartial.
+polémica | polémique | La ley creó mucha polémica. | La loi a créé beaucoup de polémique.
+controvertido | controversé | Es un tema controvertido. | C'est un sujet controversé.
+malinterpretar | mal interpréter | Es fácil malinterpretar una cifra. | Il est facile de mal interpréter un chiffre.
+generalizar | généraliser | No hay que generalizar. | Il ne faut pas généraliser.
+como mucho | au plus | Tardaremos una hora como mucho. | On mettra une heure au plus.
+como mínimo | au moins, au minimum | Necesito dos días como mínimo. | Il me faut au moins deux jours.
+tópico | cliché | Eso es un tópico. | Ça, c'est un cliché.
+punto débil | point faible | Es el punto débil de tu teoría. | C'est le point faible de ta théorie.
+rectificar | rectifier, se corriger | Es de sabios rectificar. | C'est le propre des sages de se corriger.`,
+      l: lect("Ce que disent les chiffres", "«Los que beben café viven más», decía el titular. La noticia dio la vuelta al país, y las cafeterías la colgaron en la puerta. Quisimos leer el estudio original. Participaron ochenta personas como mucho, casi todas jóvenes y deportistas. La diferencia era de apenas dos meses. Y había un detalle que nadie mencionaba: la razón por la que se hizo el estudio era una campaña de una marca de café. ¿Significa eso que es falso? No necesariamente. Significa que una cifra, sin su contexto, es como una frase cortada por la mitad: puede decir cualquier cosa.", "« Ceux qui boivent du café vivent plus longtemps », disait le titre. La nouvelle a fait le tour du pays, et les cafés l'ont accrochée à leur porte. Nous avons voulu lire l'étude d'origine. Quatre-vingts personnes au plus y ont participé, presque toutes jeunes et sportives. La différence était d'à peine deux mois. Et il y avait un détail que personne ne mentionnait : la raison pour laquelle l'étude avait été faite était la campagne d'une marque de café. Est-ce que cela veut dire que c'est faux ? Pas forcément. Cela veut dire qu'un chiffre, sans son contexte, est comme une phrase coupée au milieu : il peut dire n'importe quoi.", `Quel est le point faible de l'étude ? | Peu de participants, peu variés | Elle est trop ancienne | Elle parle du thé
+Qui avait intérêt à ce résultat ? | Une marque de café | Les cafés du quartier | Les sportifs
+Que conclut l'auteur ? | Un chiffre a besoin de son contexte | L'étude est forcément fausse | Il faut boire du café`),
     }),
   ],
   mission: { titre: "Mission : le grand débat", lieu: "El Café de las Ideas", role: "anime le débat du jeudi", lignes: [

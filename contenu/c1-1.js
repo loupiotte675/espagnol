@@ -148,6 +148,35 @@ A | ¿Qué? | Quoi ?
 B | Es broma. ¿Ves? Con tacto. | Je plaisante. Tu vois ? Avec tact.`, `Elena a-t-elle vendu la guitare ? | Non, elle se venge en riant | Oui | On ne sait pas
 Combien de blagues Pablo a-t-il faites ? | Cinq | Une | Aucune`),
     }),
+    lecon("humour-5", "L'humour absurde", "ni corto ni perezoso", {
+      n: [
+        note("Raconter avec panache : <b>ni corto ni perezoso</b> = sans hésiter une seconde ; <b>como quien no quiere la cosa</b> = l'air de rien ; <b>coger y</b> + verbe = et le voilà qui… : <b>cogió y se fue</b>. Ces formules préparent la chute.", "Ni corto ni perezoso, se subió a la mesa.", "Sans hésiter une seconde, il est monté sur la table.",
+          q("« Cogió y se marchó » :", "Et le voilà qui s'en va | Il a pris sa valise | Il est parti en prenant"),
+          t("Se comió la tarta como quien no ___ la cosa.", "Il a mangé le gâteau l'air de rien.", "quiere")),
+        note("Le décalage comique vient du <b>ton trop sérieux</b> : on décrit une bêtise avec des mots d'expert. « Procedió a la ingesta de la croqueta » est plus drôle que « se comió la croqueta ».", "Procedió a sentarse sobre la tarta.", "Il procéda à s'asseoir sur le gâteau.",
+          q("Quelle version est comique ?", "El gato presentó su dimisión. | El gato se fue. | El gato duerme."),
+          t("Procedió ___ apagar la vela con el zapato.", "Il procéda à l'extinction de la bougie avec sa chaussure.", "a")),
+      ],
+      mots: `absurdo | absurde | Es un humor absurdo. | C'est un humour absurde.
+disparate | énormité, bêtise | Lo que dices es un disparate. | Ce que tu dis est une énormité.
+esperpento | grotesque, caricature sombre | La reunión fue un esperpento. | La réunion a été grotesque.
+surrealista | surréaliste | Fue una conversación surrealista. | Ce fut une conversation surréaliste.
+desternillante | tordant | La escena es desternillante. | La scène est tordante.
+socarrón | goguenard, pince-sans-rire | Me lo dijo con tono socarrón. | Il me l'a dit d'un ton goguenard.
+retranca | ironie en douce (galicienne) | Habla con mucha retranca. | Il parle avec beaucoup d'ironie en douce.
+imitador | imitateur | Es un gran imitador. | C'est un grand imitateur.
+caricatura | caricature | Me hizo una caricatura. | Il m'a fait une caricature.
+viñeta | dessin de presse, case de BD | La viñeta de hoy es genial. | Le dessin d'aujourd'hui est génial.
+sinsentido | non-sens | Todo es un sinsentido. | Tout est un non-sens.
+cómico | comique | Tiene un gran talento cómico. | Il a un grand talent comique.
+sin venir a cuento | hors de propos | Se rio sin venir a cuento. | Il a ri hors de propos.
+ni corto ni perezoso | sans hésiter une seconde | Ni corto ni perezoso, pidió otra. | Sans hésiter, il en a demandé une autre.
+como quien no quiere la cosa | l'air de rien | Lo dijo como quien no quiere la cosa. | Il l'a dit l'air de rien.
+de cajón | évident, qui coule de source | Eso es de cajón. | Ça coule de source.`,
+      l: lect("La démission du chat", "Mi gato ha presentado su dimisión. Lo hizo un martes, como quien no quiere la cosa, dejando caer un jarrón de la estantería a modo de carta formal. Llevaba once años en el puesto de rey de la casa y, según su entorno más cercano, se sentía poco valorado. El detonante fue la llegada de un aspirador automático: un ser redondo, ruidoso y sin talento que, para colmo, se paseaba por su territorio. Ni corto ni perezoso, el gato se le subió encima. Desde entonces recorre el pasillo a diario, sentado y muy erguido, con la dignidad de un general. Hemos entendido que no dimitía: exigía un coche oficial.", "Mon chat a présenté sa démission. Il l'a fait un mardi, l'air de rien, en laissant tomber un vase de l'étagère en guise de lettre officielle. Il occupait depuis onze ans le poste de roi de la maison et, selon son entourage le plus proche, se sentait peu valorisé. Le déclencheur fut l'arrivée d'un aspirateur automatique : un être rond, bruyant et sans talent qui, pour comble, se promenait sur son territoire. Sans hésiter une seconde, le chat lui est monté dessus. Depuis, il parcourt le couloir tous les jours, assis et bien droit, avec la dignité d'un général. Nous avons compris qu'il ne démissionnait pas : il exigeait une voiture de fonction.", `D'où vient le comique du texte ? | On parle du chat comme d'un haut fonctionnaire | Le chat parle | L'aspirateur est cassé
+Quelle est la « lettre officielle » ? | Un vase cassé | Une vraie lettre | Un miaulement
+Que voulait vraiment le chat ? | Une voiture de fonction | De la nourriture | Partir`),
+    }),
   ],
   mission: { titre: "Mission : ton premier stand-up", lieu: "El Club de la Risa", role: "te pousse sur scène, trois minutes", lignes: [
     dit("Te toca en cinco minutos. ¿Nervioso?", "C'est à toi dans cinq minutes. Nerveux ?"),
@@ -304,6 +333,45 @@ modismo | tournure, idiotisme | Cada país tiene su modismo. | Chaque pays a sa 
 Quelle part des locuteurs natifs vit en Espagne ? | Environ un sur dix | La moitié | Neuf sur dix
 Quelle est la morale ? | Aucun accent n'est « meilleur » | L'Espagne parle mieux | Il faut toujours corriger`),
     }),
+    lecon("accents-5", "Les Caraïbes et les Andes", "¿tú qué quiere', mi amor?", {
+      n: [
+        note("Aux <b>Caraïbes</b> (Cuba, Porto Rico, République dominicaine), les <b>s</b> finales s'envolent et le <b>r</b> devient <b>l</b> : puerta → <b>puelta</b>, ¿cómo estás? → <b>¿cómo tú 'tá'?</b> Le pronom <b>tú</b> reste souvent, même dans la question : <b>¿Qué tú quieres?</b>", "¿Qué tú haces aquí?", "Qu'est-ce que tu fais ici ?",
+          q("Un Cubain dit « ¿Qué tú quieres? ». En Espagne :", "¿Qué quieres? | ¿Tú quieres qué? | ¿Qué queréis?"),
+          q("« Mi amol » à Porto Rico, c'est :", "mi amor | mi mal | mi moral")),
+        note("Dans les <b>Andes</b> (Pérou, Bolivie, Équateur), la prononciation est très claire, et les diminutifs partout : <b>ahorita, cafecito, solito</b>. En <b>Colombie</b>, beaucoup de gens disent <b>usted</b> même à leurs amis : ce n'est pas froid du tout !", "¿Usted quiere un tinto?", "Tu veux un petit café noir ? (Colombie)",
+          q("À Bogota, un ami te dit « usted ». Il est :", "normal, amical | en colère | très vieux"),
+          q("« Un tinto » en Colombie :", "un café noir | un vin rouge | une encre")),
+      ],
+      mots: `guagua | bus (Caraïbes, Canaries) | La guagua pasa a las ocho. | Le bus passe à huit heures.
+chévere | super (Caraïbes, Colombie) | ¡Qué chévere tu casa! | Super, ta maison !
+parce | mec, mon pote (Colombie) | ¿Qué más, parce? | Quoi de neuf, mec ?
+tinto | café noir (Colombie) | Le ofrezco un tinto. | Je vous offre un café noir.
+bacano | génial (Colombie) | El concierto estuvo bacano. | Le concert était génial.
+causa | pote (Pérou) | Oye, causa, ven. | Hé, mon pote, viens.
+chompa | pull (Andes) | Ponte la chompa, hace frío. | Mets ton pull, il fait froid.
+palta | avocat (sud) | Quiero pan con palta. | Je veux du pain avec de l'avocat.
+aguacate | avocat (le fruit) | El aguacate está maduro. | L'avocat est mûr.
+choclo | maïs (Andes) | Sirven el choclo con queso. | On sert le maïs avec du fromage.
+pana | pote (Venezuela, Équateur) | Es mi pana de toda la vida. | C'est mon pote de toujours.
+arepa | galette de maïs | Desayuno una arepa. | Je mange une arepa au petit déjeuner.
+fome | nul, ennuyeux (Chili) | La película es fome. | Le film est nul.
+cachar | piger (Chili) | No lo puedo cachar. | Je n'arrive pas à le piger.
+quechua | quechua | Su abuela habla quechua. | Sa grand-mère parle quechua.
+mestizo | métis | Es un arte mestizo. | C'est un art métis.`,
+      d: dial("L'auberge des cinq pays", 1.25, "A=lucia,B=diego,C=marta", `A | ¡Qué chévere que vinieron todos! | Super que vous soyez tous venus !
+B | Le traje un tinto, parce. | Je t'ai apporté un café noir, mec.
+C | ¿Un tinto? ¿A las nueve de la mañana? | Un verre de vin rouge ? À neuf heures du matin ?
+B | Café, señora, café. | Du café, madame, du café.
+A | Es que en España el tinto es vino. | C'est qu'en Espagne, le « tinto », c'est du vin.
+C | Ah, menos mal. Ya pensaba yo que era una fiesta. | Ah, ouf. Je croyais que c'était une fête.
+B | ¿Y la guagua, a qué hora pasa? | Et le bus, il passe à quelle heure ?
+C | ¿Qué guagua? | Quel « guagua » ?
+A | El autobús. En Chile, guagua es un bebé. | Le bus. Au Chili, « guagua », c'est un bébé.
+C | Entonces, en Chile, ¿se puede perder la guagua? | Alors, au Chili, on peut rater le « guagua » ?
+A | Mejor que no. | Mieux vaut pas.`, `Quel malentendu y a-t-il sur « tinto » ? | Café en Colombie, vin en Espagne | Thé en Colombie, café en Espagne | Il n'y en a pas
+Que veut dire « guagua » au Chili ? | Un bébé | Un bus | Un chien
+D'où vient sans doute Diego ? | De Colombie | D'Espagne | Du Chili`),
+    }),
   ],
   mission: { titre: "Mission : la réunion des cousins", lieu: "Terrasse de la Torre", role: "organise une rencontre de vingt pays", lignes: [
     dit("Llega mi amigo mexicano: «¿Qué onda?»", "Mon ami mexicain arrive : « ¿Qué onda? »"),
@@ -459,6 +527,44 @@ dar la lata | casser les pieds | Deja de dar la lata. | Arrête de casser les pi
 ir al grano | aller droit au but | Vamos a ir al grano. | Allons droit au but.`,
       l: lect("Le petit guide du bon mot", "Mi sobrino llama «tío» a todo el mundo, incluido su tío, lo cual tiene lógica. El problema surgió cuando llamó «tía» a la directora del instituto. No fue un insulto, pero tampoco fue una buena idea. Hablar bien no consiste en evitar la jerga, sino en saber cambiar de registro. Con los colegas, «mola»; en una entrevista, «me parece muy interesante». Quien solo conoce un registro se queda cortado en el otro. Así se lo expliqué a mi sobrino, yendo al grano. Me escuchó con atención y contestó: «Vale, tía». Y yo, jolín, soy su abuela.", "Mon neveu appelle tout le monde « tío », y compris son oncle, ce qui est logique. Le problème est apparu quand il a appelé « tía » la directrice du lycée. Ce n'était pas une insulte, mais ce n'était pas non plus une bonne idée. Bien parler ne consiste pas à éviter l'argot, mais à savoir changer de registre. Avec les potes, « mola » ; dans un entretien, « ça me semble très intéressant ». Qui ne connaît qu'un registre reste gêné dans l'autre. C'est ce que j'ai expliqué à mon neveu, en allant droit au but. Il m'a écoutée avec attention et a répondu : « OK, meuf ». Et moi, zut, je suis sa grand-mère.", `Bien parler, c'est : | Savoir changer de registre | Éviter tout argot | Parler vite
 Qui a été appelée « tía » par erreur ? | La directrice | La voisine | La prof de maths`),
+    }),
+    lecon("argot-5", "La nuit et la fête", "nos lo pasamos teta", {
+      n: [
+        note("L'argot raccourcit et déforme : <b>finde</b> (fin de semana), <b>cumple</b>, <b>peli</b>, <b>boli</b>. Et il ajoute <b>-ata</b>, <b>-ota</b>, <b>-eo</b> : <b>bocata</b> (bocadillo), <b>drogota</b>, <b>postureo</b>, <b>tapeo</b> (la tournée des tapas).", "Nos vamos de tapeo.", "On part faire la tournée des tapas.",
+          q("« Un bocata » :", "un sandwich | une petite bouche | un ragot"),
+          t("Vamos de ___. (tournée des tapas)", "On va faire la tournée des tapas.", "tapeo")),
+        note("<b>Pasarlo</b> + adverbe ou image : pasarlo <b>bomba</b>, <b>pipa</b>, <b>en grande</b> (s'éclater). « Pasarlo <b>teta</b> » est très familier : entre amis seulement ! Le <b>lo</b> ne change jamais.", "Lo pasamos bomba en su casa.", "On s'est éclatés chez lui.",
+          t("___ pasamos bomba.", "On s'est éclatés.", "Lo"),
+          q("Avec ton patron, tu dis plutôt :", "Lo pasé muy bien. | Lo pasé teta. | Fue una pasada, tronco.")),
+      ],
+      mots: `pasarlo bomba | s'éclater | Vamos a pasarlo bomba. | On va s'éclater.
+marcha nocturna | vie nocturne, fête | Madrid tiene mucha marcha nocturna. | Madrid a une grosse vie nocturne.
+garito | bar, boîte (fam.) | Conozco un garito genial. | Je connais un bar génial.
+botellón | apéro géant dans la rue | El botellón está prohibido aquí. | L'apéro dans la rue est interdit ici.
+resaca | gueule de bois | Tiene una resaca terrible. | Il a une gueule de bois terrible.
+bocata | sandwich (fam.) | Me comí un bocata de tortilla. | J'ai mangé un sandwich à la tortilla.
+tapeo | tournée des tapas | Mañana vamos de tapeo. | Demain, on fait la tournée des tapas.
+colarse | resquiller, se faufiler | Intentó colarse en la fiesta. | Il a essayé de s'incruster à la fête.
+plantón | lapin (rendez-vous manqué) | Me dio plantón. | Il m'a posé un lapin.
+rajarse | se dégonfler | No vale rajarse ahora. | Pas question de se dégonfler maintenant.
+apuntarse | se joindre, être partant | ¿Alguien quiere apuntarse? | Quelqu'un veut se joindre à nous ?
+gorrón | pique-assiette | Es un gorrón, nunca paga. | C'est un pique-assiette, il ne paie jamais.
+tronco | mec, vieux (fam.) | ¿Qué haces, tronco? | Tu fais quoi, mec ?
+petado | bondé (fam.) | El bar está petado. | Le bar est bondé.
+dar la nota | se faire remarquer | Siempre tiene que dar la nota. | Il faut toujours qu'il se fasse remarquer.
+trasnochar | se coucher tard, veiller | Ya no puedo trasnochar. | Je ne peux plus me coucher tard.`,
+      d: dial("Juste un verre", 1.28, "A=pablo,B=ana", `A | ¿Te apuntas esta noche? Solo una caña. | T'es partante ce soir ? Juste une bière.
+B | Eso dijiste el viernes y acabamos a las seis. | C'est ce que t'as dit vendredi et on a fini à six heures.
+A | ¡Pero lo pasamos bomba! | Mais on s'est éclatés !
+B | Tú lo pasaste bomba. Yo tuve una resaca de tres días. | Toi, tu t'es éclaté. Moi, j'ai eu trois jours de gueule de bois.
+A | No te me rajes, tronca. Hay un garito nuevo. | Te dégonfle pas. Il y a un nouveau bar.
+B | ¿Y estará petado, como siempre? | Et il sera bondé, comme toujours ?
+A | Conozco al portero. Nos colamos. | Je connais le videur. On se faufile.
+B | Vale, pero invitas tú. | D'accord, mais c'est toi qui paies.
+A | Uy, mañana madrugo, mejor otro día. | Oh, demain je me lève tôt, plutôt un autre jour.
+B | Serás gorrón. | Espèce de pique-assiette.`, `Pourquoi Ana hésite-t-elle ? | La dernière fois, ça a fini très tard | Elle travaille | Elle n'aime pas la bière
+Quand Pablo change-t-il d'avis ? | Quand il doit payer | Quand il pleut | Quand le bar ferme
+Comment Ana le traite-t-elle ? | De pique-assiette | De menteur | De froussard`),
     }),
   ],
   mission: { titre: "Mission : la soirée du Callejón", lieu: "El Callejón", role: "te présente à ses amis", lignes: [

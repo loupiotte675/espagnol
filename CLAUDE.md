@@ -20,7 +20,7 @@
 - Espagnol d'Espagne : tú et usted, vosotros, euros, vale. Notions expliquées simplement, comme à un enfant de 11 ans, en comparant avec le français.
 - Réponses tapées : un accent oublié est accepté avec un rappel ; une lettre finale fausse (o/a, s) est une erreur. Barre de touches á é í ó ú ñ ¿ ¡ sous chaque champ.
 - **Histoires** (tout ouvert, dans l'ordre que je veux) : le roman « El tren de medianoche » (24 chapitres, 4 par niveau, `contenu/roman-*.js`) et la série à écouter « Radio Faro » (8 épisodes, B1 à C2, `contenu/serie-*.js`). Tout est inventé pour l'appli. Chaque mot se touche : sa traduction vient de `contenu/lexique.js`.
-- **Packs de mots** (Révision) : 60 packs, 10 par niveau, 20 mots pile, aucun doublon (`contenu/packs-*.js`).
+- **Packs de mots** (Révision) : 239 packs, de 30 à 50 par niveau, 20 mots pile, aucun doublon (`contenu/packs-*.js`). Un nouveau pack s'ajoute à la fin de son niveau : la progression retient son numéro. De vrais mots nouveaux seulement, jamais « mot connu + adjectif » pour gonfler le compte.
 - **Petits textes à écrire** : un par quartier de A2 à C2 (`r: redac(…)` dans la leçon), relus sans internet par `contenu/ecrit.js` (fautes de francophones) et `contenu/dico.js`. Mieux vaut rater une faute que d'en inventer une.
 - **Mes séries** (`videos.js`) : une vidéo du téléphone avec ses sous-titres espagnols. Rien ne sort du téléphone.
 - Tout doit rester faisable en mode silencieux.
