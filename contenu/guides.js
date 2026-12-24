@@ -43,6 +43,12 @@ window.VOIX = {
   marta: { nom: "Marta", couleur: "#17a2a2", voix: { lang: "es-ES", pitch: 1.1 }, avatar: { peau: "#dfa77e", cheveux: "#241a22", haut: "#17a2a2", coiffure: "long" } },
   diego: { nom: "Diego", couleur: "#d9503f", voix: { lang: "es-ES", pitch: 0.85 }, avatar: { peau: "#a86c48", cheveux: "#1f1614", haut: "#d9503f", coiffure: "court" } },
   elena: { nom: "Elena", couleur: "#7a8c2e", voix: { lang: "es-ES", pitch: 1.0 }, avatar: { peau: "#f3cbaa", cheveux: "#b5b0b8", haut: "#7a8c2e", coiffure: "chignon", lunettes: "#7a3f5a" } },
+  // Les voix des histoires : Leo raconte le roman, le Farero appelle la nuit dans la série, Aurelio est le propriétaire de la radio.
+  leo: { nom: "Leo", couleur: "#3b5b8c", voix: { lang: "es-ES", pitch: 0.9 }, avatar: { peau: "#e6b48d", cheveux: "#54382a", haut: "#3b5b8c", coiffure: "meche", lunettes: "#2b2b3a" } },
+  farero: { nom: "El Farero", couleur: "#2f4858", voix: { lang: "es-ES", pitch: 0.65 }, avatar: { peau: "#d9a27a", cheveux: "#dcdcdc", haut: "#2f4858", coiffure: "court", barbe: true, col: true } },
+  aurelio: { nom: "Don Aurelio", couleur: "#7a5a3a", voix: { lang: "es-ES", pitch: 0.75 }, avatar: { peau: "#efc3a0", cheveux: "#9a9aa2", haut: "#7a5a3a", coiffure: "chauve", col: true } },
+  narrateur: { nom: "Narrateur", couleur: "#5b5870", voix: { lang: "es-ES", pitch: 0.7 }, avatar: { peau: "#e3ae84", cheveux: "#3a2a22", haut: "#5b5870", coiffure: "court" } },
+  ecran: { nom: "Écran", couleur: "#0c3b2e", voix: { lang: "es-ES", pitch: 0.6 }, avatar: { peau: "#cfd6d2", cheveux: "#0c3b2e", haut: "#0c3b2e", coiffure: "chauve" } },
 };
 
 window.DEFIS = [

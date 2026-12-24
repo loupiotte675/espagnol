@@ -5,7 +5,7 @@
 window.SONS = (() => {
   "use strict";
   const { cleVoix } = window.TEXTES_VOIX;
-  const NIVEAUX = ["a1", "a2", "b1", "b2"]; // les villes déjà enregistrées (outils/voix.mjs)
+  const NIVEAUX = ["a1", "a2", "b1", "b2", "c1", "c2"]; // les villes déjà enregistrées (outils/voix.mjs)
   const CACHE = "espagnol-voix"; // à part, pour rester d'une version à l'autre ; sw.js le garde aussi
   const ATTENTE = 5000; // un paquet qui met plus longtemps à arriver : on parle autrement, il servira la prochaine fois
   const SILENCE = 900; // la durée d'une réplique muette (« … »)

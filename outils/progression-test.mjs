@@ -97,5 +97,41 @@ const partir = async (d) => { const c = await nouveau(), p = await ouvrir(c); aw
   await aller(p, "#/lecon/hotel-3"); await aller(p, "#/"); ok("l'accueil propose la suite de l'hôtel", /Bellavista/.test(await p.textContent(".dock")));
   await c.close();
 }
+
+{ // 7. roman et série quittés au milieu (en silencieux, puis avec une voix simulée)
+  const suivi = (p, k) => lire(p, "espagnol-encours").then((x) => (x || {})[k]);
+  const rouvrir = async (c, p, h) => { await p.close(); const n = await ouvrir(c); await aller(n, h); await n.waitForTimeout(400); return n; };
+  const repondre = async (p) => { await p.click(".choix-b"); await p.click("#suite"); await p.waitForTimeout(150); };
+  let [c, p] = await partir(base());
+  await aller(p, "#/roman/1"); await p.evaluate(() => scrollTo(0, document.querySelectorAll(".pr-bloc")[6].offsetTop + 10)); await p.waitForTimeout(900);
+  const y = await p.evaluate(() => scrollY); p = await rouvrir(c, p, "#/roman/1");
+  const y2 = await p.evaluate(() => scrollY); ok(`le chapitre reprend au même paragraphe (${Math.round(y)} → ${Math.round(y2)})`, y > 300 && Math.abs(y - y2) < 90 && !!(await p.$(".reprise"))); await photo(p, "chapitre");
+  await aller(p, "#/roman"); ok("la liste dit « Reprendre »", /Reprendre le chapitre 1/.test(await p.textContent(".couverture")));
+  await aller(p, "#/roman/1"); await p.click("#recommencer"); await p.waitForTimeout(700); ok("« Recommencer » remonte au début du chapitre", (await p.evaluate(() => scrollY)) === 0 && !(await suivi(p, "roman/1")));
+  await p.click("#pr-fin"); await repondre(p); const pos = (await suivi(p, "roman/1/q"))?.pos; p = await rouvrir(c, p, "#/roman/1");
+  ok("les questions du chapitre reprennent aussi", pos === 1 && !!(await p.$(".lecteur .reprise"))); await c.close();
+
+  [c, p] = await partir(base()); await aller(p, "#/episode/1"); // en silencieux : on lit
+  await p.evaluate(() => { const l = document.querySelectorAll(".ep-ligne")[8]; scrollTo(0, l.getBoundingClientRect().top + scrollY - 80); }); await p.waitForTimeout(900);
+  const e1 = await p.evaluate(() => scrollY); p = await rouvrir(c, p, "#/episode/1"); ok("l'épisode reprend à la même réplique", e1 > 300 && Math.abs(e1 - (await p.evaluate(() => scrollY))) < 90); await photo(p, "episode-lu");
+  await p.click("#ep-suite"); while (!(await p.$(".page-serie"))) await repondre(p);
+  const note = (await suivi(p, "episode/1"))?.note; p = await rouvrir(c, p, "#/episode/1"); ok(`l'épisode reprend à la deuxième écoute, score gardé (${note} %)`, (await p.getAttribute(".page-serie", "data-etape")) === "3" && (await suivi(p, "episode/1")).note === note);
+  await p.click("#ep-suite"); await p.waitForTimeout(300); ok("épisode fini : plus rien en cours", !(await suivi(p, "episode/1")) && !!(await lire(p)).serie.vus[1]); await c.close();
+
+  // Une fausse voix qui parle vite, pour vérifier l'écoute.
+  // Sans les enregistrements, qui se jouent à leur vraie vitesse (outils/voix-test.mjs s'en occupe).
+  c = await nouveau(); await c.addInitScript(() => { Object.defineProperty(window, "VOIX_ENREGISTREES", { value: new Proxy({}, { set: () => true }) }); let t; const v = [{ name: "ES", lang: "es-ES", localService: true, default: true }]; Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => v, addEventListener() {}, cancel() { clearTimeout(t); }, speak(u) { t = setTimeout(() => u.onend && u.onend({}), 40); }, pause() {}, resume() {} } }); window.SpeechSynthesisUtterance = function (x) { this.text = x; }; });
+  p = await ouvrir(c); const tout = await p.evaluate((d) => { window.__contenu.forEach((q) => { q.lecons.forEach((l) => { d.lecons[l.id] = { score: 100, date: "2026-12-20" }; }); if (!q.boss) d.missions[q.id] = { date: "2026-12-20" }; }); window.VILLES.forEach((v) => { if (v.id !== "C1") d.tests[v.id] = { score: 80, date: "2026-12-20" }; }); d.reglages.muet = false; localStorage.setItem("espagnol", JSON.stringify(d)); return true; }, base());
+  await p.reload(); await p.waitForSelector(".ville"); await p.waitForTimeout(1200);
+  for (const [h, k] of [["#/episode/1", "episode/1"]]) {
+    await aller(p, h); await p.click("#ep-jouer"); await p.waitForTimeout(700); await p.click("#ep-jouer"); await p.waitForTimeout(100);
+    const la = (await suivi(p, k)).k; p = await rouvrir(c, p, h); const l = await p.evaluate(() => parseFloat(document.querySelector(".pr-barre i").style.width)); await photo(p, k.replace("/", "-"));
+    await p.click("#ep-jouer"); await p.waitForTimeout(150); const apres = (await suivi(p, k)).k; await p.click("#ep-jouer");
+    ok(`${k} : l'écoute continue à la même réplique (${la} → ${apres})`, la > 3 && l > 0 && apres >= la && apres < la + 8);
+  }
+  await aller(p, "#/roman/1"); await p.click("#pr-jouer"); await p.waitForFunction(() => { const x = JSON.parse(localStorage.getItem("espagnol-encours") || "{}"); return JSON.stringify(x).match(/"ecoute":([3-9])/); }, null, { timeout: 30000 }); await p.click("#pr-jouer"); /* de vraies voix, à leur vraie vitesse */ await p.waitForTimeout(400); const s1 = (await suivi(p, "roman/1")).ecoute; p = await rouvrir(c, p, "#/roman/1");
+  ok("le chapitre écouté propose « Reprendre l'écoute »", s1 > 2 && /Reprendre l'écoute/.test(await p.textContent("#pr-jouer"))); await p.click("#pr-jouer"); await p.waitForTimeout(150); const s2 = (await suivi(p, "roman/1")).ecoute; ok(`et repart de la même phrase (${s1} → ${s2})`, s2 >= s1 && s2 < s1 + 8);
+  await c.close();
+}
 ok("aucune erreur", !soucis.length); soucis.forEach((s) => console.log("   ", s));
 await nav.close(); fermer(); process.exit();

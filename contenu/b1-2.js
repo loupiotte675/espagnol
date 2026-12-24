@@ -1,6 +1,6 @@
 // Puerto Azul (B1), 2/2 : la plage, la location, les infos. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 4. LA PLAGE ─────────────────────────────
 window.QUARTIERS_B1.push({
@@ -8,6 +8,13 @@ window.QUARTIERS_B1.push({
   bonjour: ["¡Por fin vacaciones!", "J'ai fermé le café une semaine ! On apprend à raconter un voyage pour de vrai, avec du suspense, des regrets et des surprises."],
   lecons: [
     lecon("plage-1", "Raconter un voyage", "nada más llegar", {
+      r: redac("Un souvenir de voyage", 40, "Raconte un voyage que tu as aimé. Mélange le décor (imparfait) et l'action (passé simple).", [
+      ["Dis où et quand tu es allé", "\\b(fui|fuimos|viaje|viajamos|estuve|estuvimos)\\b", "El verano pasado fui a Galicia."],
+      ["Décris le décor", "\\b(era|eran|habia|hacia|estaba|estaban)\\b", "El mar estaba frío y hacía viento."],
+      ["Raconte un moment précis", "\\bun dia\\b|\\buna (noche|manana|tarde)\\b|\\bde repente\\b", "Una noche vimos delfines."],
+      ["Dis ce que tu en gardes", "\\b(nunca|recuerdo|me gustaria|volver|inolvidable|lo mejor)\\b", "Nunca lo voy a olvidar."]],
+      "El verano pasado fui a Galicia con dos amigos. El mar estaba frío y hacía viento, pero el paisaje era precioso. Una noche salimos a cenar en el puerto y, de repente, vimos tres delfines muy cerca del barco. Nunca lo voy a olvidar. Me gustaría volver algún día.",
+      "L'été dernier, je suis allé en Galice avec deux amis. La mer était froide et il y avait du vent, mais le paysage était magnifique. Un soir, nous sommes sortis dîner au port et, soudain, nous avons vu trois dauphins tout près du bateau. Je ne l'oublierai jamais. J'aimerais y retourner un jour."),
       n: [
         note("Trois temps pour un récit : le décor (<b>hacía sol</b>), l'événement (<b>llegamos</b>), ce qui s'était passé avant (<b>habíamos reservado</b>). Et <b>nada más llegar</b> = à peine arrivés, <b>al llegar</b> = en arrivant.", "Al llegar, vimos que habían cerrado el hotel.", "En arrivant, nous avons vu qu'on avait fermé l'hôtel.",
           q("« En sortant » :", "al salir | en saliendo | cuando salir"),
@@ -259,6 +266,13 @@ Qui est venu les aider ? | Un cousin et un âne | Une dépanneuse | La police
 À qui va la deuxième étoile ? | À Carmen | Au cousin | À la voiture`),
     }),
     lecon("location-4", "Villes et villages", "cuyo castillo…", {
+      r: redac("Ville ou village ?", 40, "Où vivrais-tu, si tu pouvais choisir ? Compare la ville et le village.", [
+      ["Compare les deux", "\\b(mas|menos|tan|mejor|peor)\\b", "La ciudad es más ruidosa que el pueblo."],
+      ["Donne un avantage et un inconvénient", "\\b(pero|aunque|sin embargo|en cambio)\\b", "En el pueblo hay paz, pero hay menos trabajo."],
+      ["Dis où tu vivrais (conditionnel)", "\\b(viviria|me gustaria|preferiria|elegiria)\\b", "Yo viviría en un pueblo."],
+      ["Explique pourquoi", "\\b(porque|ya que|por eso)\\b", "Porque necesito silencio."]],
+      "En la ciudad hay más trabajo y más cines, pero la vida es más cara y hay mucho ruido. En el pueblo, en cambio, todo el mundo se conoce. Yo viviría en un pueblo cerca del mar, porque necesito silencio para dormir. Iría a la ciudad los fines de semana.",
+      "En ville, il y a plus de travail et plus de cinémas, mais la vie est plus chère et il y a beaucoup de bruit. Au village, en revanche, tout le monde se connaît. Moi, je vivrais dans un village près de la mer, parce que j'ai besoin de silence pour dormir. J'irais en ville le week-end."),
       n: [
         note("Relier avec une préposition : <b>el pueblo en el que</b> nací, <b>la mujer con la que</b> hablé, <b>la razón por la que</b> vine. On garde l'article : <b>el / la / los / las que</b>.", "Es la calle por la que pasamos ayer.", "C'est la rue par laquelle nous sommes passés hier.",
           q("« La fille avec laquelle je danse » :", "la chica con la que bailo | la chica con que la bailo | la chica que bailo con"),
@@ -377,6 +391,13 @@ Que craignent des commerçants ? | De perdre des clients | Le bruit | La mouette
 Quand décidera-t-on ? | Après avoir parlé avec tous | Demain | C'est déjà fait`),
     }),
     lecon("infos-3", "Argumenter simplement", "por un lado…", {
+      r: redac("Pour ou contre", 45, "Faut-il interdire le téléphone à l'école ? Donne ton avis avec deux raisons.", [
+      ["Donne ton avis", "\\b(creo que|pienso que|en mi opinion|me parece que|no creo que)\\b", "Creo que es una buena idea."],
+      ["Donne une première raison", "\\b(primero|en primer lugar|por un lado|porque)\\b", "En primer lugar, distrae mucho."],
+      ["Donne une deuxième raison ou l'autre côté", "\\b(ademas|por otro lado|en segundo lugar|sin embargo|tambien)\\b", "Además, los niños hablan más."],
+      ["Conclus", "\\b(por eso|en conclusion|en resumen|asi que|por lo tanto)\\b", "Por eso estoy a favor."]],
+      "En mi opinión, es una buena idea prohibir el móvil en clase. En primer lugar, los alumnos escuchan mejor cuando no tienen la pantalla delante. Además, en el recreo hablan y juegan más. Sin embargo, el móvil puede ser útil para buscar información. Por eso creo que el profesor debería decidir cuándo se usa.",
+      "À mon avis, interdire le portable en classe est une bonne idée. D'abord, les élèves écoutent mieux quand ils n'ont pas l'écran devant eux. En plus, à la récréation, ils parlent et jouent davantage. Cependant, le portable peut être utile pour chercher des informations. C'est pourquoi je crois que le professeur devrait décider quand on l'utilise."),
       n: [
         note("Construire son avis : <b>por un lado… por otro lado…</b> (d'un côté, de l'autre), <b>en primer lugar</b> (premièrement), <b>por ejemplo</b>, <b>en conclusión</b>. Et pour nuancer : <b>depende de</b> (ça dépend de).", "Por un lado es barato; por otro lado, es lento.", "D'un côté, c'est bon marché ; de l'autre, c'est lent.",
           q("« Ça dépend » :", "Depende. | Pende. | Es dependiente."),

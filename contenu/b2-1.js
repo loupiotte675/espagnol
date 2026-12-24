@@ -1,6 +1,6 @@
 // Brillantes (B2), 1/2 : le cinéma, les séries, le café-débat. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 window.QUARTIERS_B2 = [];
 
 // ───────────────────────────── 1. LE CINÉMA ─────────────────────────────
@@ -43,6 +43,13 @@ A | ¡Mateo, acabas de contarme el final! | Mateo, tu viens de me raconter la fi
 Comment finit-il, selon l'indice de Mateo ? | Tristement | En riant | On ne peut pas deviner`),
     }),
     lecon("cinema-2", "Critiquer un film", "me dejó frío", {
+      r: redac("Ma critique", 50, "Écris la critique d'un film que tu as vu. Sois honnête, mais nuancé.", [
+      ["Présente le film", "\\b(la pelicula|el filme|se trata de|cuenta|trata de|dirigid[oa])\\b", "La película cuenta la historia de una familia."],
+      ["Dis ce qui marche", "\\b(lo mejor|destaca\\w*|me ha gustado|me gusto|me encant\\w*|brillante)\\b", "Lo mejor es la actriz principal."],
+      ["Dis ce qui ne marche pas", "\\b(lo peor|en cambio|sin embargo|demasiad[oa]|aunque|falla|previsible)\\b", "Sin embargo, el final es previsible."],
+      ["Recommande-le ou non", "\\b(recomiendo|recomendaria|merece la pena|vale la pena)\\b", "Aun así, la recomiendo."]],
+      "La película cuenta la historia de dos hermanos que heredan un cine viejo en un pueblo de la costa. Lo mejor es la actriz principal, que consigue emocionarnos sin decir casi nada. También destaca la fotografía. Sin embargo, la segunda parte es demasiado larga y el final resulta previsible. Aunque no es perfecta, la recomiendo a quien ame el cine.",
+      "Le film raconte l'histoire de deux frères qui héritent d'un vieux cinéma dans un village de la côte. Le meilleur, c'est l'actrice principale, qui parvient à nous émouvoir presque sans rien dire. La photographie est remarquable aussi. Cependant, la deuxième partie est trop longue et la fin est prévisible. Même s'il n'est pas parfait, je le recommande à ceux qui aiment le cinéma."),
       n: [
         note("Nuancer sans être brutal : <b>no está mal</b> (pas mal), <b>deja mucho que desear</b> (laisse beaucoup à désirer), <b>está sobrevalorada</b> (surcotée), <b>me dejó frío</b> (ça ne m'a rien fait), <b>me enganchó</b> (j'ai accroché).", "La película deja mucho que desear.", "Le film laisse beaucoup à désirer.",
           q("Tu as adoré dès la première minute :", "Me enganchó. | Me dejó frío. | Está sobrevalorada."),
@@ -227,6 +234,13 @@ A | Lo sé. Yo tampoco soy Elena. | Je sais. Moi non plus, je ne suis pas Elena.
 Quel est le retournement final ? | Aucun des deux n'est qui il dit être | Ricardo est mort | Elena est riche`),
     }),
     lecon("series-3", "Policiers et enquêtes", "tiene que haber sido él", {
+      r: redac("L'enquête", 50, "Tu es policier. Écris un court rapport : ce qui s'est passé, les indices, ton hypothèse.", [
+      ["Dis ce qui s'est passé", "\\b(robaron|desaparecio|han robado|ha desaparecido|encontraron|entraron|entro)\\b", "Anoche desapareció un cuadro del museo."],
+      ["Donne un indice", "\\b(huellas?|testigos?|camaras?|pista|prueba)\\b", "Las cámaras no grabaron nada."],
+      ["Fais une hypothèse", "\\b(es posible que|es probable que|puede que|quizas?|debe de|probablemente|no creo que)\\b", "Es posible que el ladrón conociera el edificio."],
+      ["Dis la suite", "\\b(vamos a|voy a|hay que|interrogar\\w*|manana)\\b", "Mañana vamos a interrogar al guardia."]],
+      "Anoche desapareció un cuadro del museo de la ciudad. No hay ninguna ventana rota y las cámaras dejaron de grabar durante diez minutos. Una testigo oyó pasos en la escalera a las tres. Es posible que el ladrón conociera bien el edificio y que alguien le abriera la puerta. Mañana vamos a interrogar al guardia, que ha cambiado dos veces su versión.",
+      "Hier soir, un tableau a disparu du musée de la ville. Aucune fenêtre n'est cassée et les caméras ont cessé d'enregistrer pendant dix minutes. Une témoin a entendu des pas dans l'escalier à trois heures. Il est possible que le voleur ait bien connu le bâtiment et que quelqu'un lui ait ouvert la porte. Demain, nous allons interroger le gardien, qui a changé deux fois de version."),
       n: [
         note("Déduire : <b>tiene que haber sido él</b> (ça ne peut être que lui), <b>debe de estar mintiendo</b> (il doit mentir), <b>no puede haber salido</b> (il n'a pas pu sortir), <b>habrá sido el viento</b> (c'était sans doute le vent).", "Debe de haber otra salida.", "Il doit y avoir une autre sortie.",
           q("« C'était sans doute le chat » :", "Habrá sido el gato. | Ha habido el gato. | Será sido el gato."),
@@ -409,6 +423,14 @@ B | Pablo, acabas de perder el debate tú solo. | Pablo, tu viens de perdre le d
 Pourquoi Pablo donne-t-il raison à Marta ? | Il était sur son portable | Il est professeur | Il est d'accord`),
     }),
     lecon("debat-4", "Conclure et convaincre", "dicho esto…", {
+      r: redac("Convaincre", 55, "Ta ville veut fermer la bibliothèque. Écris au maire pour le convaincre de la garder.", [
+      ["Présente-toi ou annonce le sujet", "\\b(le escribo|me dirijo a|soy)\\b", "Le escribo como vecino del barrio."],
+      ["Reconnais un argument adverse", "\\b(es cierto que|es verdad que|entiendo que|comprendo que|reconozco que)\\b", "Es cierto que mantenerla cuesta dinero."],
+      ["Réponds-lui", "\\b(sin embargo|no obstante|pero|ahora bien)\\b", "Sin embargo, cumple una función social."],
+      ["Fais une hypothèse (si…)", "\\bsi\\b.*\\b\\w+(ia|ian|iamos|ra|ran|ramos)\\b", "Si la cerraran, muchos niños no tendrían dónde estudiar."],
+      ["Demande quelque chose", "\\b(le pido|le ruego|solicito|le invito|propongo)\\b", "Le pido que reconsidere su decisión."]],
+      "Señor alcalde: Le escribo como vecino del barrio. Es cierto que mantener la biblioteca cuesta dinero y que cada vez se prestan menos libros. Sin embargo, cumple una función social que ningún otro lugar cumple. Si la cerraran, muchos niños no tendrían dónde estudiar y los mayores perderían un punto de encuentro. Le pido que reconsidere su decisión y que escuche a los vecinos antes de votar.",
+      "Monsieur le maire, je vous écris en tant qu'habitant du quartier. Il est vrai que maintenir la bibliothèque coûte de l'argent et qu'on y emprunte de moins en moins de livres. Cependant, elle remplit une fonction sociale qu'aucun autre lieu ne remplit. Si on la fermait, beaucoup d'enfants n'auraient plus d'endroit pour étudier et les personnes âgées perdraient un point de rencontre. Je vous demande de reconsidérer votre décision et d'écouter les habitants avant de voter."),
       n: [
         note("Les charnières de l'orateur : <b>en cuanto a</b> (quant à), <b>dicho esto</b> (cela dit), <b>es decir</b> (c'est-à-dire), <b>cabe destacar que</b> (il faut souligner que), <b>en definitiva</b> (en définitive).", "En definitiva, no hay solución perfecta.", "En définitive, il n'y a pas de solution parfaite.",
           q("« Quant au prix » :", "en cuanto al precio | cuando el precio | en cuanto el precio llegue"),

@@ -1,6 +1,6 @@
 // Los Naranjos (A2), 3/3 : l'aéroport, la fête. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 6. L'AÉROPORT ─────────────────────────────
 window.QUARTIERS_A2.push({
@@ -111,6 +111,12 @@ A | Si dormimos aquí, me quedo con el sofá. | Si on dort ici, je prends le can
 Que veut Ana s'ils dorment là ? | Le canapé | Un hôtel | Un remboursement`),
     }),
     lecon("aero-4", "En vacances", "el más bonito", {
+      r: redac("Mes prochaines vacances", 25, "Raconte à Carmen tes prochaines vacances : où, avec qui, et ce que tu vas faire.", [
+      ["Dis où tu vas aller", "\\b(voy|vamos) a\\b|\\b(ire|iremos)\\b", "En julio voy a ir a Valencia."],
+      ["Dis avec qui", "\\b(con|solo|sola)\\b", "Voy con mi hermana."],
+      ["Dis deux projets (voy a… ou le futur)", "\\b(voy|vamos) a \\w+(ar|er|ir)\\b|\\b\\w+(are|ere|ire|aremos|eremos|iremos)\\b", "Vamos a comer paella."]],
+      "En julio voy a ir a Valencia con mi hermana. Vamos a viajar en tren. Vamos a comer paella en la playa y a visitar el centro. ¡Tengo muchas ganas!",
+      "En juillet, je vais aller à Valence avec ma sœur. Nous allons voyager en train. Nous allons manger une paella sur la plage et visiter le centre. J'ai très envie d'y être !"),
       n: [
         note("Le plus, le moins : <b>el más bonito</b>, <b>la más cara</b>. Avec un nom, un seul article : <b>la playa más bonita</b> (la plage <i>la</i> plus belle : l'espagnol ne répète pas « la »). Et « du monde » = <b>del mundo</b>.", "Es la playa más bonita de España.", "C'est la plus belle plage d'Espagne.",
           q("« Le vol le moins cher » :", "el vuelo menos caro | el vuelo el menos caro | el menos vuelo caro"),
@@ -163,6 +169,13 @@ window.QUARTIERS_A2.push({
   bonjour: ["¡Esta noche hay fiesta!", "Je pends la crémaillère ! On apprend à inviter, à dire non gentiment, à parler des gens et à raconter une bonne histoire."],
   lecons: [
     lecon("fete-1", "Inviter quelqu'un", "¿te apetece venir?", {
+      r: redac("Une invitation", 25, "Écris un message pour inviter une amie à ta fête.", [
+      ["Dis ce que tu organises", "\\b(fiesta|cena|cumpleanos|barbacoa|comida)\\b", "Hago una fiesta en mi casa."],
+      ["Donne le jour et l'heure", "\\ba las? \\w+", "Es el sábado a las nueve."],
+      ["Propose ou demande d'apporter quelque chose", "\\b(puedes|podrias|quieres|traes|trae|traer)\\b", "¿Puedes traer música?"],
+      ["Demande une réponse", "\\b(vienes|puedes venir|dime|confirma|contesta)\\b", "Dime si vienes."]],
+      "¡Hola, Ana! El sábado hago una fiesta en mi casa por mi cumpleaños. Empieza a las nueve. Yo preparo la cena. ¿Puedes traer música? Dime si vienes, por favor. ¡Un beso!",
+      "Salut, Ana ! Samedi, je fais une fête chez moi pour mon anniversaire. Ça commence à neuf heures. Je prépare le dîner. Tu peux apporter de la musique ? Dis-moi si tu viens, s'il te plaît. Bises !"),
       n: [
         note("<b>¿Te apetece…?</b> = ça te dit de… ? Il marche comme gustar : <b>me apetece un café</b>, <b>¿te apetece ir al cine?</b> Et <b>quedar</b> = se donner rendez-vous : <b>quedamos a las ocho</b> (on se retrouve à huit heures).", "¿Te apetece venir a mi fiesta?", "Ça te dit de venir à ma fête ?",
           t("¿Te ___ cenar conmigo?", "Ça te dit de dîner avec moi ?", "apetece"),

@@ -1,6 +1,6 @@
 // Ciudad Cervantes (C2), 1/2 : l'Ateneo, le palais de justice, le théâtre. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 window.QUARTIERS_C2 = [];
 
 // ───────────────────────────── 1. L'ATENEO ─────────────────────────────
@@ -9,6 +9,13 @@ window.QUARTIERS_C2.push({
   bonjour: ["Bienvenido. Aquí las palabras se pesan.", "Je suis devenu bibliothécaire. Au C2, tu sais déjà tout dire ; on apprend à le dire exactement. Un mot, puis son voisin, puis la différence entre les deux."],
   lecons: [
     lecon("ateneo-1", "Au lieu de « hacer »", "elaborar, cometer, plantear", {
+      r: redac("Sans « hacer » ni « cosa »", 65, "Décris une journée où tu as beaucoup accompli, sans jamais écrire hacer, cosa, tener ni bueno.", [
+      ["Utilise trois verbes précis", "\\b(redact\\w+|elabor\\w+|resolv\\w+|resolvi|tram\\w+|prepar\\w+|orden\\w+|repar\\w+|plant\\w+|cocin\\w+|entabl\\w+)\\b.*\\b(redact\\w+|elabor\\w+|resolv\\w+|resolvi|tram\\w+|prepar\\w+|orden\\w+|repar\\w+|plant\\w+|cocin\\w+|entabl\\w+)\\b", "Redacté dos cartas y reparé la lámpara."],
+      ["N'écris ni hacer, ni cosa", "^(?!.*\\b(hacer|hice|hago|hizo|hacia|hecho|cosas?)\\b).*$", "Elaboré un plan."],
+      ["Choisis un adjectif précis", "\\b(minucios[oa]|apacible|provechos[oa]|fecund[oa]|agotador[a]?|esplendid[oa]|fructifer[oa]|intens[oa])\\b", "Fue una jornada fructífera."],
+      ["Conclus avec élégance", "\\b(al caer la|en suma|al cabo|al fin|cuando por fin)\\b", "Al caer la tarde, me senté por fin."]],
+      "Me levanté antes del alba y ordené el escritorio con una paciencia minuciosa. Redacté tres cartas que llevaba meses aplazando y resolví, de paso, un viejo malentendido con mi hermano. A mediodía cociné para cuatro, aunque solo éramos dos. Por la tarde reparé la lámpara del pasillo y planté un limonero que quizás nunca dé limones. Al caer la noche, me senté en el balcón sin encender la luz. Había sido una jornada fructífera, y lo mejor era que nadie me la había pedido.",
+      "Je me suis levé avant l'aube et j'ai rangé le bureau avec une patience minutieuse. J'ai rédigé trois lettres que je repoussais depuis des mois et réglé, au passage, un vieux malentendu avec mon frère. À midi, j'ai cuisiné pour quatre, alors que nous n'étions que deux. L'après-midi, j'ai réparé la lampe du couloir et planté un citronnier qui ne donnera peut-être jamais de citrons. À la tombée de la nuit, je me suis assis sur le balcon sans allumer. La journée avait été fructueuse, et le mieux, c'était que personne ne me l'avait demandée."),
       n: [
         note("<b>Hacer</b> est un couteau suisse. Le C2 sort le bon outil : <b>cometer</b> un error, <b>plantear</b> una duda (soulever), <b>elaborar</b> un informe, <b>entablar</b> amistad (nouer), <b>impartir</b> una clase, <b>rodar</b> una película.", "Entablaron amistad en el tren.", "Ils se sont liés d'amitié dans le train.",
           q("___ un delito", "cometer | elaborar | impartir"),
@@ -251,6 +258,14 @@ Quelle est la sanction de l'article deux ? | La vaisselle pendant un mois | Une 
 Quel préavis pour Diego ? | Soixante jours | Trente jours | Quinze jours`),
     }),
     lecon("justicia-4", "Réclamer avec fermeté", "me veo en la obligación de…", {
+      r: redac("Une réclamation officielle", 75, "L'administration t'a envoyé une amende par erreur. Conteste-la par écrit, dans le registre officiel.", [
+      ["Ouvre dans les formes", "\\b(muy senores? mios?|a quien corresponda|me dirijo a|por la presente)\\b", "Por la presente, me dirijo a ustedes."],
+      ["Expose les faits, avec une date", "\\b(con fecha|el dia|el pasado)\\b", "Con fecha 3 de marzo recibí una notificación."],
+      ["Donne un argument avec un lien soutenu", "\\b(dado que|puesto que|habida cuenta de|en virtud de|toda vez que)\\b", "Dado que el vehículo no es de mi propiedad…"],
+      ["Formule ta demande", "\\b(solicito|ruego|exijo|insto)\\b", "Solicito la anulación de la multa."],
+      ["Annonce une suite, et salue", "\\b(de lo contrario|en caso contrario|me reservo)\\b.*\\b(atentamente|cordialmente)\\b", "De lo contrario, presentaré un recurso. Atentamente."]],
+      "Muy señores míos: Por la presente, me dirijo a ustedes en relación con la notificación que recibí con fecha 3 de marzo, en la que se me impone una multa por estacionamiento indebido. Dado que el vehículo mencionado no es de mi propiedad, y que aquel día me encontraba fuera del país, como acreditan los documentos adjuntos, considero que se trata de un error. Solicito, por tanto, la anulación inmediata de la sanción. En caso contrario, me reservo el derecho de interponer el recurso correspondiente. Atentamente.",
+      "Messieurs, par la présente, je m'adresse à vous au sujet de la notification que j'ai reçue en date du 3 mars, m'infligeant une amende pour stationnement irrégulier. Étant donné que le véhicule mentionné ne m'appartient pas, et que je me trouvais ce jour-là hors du pays, comme l'attestent les documents joints, je considère qu'il s'agit d'une erreur. Je sollicite donc l'annulation immédiate de la sanction. Dans le cas contraire, je me réserve le droit de former le recours correspondant. Cordialement."),
       n: [
         note("La réclamation glaciale et polie : <b>me veo en la obligación de</b> (je me vois dans l'obligation de), <b>lamento comunicarle</b>, <b>le insto a que</b> + subjonctif (je vous mets en demeure de), <b>de lo contrario</b> (faute de quoi), <b>me reservo el derecho de</b>.", "Le insto a que cumpla lo pactado.", "Je vous mets en demeure de respecter l'accord.",
           t("Le insto a que lo ___. (devolver)", "Je vous mets en demeure de le rendre.", "devuelva"),
@@ -337,6 +352,13 @@ Que sont en réalité les géants ? | Des barrières de parking | Des moulins | 
 À qui Diego attribue-t-il son échec ? | À un magicien envieux | À Pablo | Au GPS`),
     }),
     lecon("teatro-2", "Vers et figures", "la vida es sueño", {
+      r: redac("À la manière de…", 65, "Écris un petit portrait poétique d'un objet banal, avec au moins trois figures de style.", [
+      ["Compare (como, cual, tal)", "\\b(como|cual|igual que|semejante a)\\b", "Duerme como un gato viejo."],
+      ["Donne-lui des sentiments humains", "\\b(suena|llora|suspira|recuerda|espera|calla|susurra|se queja|sonrie|teme|guarda)\\b", "La silla suspira cuando me siento."],
+      ["Répète un mot pour le rythme", "\\b(\\w{4,})\\b.*\\b\\1\\b", "Espera la mañana, espera la mano."],
+      ["Termine par une chute", "\\b(y sin embargo|al fin|nadie|nunca|siempre)\\b", "Y nunca me ha pedido nada."]],
+      "En un rincón de la cocina vive mi cafetera, humilde y negra como un cuervo dormido. Espera la mañana, espera la mano, espera el agua. Cuando el fuego la despierta, suspira; luego se queja, y al final canta. Ha visto pasar inviernos, visitas, silencios. Guarda en el fondo un mar diminuto y oscuro en el que se han ahogado todas mis penas. No es hermosa, no es moderna, no es mía siquiera: era de mi abuela. Y sin embargo, cada día, es ella quien me perdona la noche.",
+      "Dans un coin de la cuisine vit ma cafetière, humble et noire comme un corbeau endormi. Elle attend le matin, elle attend la main, elle attend l'eau. Quand le feu la réveille, elle soupire ; puis elle se plaint, et à la fin elle chante. Elle a vu passer des hivers, des visites, des silences. Elle garde au fond une mer minuscule et sombre où se sont noyés tous mes chagrins. Elle n'est ni belle, ni moderne, ni même à moi : elle était à ma grand-mère. Et pourtant, chaque jour, c'est elle qui me pardonne la nuit."),
       n: [
         note("Compter les syllabes, facile : une voyelle finale et une voyelle initiale fusionnent (<b>la vi-da es-sue-ño</b> : « daes » = 1). C'est la <b>sinalefa</b>, et c'est aussi le secret de l'espagnol parlé vite.", "¿Qué es la vida? Un frenesí.", "Qu'est-ce que la vie ? Une frénésie.",
           q("« La vida es » se dit en :", "3 syllabes : la-vi-daes | 5 syllabes | 2 syllabes"),

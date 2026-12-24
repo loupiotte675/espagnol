@@ -1,6 +1,6 @@
 // Ciudad Estudio (C1), 1/2 : l'humour, les accents, l'argot. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 window.QUARTIERS_C1 = [];
 
 // ───────────────────────────── 1. L'HUMOUR ─────────────────────────────
@@ -79,6 +79,13 @@ B | …A buenas horas me lo dices. | …C'est maintenant que tu me le dis.`, `Lu
 Quel indice accuse Pablo ? | Des miettes sur son T-shirt | Le frigo ouvert | Une plume`),
     }),
     lecon("humour-3", "Exagérer", "llevo mil años esperando", {
+      r: redac("L'histoire exagérée", 60, "Raconte une petite mésaventure comme si c'était la fin du monde. Exagère, fais rire.", [
+      ["Lance ton histoire", "\\b(resulta que|no te lo vas a creer|el otro dia|total que|pues)\\b", "Resulta que el otro día perdí las llaves."],
+      ["Exagère avec des nombres", "\\b(mil|millon|millones|cien|siglos?|horas|eterni\\w+)\\b", "Te lo he dicho mil veces."],
+      ["Utilise une comparaison", "\\b(como (un|una|si)|parecia|mas \\w+ que)\\b", "Corría como si me persiguiera un león."],
+      ["Termine par une chute", "\\b(al final|total|y resulta|y encima|moraleja)\\b", "Al final las tenía en la mano."]],
+      "No te lo vas a creer. Resulta que el otro día perdí las llaves de casa. Las busqué durante siglos: en la cocina, debajo de la cama, hasta dentro de la nevera. Sudaba como si estuviera cruzando el desierto. Llamé a mi madre, a mi vecina y casi a los bomberos. Le conté mi vida a un cerrajero que cobraba más que un cirujano. ¿Y dónde estaban? Al final las tenía en la mano. Moraleja: antes de buscar, abre los dedos.",
+      "Tu ne vas pas le croire. Figure-toi que l'autre jour, j'ai perdu les clés de chez moi. Je les ai cherchées pendant des siècles : dans la cuisine, sous le lit, et même dans le frigo. Je transpirais comme si je traversais le désert. J'ai appelé ma mère, ma voisine et presque les pompiers. J'ai raconté ma vie à un serrurier plus cher qu'un chirurgien. Et où étaient-elles ? Finalement, je les avais à la main. Morale : avant de chercher, ouvre les doigts."),
       n: [
         note("L'Espagnol exagère tout le temps, et c'est normal : <b>te lo he dicho mil veces</b>, <b>me muero de hambre</b>, <b>hace un frío que pela</b> (un froid de canard), <b>está que no hay quien lo aguante</b> (insupportable).", "Me muero de sueño.", "Je tombe de sommeil.",
           q("« Hace un frío que pela » :", "un froid de canard | un froid qui passe | une petite fraîcheur"),
@@ -262,6 +269,13 @@ B | ¡Gracias! ¡Digo, no! ¡Más! | Merci ! Enfin, non ! Encore !`, `Que signif
 Comment boit-on le maté ? | À plusieurs, avec la même paille | Chacun sa tasse | Avec du lait froid`),
     }),
     lecon("accents-4", "Les pièges d'un pays à l'autre", "¡cuidado con esa palabra!", {
+      r: redac("Le malentendu", 60, "Raconte un malentendu entre deux personnes qui parlent espagnol, mais pas le même espagnol.", [
+      ["Présente les deux personnes", "\\b(argentin[oa]|mexican[oa]|espanol[a]?|colomban[oa]|chilen[oa]|peruan[oa]|andaluz[a]?|madrilen[oa])\\b.*\\b(argentin[oa]|mexican[oa]|espanol[a]?|colombian[oa]|chilen[oa]|peruan[oa]|andaluz[a]?|madrilen[oa])\\b", "Una mexicana y un español comparten oficina."],
+      ["Donne le mot qui pose problème", "\\b(palabra|significa|quiere decir|dijo|dice)\\b", "Ella dijo «ahorita»."],
+      ["Explique ce que chacun comprend", "\\b(en (mexico|espana|argentina|colombia|chile|peru)|entendio|creyo|penso|mientras que)\\b", "Él entendió «en este mismo momento»."],
+      ["Tire une petite conclusion", "\\b(desde entonces|por eso|al final|asi que|moraleja)\\b", "Desde entonces, siempre pregunta la hora."]],
+      "Una mexicana y un español comparten oficina en Madrid. El primer día, él le pidió unos documentos y ella contestó que se los mandaba ahorita. Él entendió que se los mandaba en ese mismo momento y se quedó mirando la pantalla. En México, en cambio, esa palabra significa que algo ocurrirá pronto, más tarde o quizás nunca. A las cuatro, él seguía esperando sin haber comido. Desde entonces, cuando ella dice ahorita, él pregunta con una sonrisa: ¿con reloj o sin reloj?",
+      "Une Mexicaine et un Espagnol partagent un bureau à Madrid. Le premier jour, il lui a demandé des documents et elle a répondu qu'elle les lui envoyait « ahorita ». Il a compris qu'elle les envoyait à l'instant même et il est resté à regarder l'écran. Au Mexique, en revanche, ce mot veut dire que quelque chose arrivera bientôt, plus tard ou peut-être jamais. À quatre heures, il attendait encore, sans avoir mangé. Depuis, quand elle dit « ahorita », il demande avec un sourire : avec ou sans montre ?"),
       n: [
         note("Le verbe piégé : <b>coger</b>. En Espagne = prendre (coger el autobús). Dans une grande partie de l'Amérique latine, c'est très vulgaire. Là-bas, dis <b>tomar</b> ou <b>agarrar</b>. Réflexe de voyage !", "En México, tomo el autobús.", "Au Mexique, je prends le bus.",
           q("À Buenos Aires, pour prendre un taxi :", "tomar un taxi | coger un taxi | pillar a un taxista"),
@@ -412,6 +426,13 @@ B | Lo dejo en visto. | Je le laisse en vu.`, `Où est vraiment le garçon ? | �
 Que fera Carmen s'il répond ? | Elle ne répondra pas | Elle l'appellera | Elle préviendra Ana`),
     }),
     lecon("argot-4", "Choisir son registre", "según con quién hables", {
+      r: redac("Deux registres", 60, "Tu ne peux pas venir demain. Écris deux messages : un à un pote, un à ta cheffe.", [
+      ["Au pote : un mot familier", "\\b(tio|tia|colega|guay|mola|rollo|paso|curro|pillado|marron|liad[oa]|hecho polvo)\\b", "Tío, mañana no puedo."],
+      ["Au pote : une proposition pour plus tard", "\\b(otro dia|la semana que viene|quedamos|te debo)\\b", "¿Quedamos otro día?"],
+      ["À la cheffe : une formule polie", "\\b(estimad[oa]|buenos dias|buenas tardes)\\b", "Buenos días, señora Lozano:"],
+      ["À la cheffe : une excuse au bon registre", "\\b(lamento|siento comunicarle|le pido disculpas|me temo que|disculpe)\\b", "Lamento comunicarle que no podré asistir."]],
+      "Tío, mañana no puedo, estoy hecho polvo y encima tengo un marrón en el curro. ¿Quedamos otro día? Te debo una caña. Buenos días, señora Lozano: Lamento comunicarle que mañana no podré asistir a la reunión por motivos de salud. He enviado el informe a mi compañera, que podrá responder a sus preguntas. Le pido disculpas por las molestias y quedo a su disposición para fijar una nueva fecha. Un cordial saludo.",
+      "Mec, demain je peux pas, je suis crevé et en plus j'ai une galère au boulot. On se voit un autre jour ? Je te dois une bière. Bonjour Madame Lozano, j'ai le regret de vous informer que je ne pourrai pas assister à la réunion demain pour des raisons de santé. J'ai envoyé le rapport à ma collègue, qui pourra répondre à vos questions. Je vous prie de m'excuser pour la gêne et reste à votre disposition pour fixer une nouvelle date. Cordialement."),
       n: [
         note("Une idée, trois registres. Soutenu : <b>Le agradecería que guardara silencio.</b> Courant : <b>¿Puedes callarte, por favor?</b> Familier : <b>¡Cierra el pico!</b> Se tromper de registre choque plus qu'une faute de grammaire.", "¿Te importa bajar la voz?", "Ça t'embête de baisser la voix ?",
           q("À une inconnue dans le train :", "¿Le importaría bajar la voz? | ¡Cierra el pico! | Calla, tía."),

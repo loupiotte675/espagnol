@@ -77,5 +77,20 @@
   }
   // Toutes les leçons d'un quartier, prêtes à jouer.
   const preparer = (q) => [...q.lecons, ...((window.LECONS_PLUS || {})[q.id] || [])].map((l) => (l.etapes ? l : construireLecon(l))).map((l) => ({ ...l, etapes: ajouterOral(l.etapes) }));
-  window.LECONS = { preparer, trouDans, lireMots };
+  // Un pack de mots (contenu/packs-*.js) : quatre groupes de 5 mots, et trois exercices par groupe.
+  function pack(p) {
+    const suite = [], { etapes } = construireLecon({ titre: p.titre, mots: p.mots, notions: [] });
+    let groupe = [];
+    const deja = new Set(), encore = () => { // un mot du groupe pas encore demandé
+      const m = groupe.find((x) => !deja.has(x.en) && trouDans(x)); groupe = []; if (!m) return;
+      const t = trouDans(m); suite.push({ type: "trou", consigne: "Complète la phrase", phrase: t.phrase, fr: m.exfr, reponses: [t.reponse, m.en] });
+    };
+    etapes.forEach((e) => {
+      if (e.type === "decouverte") { encore(); groupe = e.mots; } else if (e.type === "paires") encore();
+      if (e.type === "ecoute") deja.add(e.en); if (e.reponses) e.reponses.forEach((r) => deja.add(r));
+      suite.push(e);
+    });
+    return suite;
+  }
+  window.LECONS = { preparer, pack, trouDans, lireMots };
 })();

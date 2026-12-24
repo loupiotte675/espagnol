@@ -85,7 +85,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 /* ---------- Barre d'onglets ---------- */
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   padding: 6px 8px calc(8px + env(safe-area-inset-bottom));
   background: rgba(255, 255, 255, .94); backdrop-filter: blur(12px);
   border-top: 1px solid var(--ligne);

@@ -1,6 +1,6 @@
 // Los Naranjos (A2), 1/3 : l'appartement, le médecin. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 window.QUARTIERS_A2 = [];
 
 // ───────────────────────────── 1. L'APPARTEMENT ─────────────────────────────
@@ -148,6 +148,12 @@ B | ¡Ay, la lavadora! Llamo al fontanero ahora mismo. | Aïe, le lave-linge ! J
 D'où vient sans doute la fuite ? | Du lave-linge | De la douche | De la pluie`),
     }),
     lecon("appart-5", "Mon ancien logement", "antes vivía en…", {
+      r: redac("Mon ancien logement", 20, "Lucía te demande où tu habitais avant. Décris ton ancien logement, en 3 ou 4 phrases.", [
+      ["Dis où tu habitais", "\\bviv(ia|iamos)\\b", "Antes vivía en un piso pequeño."],
+      ["Dis ce qu'il y avait", "\\bhabia\\b|\\btenia\\b", "Había dos habitaciones y un balcón."],
+      ["Donne ton avis au passé", "\\b(era|eran|me gustaba)\\b", "Era un poco oscuro, pero me gustaba."]],
+      "Antes vivía en un piso pequeño, cerca del mercado. Había dos habitaciones y un balcón con flores. Era un poco oscuro, pero me gustaba mucho.",
+      "Avant, j'habitais dans un petit appartement, près du marché. Il y avait deux chambres et un balcon avec des fleurs. C'était un peu sombre, mais ça me plaisait beaucoup."),
       n: [
         note("Pour décrire un souvenir, on utilise l'<b>imparfait</b>. Verbes en -ar : <b>-aba</b> (hablaba). Verbes en -er et -ir : <b>-ía</b> (vivía, tenía). C'est notre « -ais / -ait ».", "Antes vivía en el campo.", "Avant, je vivais à la campagne.",
           t("Antes ___ un perro. (tener, yo)", "Avant, j'avais un chien.", "tenía"),
@@ -301,6 +307,13 @@ A | Bien. Una tirita y mucha agua. ¡Y cuidado con la escalera! | Bien. Un panse
 A-t-il pris un médicament ? | Pas encore | Oui, ce matin | Oui, deux`),
     }),
     lecon("medecin-4", "Les conseils", "deberías descansar", {
+      r: redac("Un mot au médecin", 20, "Tu écris au cabinet pour expliquer ce que tu as et demander un rendez-vous.", [
+      ["Salue", "\\b(hola|buenos dias|buenas tardes|estimad[oa])\\b", "Buenos días."],
+      ["Dis où tu as mal ou ce que tu as", "\\b(me duelen?|tengo (fiebre|tos|dolor))\\b", "Me duele la garganta y tengo fiebre."],
+      ["Dis depuis quand", "\\bdesde\\b", "Estoy así desde el lunes."],
+      ["Demande un rendez-vous", "\\bcita\\b", "¿Puedo tener una cita hoy?"]],
+      "Buenos días. Me duele la garganta y tengo fiebre desde el lunes. No puedo dormir bien. ¿Puedo tener una cita hoy, por favor? Muchas gracias.",
+      "Bonjour. J'ai mal à la gorge et de la fièvre depuis lundi. Je ne dors pas bien. Est-ce que je peux avoir un rendez-vous aujourd'hui, s'il vous plaît ? Merci beaucoup."),
       n: [
         note("Pour conseiller : <b>deberías</b> (tu devrais), <b>debería</b> (vous devriez) + infinitif. Plus doux que <b>tienes que</b> (tu dois).", "Deberías beber más agua.", "Tu devrais boire plus d'eau.",
           t("___ descansar, Ana.", "Tu devrais te reposer, Ana.", "deberías"),

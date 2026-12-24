@@ -1,6 +1,6 @@
 // Brillantes (B2), 2/2 : l'actualité, l'entretien, le labo. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 4. L'ACTUALITÉ ─────────────────────────────
 window.QUARTIERS_B2.push({
@@ -8,6 +8,13 @@ window.QUARTIERS_B2.push({
   bonjour: ["¡Extra, extra! ¡Última hora!", "Je corrige les articles du journal : un métier de patient. On apprend à lire vite, à repérer le ton et à démêler l'info de l'intox."],
   lecons: [
     lecon("actus-1", "Lire un article", "cabe señalar", {
+      r: redac("Une brève", 45, "Écris une petite information pour le journal du quartier : un vrai ton de presse, sans donner ton avis.", [
+      ["Dis quoi et quand", "\\b(ayer|este|esta|el pasado|la pasada|hoy)\\b", "Un incendio destruyó ayer un almacén."],
+      ["Utilise un passif ou « se »", "\\b(fue|fueron|ha sido|han sido) \\w+(ad|id)[oa]s?\\b|\\bse (ha|han|cree|espera|sabe|desconoce|registro|produjo)\\b", "El fuego fue controlado a las seis."],
+      ["Cite une source", "\\b(segun|de acuerdo con|afirmo|declaro|fuentes)\\b", "Según los bomberos, no hay heridos."],
+      ["Dis ce qu'on ne sait pas encore", "\\b(se desconoce|todavia|aun|investig\\w*|por el momento)\\b", "Se desconocen las causas."]],
+      "Un incendio destruyó ayer por la noche un almacén situado cerca del puerto. El fuego fue controlado hacia las seis de la mañana, después de cinco horas de trabajo. Según los bomberos, no hay heridos, aunque varias familias tuvieron que salir de sus casas. Por el momento se desconocen las causas. La policía ha abierto una investigación.",
+      "Un incendie a détruit hier soir un entrepôt situé près du port. Le feu a été maîtrisé vers six heures du matin, après cinq heures de travail. Selon les pompiers, il n'y a pas de blessés, même si plusieurs familles ont dû quitter leur logement. Pour le moment, on en ignore les causes. La police a ouvert une enquête."),
       n: [
         note("La presse aime les noms plutôt que les verbes : subir → <b>la subida</b>, cerrar → <b>el cierre</b>, crecer → <b>el crecimiento</b>, desarrollar → <b>el desarrollo</b>. « Suben los precios » devient <b>la subida de los precios</b>.", "El cierre de la fábrica preocupa a los vecinos.", "La fermeture de l'usine inquiète les habitants.",
           q("Cerrar → « la fermeture » :", "el cierre | la cerradura | la cerrada"),
@@ -153,6 +160,14 @@ window.QUARTIERS_B2.push({
   bonjour: ["Respira hondo. Lo vas a bordar.", "Je suis passée de la boutique aux ressources humaines ! Je connais toutes les questions pièges, et je vais te donner les réponses."],
   lecons: [
     lecon("entretien-1", "CV et lettre", "me dirijo a ustedes", {
+      r: redac("Lettre de motivation", 55, "Tu postules pour un travail qui te plaît. Écris une courte lettre.", [
+      ["Commence dans les formes", "\\b(estimad[oa]s?|me dirijo a)\\b", "Estimada señora:"],
+      ["Dis pour quel poste", "\\b(puesto|oferta|vacante)\\b", "Me interesa el puesto de recepcionista."],
+      ["Parle de ton expérience", "\\b(experiencia|he trabajado|trabaje|llevo \\w+ anos)\\b", "He trabajado cuatro años en un hotel."],
+      ["Donne une qualité, avec un exemple", "\\b(soy|capaz|me considero|capacidad)\\b", "Me considero una persona tranquila."],
+      ["Propose un entretien et salue", "\\b(entrevista|disposicion)\\b.*\\b(atentamente|cordialmente|saludo)\\b", "Quedo a su disposición. Atentamente,"]],
+      "Estimada señora: Me dirijo a usted porque me interesa el puesto de recepcionista que han publicado esta semana. He trabajado cuatro años en un hotel familiar, donde atendía a clientes de muchos países. Me considero una persona tranquila, incluso cuando hay problemas: el verano pasado resolví yo solo una noche sin luz. Me encantaría explicarle más en una entrevista. Quedo a su disposición. Atentamente, Leo Vidal.",
+      "Madame, je m'adresse à vous parce que je suis intéressé par le poste de réceptionniste que vous avez publié cette semaine. J'ai travaillé quatre ans dans un hôtel familial, où je recevais des clients de nombreux pays. Je me considère comme quelqu'un de calme, même en cas de problème : l'été dernier, j'ai géré seul une nuit sans électricité. Je serais ravi de vous en dire plus lors d'un entretien. Je reste à votre disposition. Cordialement, Leo Vidal."),
       n: [
         note("La lettre de motivation : <b>Me dirijo a ustedes con motivo de…</b> (je m'adresse à vous au sujet de), <b>Me considero una persona…</b>, <b>Cuento con cinco años de experiencia</b> (je dispose de), <b>Estaría encantado de…</b>. Sobre, précis, sans flatterie.", "Cuento con cinco años de experiencia.", "J'ai cinq ans d'expérience.",
           t("Cuento ___ mucha experiencia.", "Je dispose de beaucoup d'expérience.", "con"),
@@ -398,6 +413,13 @@ B | …Que tenga usted un buen día. | …Je vous souhaite une bonne journée.`,
 Comment finit l'appel ? | Elle raccroche poliment, gênée | Elle remercie longuement | Diego se fâche`),
     }),
     lecon("labo-4", "Imaginer demain", "quién sabe si…", {
+      r: redac("Le monde dans trente ans", 50, "Comment vivrons-nous dans trente ans ? Mélange certitudes, doutes et souhaits.", [
+      ["Fais une prédiction (futur)", "\\b\\w+(ara|aran|era|eran|ira|iran|aremos|eremos|iremos|dra|dran)\\b", "Trabajaremos menos horas."],
+      ["Exprime un doute (subjonctif)", "\\b(no creo que|dudo que|es posible que|puede que)\\b", "Dudo que vivamos en Marte."],
+      ["Utilise « cuando » + subjonctif, ou « ojalá »", "\\bojala\\b|\\bcuando \\w+", "Ojalá tengamos más tiempo."],
+      ["Termine par ton sentiment", "\\b(me preocupa|me da miedo|me alegra|espero|confio|soy optimista)\\b", "Soy optimista, a pesar de todo."]],
+      "Dentro de treinta años trabajaremos menos horas y las máquinas harán muchas tareas aburridas. Dudo que vivamos en Marte, pero es posible que los coches ya no necesiten conductor. Ojalá tengamos más tiempo para estar con los demás. Me preocupa el clima, porque los veranos serán cada vez más largos. Aun así, soy optimista: cuando la gente se une, encuentra soluciones.",
+      "Dans trente ans, nous travaillerons moins d'heures et les machines feront beaucoup de tâches ennuyeuses. Je doute que nous vivions sur Mars, mais il est possible que les voitures n'aient plus besoin de conducteur. Pourvu que nous ayons plus de temps à passer avec les autres. Le climat m'inquiète, car les étés seront de plus en plus longs. Malgré tout, je suis optimiste : quand les gens s'unissent, ils trouvent des solutions."),
       n: [
         note("Le doute en espagnol : <b>quizá</b>, <b>tal vez</b>, <b>probablemente</b> + indicatif si tu y crois, + <b>subjonctif</b> si tu doutes. <b>A lo mejor</b> (peut-être bien) toujours + indicatif. Et <b>seguramente</b> ne veut dire que « sans doute » !", "Tal vez vivamos en Marte algún día.", "Peut-être vivrons-nous sur Mars un jour.",
           q("A lo mejor ___ mañana.", "viene | venga | viniera"),

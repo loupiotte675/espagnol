@@ -24,6 +24,7 @@ window.PROGRESSION = (function () {
     union("videos", (ici, k, v) => { if (recent(ici[k], v)) Object.assign(ici[k], v); });
     union("semaines", (ici, k, v) => { Object.entries(objet(v)).forEach(([n, x]) => { ici[k][n] = Math.max(ici[k][n] || 0, x || 0); }); });
     union("vu", (ici, k, v) => { if (typeof v === typeof ici[k] && v > ici[k]) ici[k] = v; });
+    union("packs");
     if (!d.dernier && autre.dernier) d.dernier = autre.dernier; // le dernier quartier visité
     d.jours = [...new Set([...(d.jours || []), ...(Array.isArray(autre.jours) ? autre.jours : [])])].sort();
     if (autre.roman) { const r = (d.roman ||= { ...autre.roman, lus: {} }); r.lus = { ...objet(autre.roman.lus), ...objet(r.lus) }; if (autre.roman.debut && (!r.debut || autre.roman.debut < r.debut)) r.debut = autre.roman.debut; }

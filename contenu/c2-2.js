@@ -1,6 +1,6 @@
 // Ciudad Cervantes (C2), 2/2 : l'université, le parlement, le belvédère. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 4. L'UNIVERSITÉ ─────────────────────────────
 window.QUARTIERS_C2.push({
@@ -37,6 +37,14 @@ erróneo | erroné | Es un dato erróneo. | C'est une donnée erronée.`,
 Quelle est la conclusion paradoxale ? | Gaspiller son temps peut être le meilleur usage | Il faut travailler plus | Le temps n'existe pas`),
     }),
     lecon("universidad-2", "Objecter, réfuter", "ahora bien…", {
+      r: redac("Mini-essai", 80, "« Le silence est une forme de réponse. » Défends une thèse, écoute l'objection, réponds-lui.", [
+      ["Pose ta thèse", "\\b(sostengo que|cabe afirmar|defiendo que|a mi juicio|mi tesis)\\b", "Sostengo que callar también es hablar."],
+      ["Donne un exemple", "\\b(por ejemplo|pensemos en|basta (con )?(pensar|recordar)|baste)\\b", "Pensemos en un amigo que no contesta."],
+      ["Présente l'objection", "\\b(se (me )?objetara|podria objetarse|se dira que|cabria objetar|hay quien)\\b", "Podría objetarse que el silencio es ambiguo."],
+      ["Réponds-lui", "\\b(ahora bien|no obstante|con todo|sin embargo|lejos de)\\b", "Ahora bien, también lo son las palabras."],
+      ["Conclus sans répéter", "\\b(en definitiva|en suma|de ahi que|en ultima instancia|por consiguiente)\\b", "De ahí que convenga aprender a escucharlo."]],
+      "Sostengo que callar no equivale a no decir nada. Pensemos en un amigo que, tras una pregunta incómoda, mira por la ventana: su silencio nos informa mejor que muchas explicaciones. Podría objetarse que el silencio es ambiguo y que cada cual lo interpreta a su manera. Ahora bien, lo mismo ocurre con las palabras, que además tienen la ventaja de poder mentir. El silencio, en cambio, rara vez miente: a lo sumo, oculta. De ahí que convenga aprender a escucharlo, no como quien espera a que termine, sino como quien lee una frase escrita con tinta muy clara.",
+      "Je soutiens que se taire n'équivaut pas à ne rien dire. Pensons à un ami qui, après une question gênante, regarde par la fenêtre : son silence nous renseigne mieux que bien des explications. On pourrait objecter que le silence est ambigu et que chacun l'interprète à sa manière. Or, il en va de même des mots, qui ont en outre l'avantage de pouvoir mentir. Le silence, en revanche, ment rarement : tout au plus, il cache. D'où l'intérêt d'apprendre à l'écouter, non comme on attend qu'il finisse, mais comme on lit une phrase écrite à l'encre très claire."),
       n: [
         note("Pivoter avec élégance : <b>ahora bien</b> (or, cela dit), <b>con todo</b> (malgré tout), <b>no obstante</b> (néanmoins), <b>bien mirado</b> (à bien y regarder), <b>antes bien</b> (bien plutôt). <b>Si bien</b> + indicatif (bien que).", "Si bien es breve, el texto convence.", "Bien que bref, le texte convainc.",
           q("« Néanmoins » :", "no obstante | por lo tanto | asimismo"),
@@ -156,6 +164,13 @@ window.QUARTIERS_C2.push({
   bonjour: ["Señorías, un poco de silencio, por favor.", "J'écris des discours pour les autres. Je t'apprends les ficelles : pour convaincre, et surtout pour ne plus te laisser avoir."],
   lecons: [
     lecon("parlamento-1", "Ouvrir un discours", "tengo el honor de…", {
+      r: redac("Un discours", 75, "Tu inaugures quelque chose de tout petit (un banc, un arbre, une cafetière au bureau) avec un vrai grand discours.", [
+      ["Interpelle ton public", "\\b(senoras|senores|amigos|amigas|vecinos|companeros|queridos)\\b", "Señoras y señores, vecinos y vecinas:"],
+      ["Utilise un rythme en trois temps", "\\b(\\w+) (\\w+ ){0,6}\\1 (\\w+ ){0,6}\\1\\b", "Aquí descansaremos, aquí discutiremos, aquí nos perdonaremos."],
+      ["Fais une fausse modestie ou une prétérition", "\\b(no voy a|no les hablare de|no dire que|no hace falta (que )?(recordar|recuerde|decir|diga)|permitanme)\\b", "No voy a recordar cuánto ha costado."],
+      ["Lance un appel final", "\\b(que viva|viva|sentemonos|brindemos|cuidemoslo|adelante|les invito|hagamos)\\b", "¡Sentémonos!"]],
+      "Queridos vecinos: Permítanme unas palabras, porque los grandes días no abundan. Hoy inauguramos un banco. No voy a recordar que tardó cuatro años, ni que costó tres reuniones y dos amistades. Prefiero hablar de lo que será. Aquí descansaremos, aquí discutiremos, aquí nos perdonaremos. Aquí se sentará quien espera y quien ya no espera a nadie. Hay monumentos que se miran; este, en cambio, nos sostiene. Y un pueblo, al fin y al cabo, no es más que eso: gente que se hace sitio. ¡Sentémonos!",
+      "Chers voisins, permettez-moi quelques mots, car les grands jours sont rares. Aujourd'hui, nous inaugurons un banc. Je ne vais pas rappeler qu'il a mis quatre ans, ni qu'il a coûté trois réunions et deux amitiés. Je préfère parler de ce qu'il sera. Ici nous nous reposerons, ici nous nous disputerons, ici nous nous pardonnerons. Ici s'assiéra celui qui attend et celui qui n'attend plus personne. Il y a des monuments qu'on regarde ; celui-ci, en revanche, nous soutient. Et un village, au fond, n'est que cela : des gens qui se font de la place. Asseyons-nous !"),
       n: [
         note("Les ficelles de l'orateur : la <b>répétition</b> (anáfora : <b>por los que…, por los que…</b>), le <b>rythme en trois</b> (sangre, sudor y lágrimas), la <b>question sans réponse</b> (<b>¿acaso no merecemos más?</b>). <b>Acaso</b> = est-ce que par hasard.", "¿Acaso no lo sabíamos?", "Ne le savions-nous pas, au fond ?",
           q("« ¿Acaso… ? » introduit :", "une question rhétorique | une vraie demande | un ordre"),
@@ -364,6 +379,14 @@ Pourquoi le mot « hermano » lui semble-t-il étrange ? | Elle ne l'a pas vu de
 Pourquoi rit-elle ? | Il n'a pas changé | Il est drôle avec sa guitare | Elle est nerveuse et fâchée`),
     }),
     lecon("mirador-3", "Écrire à ceux qu'on aime", "me haces falta", {
+      r: redac("Lettre à celui que j'étais", 80, "Écris une lettre à la personne que tu étais le jour où tu as commencé l'espagnol.", [
+      ["Adresse-toi à toi-même", "\\b(querid[oa])\\b", "Querido yo de entonces:"],
+      ["Rappelle ce que tu ne savais pas", "\\b(no sabias|creias|pensabas|todavia no|aun no|ignorabas)\\b", "Todavía no sabías decir ni tu edad."],
+      ["Raconte un moment du chemin", "\\b(recuerdo|un dia|la primera vez|aquel|aquella)\\b", "Recuerdo la primera vez que entendí una broma."],
+      ["Donne un conseil (subjonctif ou impératif)", "\\bno te \\w+|\\b(ojala|te pido que|quiero que|cuando te)\\b", "No te avergüences de tus errores."],
+      ["Termine tendrement", "\\b(abrazo|te espero|hasta pronto|con carino|gracias)\\b", "Te espero aquí. Un abrazo."]],
+      "Querido yo de entonces: Todavía no sabías decir ni tu edad y ya querías entenderlo todo. Creías que un idioma era una pared; resultó ser una puerta, un poco dura al principio. Recuerdo la primera vez que me reí de una broma antes de traducirla. Nadie lo notó, pero aquel día cambió algo. Te equivocarás mil veces con el género de las palabras, y las palabras te perdonarán. No te avergüences, no tengas prisa y habla, aunque te tiemble la voz. Gracias por haber empezado cuando nadie te lo pedía. Te espero aquí. Un abrazo.",
+      "Cher moi d'alors, tu ne savais même pas encore dire ton âge et tu voulais déjà tout comprendre. Tu croyais qu'une langue était un mur ; c'était en fait une porte, un peu dure au début. Je me souviens de la première fois où j'ai ri d'une blague avant de la traduire. Personne ne l'a remarqué, mais ce jour-là, quelque chose a changé. Tu te tromperas mille fois sur le genre des mots, et les mots te pardonneront. N'aie pas honte, ne sois pas pressé et parle, même si ta voix tremble. Merci d'avoir commencé alors que personne ne te le demandait. Je t'attends ici. Je t'embrasse."),
       n: [
         note("Les mots tendres et graves : <b>me haces falta</b> (tu me manques, j'ai besoin de toi), <b>te echo de menos</b>, <b>te acompaño en el sentimiento</b> (toutes mes condoléances), <b>me alegro en el alma</b> (je me réjouis du fond du cœur).", "Me haces mucha falta.", "Tu me manques beaucoup.",
           q("À quelqu'un en deuil :", "Te acompaño en el sentimiento. | Me alegro en el alma. | ¡Enhorabuena!"),

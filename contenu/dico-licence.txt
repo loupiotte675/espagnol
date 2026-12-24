@@ -1,0 +1,5 @@
+contenu/dico.js
+Liste de formes espagnoles tirée de « FrequencyWords » (2018, es_50k), de Hermit Dave : https://github.com/hermitdave/FrequencyWords
+Licence du contenu : Creative Commons BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
+Modifications : seules les formes reconnues par un correcteur espagnol ont été gardées, sans les fréquences.
+Cette liste modifiée est partagée sous la même licence.

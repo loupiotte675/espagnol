@@ -1,6 +1,6 @@
 // Los Naranjos (A2), 2/3 : la banque, la poste, le sport. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 3. LA BANQUE ─────────────────────────────
 window.QUARTIERS_A2.push({
@@ -75,6 +75,12 @@ A | Ah. Era el pin del móvil… | Ah. C'était le code du portable…`, `Pourqu
 Quel code a-t-il utilisé ? | Celui de son portable | Celui de sa mère | Sa date de naissance`),
     }),
     lecon("banque-3", "J'ai perdu ma carte", "la perdí ayer", {
+      r: redac("Carte perdue", 20, "Tu as perdu ta carte. Écris à ta banque : ce qui s'est passé, où, et ce que tu veux.", [
+      ["Dis que tu as perdu ta carte", "\\bhe perdido\\b|\\bperdi\\b", "He perdido mi tarjeta."],
+      ["Dis où ou quand", "\\b(en|ayer|esta manana|anoche|hoy)\\b", "La perdí ayer en el metro."],
+      ["Demande de la bloquer ou d'en avoir une autre", "\\bbloque\\w*|\\b(otra|nueva) tarjeta\\b|\\btarjeta nueva\\b", "Quiero bloquear la tarjeta."]],
+      "Buenas tardes. He perdido mi tarjeta esta mañana en el metro. Quiero bloquear la tarjeta y pedir una tarjeta nueva. ¿Qué tengo que hacer? Gracias.",
+      "Bonjour. J'ai perdu ma carte ce matin dans le métro. Je veux bloquer la carte et en demander une nouvelle. Que dois-je faire ? Merci."),
       n: [
         note("Le <b>passé simple</b> sert tout le temps à l'oral, pour un moment terminé : ayer, el lunes, en 2020. Verbes en -ar : <b>-é, -aste, -ó, -amos, -asteis, -aron</b>. Hablé = j'ai parlé (hier).", "Ayer pagué con tarjeta.", "Hier, j'ai payé par carte.",
           t("Ayer ___ con el banco. (hablar, yo)", "Hier, j'ai parlé avec la banque.", "hablé"),
@@ -266,6 +272,13 @@ A | ¡Mi vecino de abajo! Ahora entiendo por qué sonríe tanto. | Mon voisin du
 Qui l'a reçu ? | Son voisin | Sa mère | Personne`),
     }),
     lecon("poste-4", "Écrire une lettre", "querida Ana", {
+      r: redac("Une carte postale", 25, "Tu es en vacances. Écris une carte à Hugo : où tu es, ce que tu as fait hier, et une formule pour finir.", [
+      ["Commence par « Querido Hugo » ou « Hola »", "\\b(querido|hola)\\b", "Querido Hugo:"],
+      ["Dis où tu es", "\\bestoy en\\b|\\bestamos en\\b", "Estoy en Granada."],
+      ["Raconte hier, au passé simple", "\\bayer\\b.*\\b(fui|fuimos|vi|vimos|comi|comimos|visite|visitamos|hice|compre|nade|estuve)\\b", "Ayer visité la Alhambra."],
+      ["Termine gentiment", "\\b(abrazo|besos?|hasta pronto|saludos)\\b", "Un abrazo."]],
+      "Querido Hugo: Estoy en Granada y hace mucho sol. Ayer visité la Alhambra y comí tapas en un bar muy pequeño. La gente es simpática. ¡Hasta pronto! Un abrazo.",
+      "Cher Hugo, je suis à Grenade et il fait très beau. Hier, j'ai visité l'Alhambra et j'ai mangé des tapas dans un tout petit bar. Les gens sont sympas. À bientôt ! Je t'embrasse."),
       n: [
         note("À un ami : <b>Querida Ana:</b> ou <b>Querido Pablo:</b> et à la fin <b>Un abrazo</b> ou <b>Besos</b>. À quelqu'un que tu ne connais pas : <b>Estimado señor:</b> et <b>Un cordial saludo</b>. Après le nom, on met deux points, pas une virgule.", "Querida Ana: ¿cómo estás?", "Chère Ana, comment vas-tu ?",
           q("Tu écris à la banque. Tu commences par :", "Estimado señor: | Querido banco: | ¡Hola, guapo!"),
@@ -387,6 +400,12 @@ A | Sí. Pero era nuestra portería. | Oui. Mais c'était notre cage.`, `Quel te
 Quel est le problème de ce but ? | Il a marqué contre son équipe | L'arbitre l'a refusé | Il était trop tard`),
     }),
     lecon("sport-3", "Depuis combien de temps ?", "llevo dos años", {
+      r: redac("Mes habitudes", 25, "Mateo veut savoir comment tu bouges. Parle de ton sport, ou de ta façon de ne pas en faire !", [
+      ["Dis ce que tu fais (ou pas)", "\\b(hago|juego|corro|nado|camino|practico|voy|monto)\\b", "Camino todos los días."],
+      ["Dis combien de fois", "\\b(todos los|cada|veces|vez|nunca|siempre|a veces|lunes|martes|miercoles|jueves|viernes|sabados?|domingos?)\\b", "Voy a la piscina dos veces por semana."],
+      ["Dis depuis quand", "\\bdesde\\b|\\bhace\\b|\\bllevo\\b", "Nado desde hace tres años."]],
+      "Voy a la piscina dos veces por semana, los martes y los sábados. Nado desde hace tres años. Antes no hacía nada. Ahora duermo mejor y estoy menos cansado.",
+      "Je vais à la piscine deux fois par semaine, le mardi et le samedi. Je nage depuis trois ans. Avant, je ne faisais rien. Maintenant, je dors mieux et je suis moins fatigué."),
       n: [
         note("<b>Llevar</b> + durée + <b>-ando / -iendo</b> = faire quelque chose depuis : <b>llevo dos años entrenando</b> (je m'entraîne depuis deux ans). On peut aussi dire <b>desde hace dos años</b>.", "Llevo un mes aprendiendo español.", "J'apprends l'espagnol depuis un mois.",
           t("___ tres años viviendo aquí. (yo)", "J'habite ici depuis trois ans.", "llevo"),

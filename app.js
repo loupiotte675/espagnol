@@ -420,6 +420,81 @@
   const plusProche = (saisie, reponses) => reponses.find((r) => norm(r) === norm(saisie)) || reponses[0];
   window.__comparer = comparer; window.__norm = norm; // pour les tests automatiques
 
+  // ───────────── Correction des petits textes ─────────────
+  // Les règles (fautes typiques de francophones) sont dans contenu/ecrit.js, les mots courants dans contenu/dico.js.
+  const droit = (t) => t.replace(/[’‘`´]/g, "'").replace(/[“”]/g, '"').normalize("NFC");
+  const compterMots = (t) => (t.match(/[\p{L}\d]+/gu) || []).length;
+  const sansAccent = (m) => m.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  let dico = null, dicoLecons = null, dicoNu = null, dicoTaille = "";
+  function chargerDico() {
+    const taille = `${Object.keys(villesPretes).length}/${Q.filter((q) => q.lecons.some((l) => l.etapes)).length}/${Object.keys(D.cartes).length}`;
+    if (dico && taille === dicoTaille) return; // une autre ville s'est chargée depuis : ses mots comptent aussi
+    dicoTaille = taille;
+    dicoLecons = new Set(); // les mots vus dans l'appli passent en premier dans les suggestions
+    const voir = (t) => (String(t).toLowerCase().match(/\p{L}+/gu) || []).forEach((m) => dicoLecons.add(m));
+    Q.forEach((q) => q.lecons.forEach((l) => (l.etapes || []).forEach((e) => {
+      if (e.type === "decouverte") e.mots.forEach((m) => { voir(m.en); voir(m.ex || ""); });
+      if (e.type === "dialogue") e.lignes.forEach((x) => voir(x[1]));
+      if (e.type === "lecture") voir(e.en);
+      if (e.type === "redaction") voir(e.modele);
+    })));
+    Object.values(D.cartes).forEach((c) => { voir(c.en); voir(c.ex || ""); }); // et ceux du carnet (packs, histoires, vidéos)
+    dico = new Set([...(window.DICO || "").split(" "), ...dicoLecons]);
+    dicoNu = new Map(); [...dico].reverse().forEach((m) => { const n = sansAccent(m); if (n !== m) dicoNu.set(n, m); });
+  }
+  // Le pronom collé (dímelo, comprarlo, viéndola) et les adverbes en -mente ne sont pas tous dans la liste.
+  const motConnu = (m) => dico.has(m) || /mente$/.test(m) && [m.slice(0, -5), m.slice(0, -6) + "o"].some((x) => dico.has(x))
+    || [/(me|te|se|nos|os)?(lo|la|los|las|le|les)$/, /(me|te|se|nos|os)$/].some((re) => { const r = m.replace(re, ""); return r !== m && r.length > 1 && (dico.has(r) || dico.has(sansAccent(r)) || dico.has(sansAccent(r).replace(/ndo$/, "ndo"))); })
+    || /s$/.test(m) && (dico.has(m.slice(0, -1)) || dico.has(m.slice(0, -2)));
+  function motProche(m) {
+    const max = m.length <= 4 ? 1 : 2; let mieux = null, note = 99;
+    const inverse = (x) => x.length === m.length && [...m].filter((c, i) => c !== x[i]).length === 2 && [...m].sort().join() === [...x].sort().join(); // deux lettres échangées
+    dico.forEach((x) => {
+      if (x.length < 3 || Math.abs(x.length - m.length) > max) return;
+      const d = inverse(x) ? 1 : distance(m, x); if (d > max) return;
+      const n = d * 2 + (dicoLecons.has(x) ? 0 : 1.5) + (x[0] === m[0] ? 0 : 1); if (n < note) { note = n; mieux = x; }
+    });
+    return mieux;
+  }
+  // Renvoie les fautes repérées : { debut, fin, mieux, pourquoi }, dans l'ordre du texte.
+  function relire(brut) {
+    const t = droit(brut), fautes = [], maj = (x) => x[0].toUpperCase() + x.slice(1);
+    const libre = (a, b) => !fautes.some((f) => a < f.fin && b > f.debut);
+    const noter = (debut, fin, mieux, pourquoi) => { if (libre(debut, fin) && mieux !== t.slice(debut, fin)) fautes.push({ debut, fin, mieux, pourquoi }); };
+    const avantDe = (i) => t.slice(0, i).split(/[.!?\n]/).pop();
+    (window.REGLES_ECRIT || []).forEach(({ re, mieux, pourquoi, sauf }) => {
+      for (const m of t.matchAll(re)) {
+        const avant = avantDe(m.index); if (sauf && sauf.test(avant)) continue;
+        let x = typeof mieux === "function" ? mieux(m) : mieux.replace(/\$(\d)/g, (_, k) => m[k] || "");
+        if (/^[¿¡]?\p{Lu}/u.test(m[0])) x = maj(x);
+        noter(m.index, m.index + m[0].length, x, pourquoi);
+      }
+    });
+    // Les points à l'envers : une question commence par ¿, une exclamation par ¡.
+    for (const m of t.matchAll(/([^.!?¿¡\n…]*)([?!])/g)) {
+      const ouvre = m[2] === "?" ? "¿" : "¡", i = m.index, avant = t.slice(0, i).match(/[¿¡]\s*$/);
+      if (avant || !m[1].trim()) continue;
+      const mot = m[1].match(/[\p{L}\d]+/u); if (!mot) continue;
+      noter(i + mot.index, i + mot.index + mot[0].length, ouvre + mot[0], m[2] === "?" ? "En espagnol, une question commence aussi par un point à l'envers : ¿…?" : "En espagnol, une exclamation commence aussi par un point à l'envers : ¡…!");
+    }
+    chargerDico();
+    for (const m of t.matchAll(/\p{L}+/gu)) {
+      const mot = m[0], bas = mot.toLowerCase(), debutPhrase = !avantDe(m.index).replace(/[¿¡"«\s-]/g, ""), nom = /^\p{Lu}/u.test(mot);
+      if (mot.length < 3 || (nom && !debutPhrase) || Object.values({ ...G, ...VOIX }).some((g) => g.nom === mot) || motConnu(bas)) continue; // les noms propres passent
+      const nu = dicoNu.get(sansAccent(bas)) || (dico.has(sansAccent(bas)) ? sansAccent(bas) : null);
+      if (nu) { noter(m.index, m.index + mot.length, nom ? maj(nu) : nu, "Attention à l'accent (ou au ñ) : c'est l'écriture juste de ce mot."); continue; }
+      const p = motProche(bas); if (nom && (!p || distance(bas, p) > 1)) continue;
+      noter(m.index, m.index + mot.length, p ? `${p} ?` : "?", p ? "Je ne connais pas ce mot. C'est peut-être une faute de frappe." : "Je ne connais pas ce mot espagnol. Vérifie-le, ou dis-le avec un mot plus simple.");
+    }
+    for (const m of t.matchAll(/(^|[.!?]\s+|\n\s*)([¿¡]?)(\p{Ll}\p{L}*)/gu)) { const a = m.index + m[1].length, x = m[2] + m[3]; noter(a, a + x.length, m[2] + maj(m[3]), "Une phrase commence par une majuscule."); }
+    for (const m of t.matchAll(/([\p{L}\d]+) +([!?])/gu)) noter(m.index, m.index + m[0].length, m[1] + m[2], "En espagnol, pas d'espace avant ! et ?.");
+    const f = t.trimEnd(), derniere = f.split(/[.!?\n]/).pop().trim();
+    if (derniere && !/[.!?…)"]$/.test(f) && derniere.split(" ").length > 3) { const der = derniere.split(" ").pop(); noter(f.length - der.length, f.length, `${der}.`, "N'oublie pas le point à la fin de la phrase."); }
+    return fautes.sort((a, b) => a.debut - b.debut);
+  }
+  window.__relire = relire; // pour les tests automatiques
+
+
   // ───────────── Vérification de l'oral ─────────────
   // Le téléphone écrit « 2 peras » pour « dos peras » ou « ola » pour « hola » : à l'oreille c'est pareil, donc c'est juste.
   const UNITES = "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve".split(" ");
@@ -463,7 +538,7 @@
     });
   }
   // Ce qu'il faut charger avant d'ouvrir un écran : rien si c'est déjà là.
-  let navigation = 0;
+  let navigation = 0, histoires = null, packs = null;
   const ville = (id) => (id && !villePrete(id) ? () => chargerVille(id) : null);
   const fichier = (src, pret) => (pret() ? null : () => chargerScript(src));
   const villeQ = (id) => (quartier(id) || {}).ville, villeL = (id) => (lecon(id) || { q: {} }).q.ville;
@@ -805,7 +880,7 @@
   const touches = () => `<div class="touches" aria-label="Lettres espagnoles">${[..."áéíóúñ¿¡"].map((c) => `<button type="button" data-touche="${c}">${c}</button>`).join("")}</div>`;
   document.addEventListener("pointerdown", (e) => { if (e.target.closest("[data-touche]")) e.preventDefault(); });
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-touche]"), i = b && $("#saisie, #libre"); if (!i || i.disabled) return;
+    const b = e.target.closest("[data-touche]"), i = b && $("#saisie, #libre, #texte"); if (!i || i.disabled) return;
     const a = i.selectionStart ?? i.value.length, z = i.selectionEnd ?? a; bip("tap");
     i.setRangeText(b.dataset.touche, a, z, "end"); i.focus({ preventScroll: true }); i.dispatchEvent(new Event("input", { bubbles: true }));
   });
@@ -846,6 +921,66 @@
       $("#lec-fr", corps).onclick = (ev) => { $(".lec-fr", corps).hidden = false; ev.currentTarget.remove(); };
       bas.innerHTML = `<button class="gros-bouton" id="ok">J'ai lu : aux questions !</button>`;
       $("#ok").onclick = () => { bip("tap"); termine(true); };
+    },
+    // Petit texte à écrire : une liste de choses à dire, puis une correction expliquée. Rien à écouter, rien à dire à voix haute.
+    redaction({ e, guide, corps, bas, termine }) {
+      const garde = D.textes[e.titre], depart = !e.noter && garde && !garde.fini ? garde.t : "";
+      const aide = `Écris ${e.mots} mots ou plus, avec des phrases simples. ${e.noter ? "Pense à tout ce qui est dans la liste." : "Je relis et je t'explique tes fautes."}`;
+      corps.innerHTML = `${ligneGuide(guide, aide)}
+        <div class="carte-question redaction">
+          <div class="dlg-tete"><span class="pastille douce">Petit texte</span><b>${esc(e.titre)}</b></div>
+          <p class="red-consigne">${esc(e.consigne)}</p>
+          <ul class="red-points">${e.points.map(([quoi, , exemple]) => `<li><i>${ICONE.ok}</i><span>${esc(quoi)}<small hidden>${esc(exemple)}</small></span></li>`).join("")}</ul>
+          ${e.noter ? "" : `<button class="indice" id="red-aide">${ICONE.ampoule} Des idées pour démarrer ?</button>`}
+          <textarea id="texte" class="champ-texte" rows="6" lang="es" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false" placeholder="Écris en espagnol…" aria-label="Ton texte en espagnol">${esc(depart)}</textarea>
+          ${touches()}
+          <p class="red-compte" aria-live="polite"></p>
+        </div>
+        <div class="red-retour"></div>`;
+      const zone = $("#texte", corps), retour = $(".red-retour", corps), points = $$(".red-points li", corps), compte = $(".red-compte", corps);
+      let ecrit = false, attente;
+      const garder = (fini) => { D.textes[e.titre] = { t: zone.value, date: iso(), fini }; sauver(); };
+      const etat = () => {
+        const n = compterMots(zone.value);
+        compte.innerHTML = `<b>${n}</b> mot${n > 1 ? "s" : ""} sur ${e.mots}${n >= e.mots ? " : c'est la bonne longueur" : ""}`; compte.classList.toggle("bon", n >= e.mots);
+        const b = $("#corriger"); if (b) b.disabled = n < 5;
+      };
+      const boutonCorriger = () => { bas.innerHTML = `<button class="gros-bouton" id="corriger" disabled>${e.noter ? "Rendre mon texte" : "Corriger mon texte"}</button>`; $("#corriger").onclick = corriger; etat(); };
+      zone.oninput = () => { if (!$("#corriger")) boutonCorriger(); etat(); if (!e.noter) { clearTimeout(attente); attente = setTimeout(() => garder(false), 500); } };
+      $("#red-aide", corps)?.addEventListener("click", (ev) => { $$(".red-points small", corps).forEach((x) => { x.hidden = false; }); ev.currentTarget.remove(); });
+      function corriger() {
+        clearTimeout(attente); zone.blur();
+        const t = zone.value.trim(), n = norm(t), fautes = relire(t, e.familier);
+        const trouves = e.points.map(([, re, , brut]) => new RegExp(re, "i").test(n) && (!brut || t.includes(brut)));
+        points.forEach((li, i) => { li.className = trouves[i] ? "oui" : "non"; $("small", li).hidden = trouves[i]; });
+        const manque = trouves.filter((x) => !x).length, court = compterMots(t) < e.mots, ok = !manque && !court;
+        bip(ok ? "ok" : "ko"); reagir(ok, $(".portrait", corps));
+        if (ok && !ecrit) { ecrit = true; statsSemaine().ecrits++; }
+        if (!e.noter) garder(ok);
+        const vus = fautes.slice(0, 8); let relu = "", k = 0;
+        fautes.forEach((f) => { relu += esc(t.slice(k, f.debut)) + `<mark>${esc(t.slice(f.debut, f.fin))}</mark>`; k = f.fin; });
+        relu += esc(t.slice(k));
+        const bilan = ok ? (fautes.length ? "Tout y est ! Regarde juste les petites fautes." : "Tout y est, et je ne vois aucune faute. Bravo !")
+          : [manque ? `Il manque ${manque === 1 ? "une chose" : `${manque} choses`} de la liste.` : "", court ? `Ton texte est un peu court : vise ${e.mots} mots.` : ""].filter(Boolean).join(" ");
+        retour.innerHTML = `<section class="carte-question corrige ${ok ? "ok" : "ko"}">
+          <h3>${ok ? ICONE.ok : ICONE.ampoule}<span>${bilan}</span></h3>
+          ${fautes.length ? `<p class="red-relu">${relu}</p>
+            <ol class="fautes">${vus.map((f) => `<li><p><s>${esc(t.slice(f.debut, f.fin))}</s> <b>${esc(f.mieux)}</b></p><small>${esc(f.pourquoi)}</small></li>`).join("")}</ol>
+            ${fautes.length > vus.length ? `<p class="aide-texte">Et ${fautes.length - vus.length} autre${fautes.length - vus.length > 1 ? "s" : ""} : corrige déjà celles-ci.</p>` : ""}` : ""}
+          <p class="aide-texte">Je repère les fautes les plus courantes, pas toutes. Compare avec l'exemple.</p>
+          <button class="indice" id="red-modele">Voir un texte d'exemple</button>
+        </section>`;
+        $("#red-modele", retour).onclick = (ev) => {
+          ev.currentTarget.outerHTML = `<div class="red-modele"><p class="lec-en">${phrasesLecture(e.modele).map((p) => `<button class="lec-phrase" data-dire="${esc(p)}" data-guide="${guide}">${esc(p)}</button>`).join(" ")}</p><p class="lec-fr">${esc(e.modeleFr)}</p></div>`;
+        };
+        bas.innerHTML = `${!e.noter && (!ok || fautes.length) ? `<button class="gros-bouton discret" id="ameliorer">Améliorer mon texte</button>` : ""}<button class="gros-bouton" id="ok">Continuer</button>`;
+        $("#ameliorer")?.addEventListener("click", () => { bip("tap"); boutonCorriger(); zone.focus({ preventScroll: true }); zone.scrollIntoView({ block: "center", behavior: reduit ? "auto" : "smooth" }); });
+        // Dans une leçon, un texte réussi compte dans le score ; un texte incomplet n'enlève rien.
+        $("#ok").onclick = () => { bip("tap"); if (!e.noter) garder(true); termine(ok, !!e.noter || ok); };
+        if (e.noter) zone.readOnly = true;
+        requestAnimationFrame(() => window.scrollTo({ top: retour.getBoundingClientRect().top + window.scrollY - 76, behavior: reduit ? "auto" : "smooth" }));
+      }
+      boutonCorriger();
     },
     explication({ e, guide, corps, bas, termine }) {
       corps.innerHTML = `${guideBulle(guide, e.texte, { taille: "xl", classe: "grande-bulle" })}
@@ -1174,6 +1309,7 @@
         ${!toutes.length ? `<a class="gros-bouton" href="#/">Aller à la première leçon</a>` : ""}
       </div>
       
+      ${packs.carte()}
       <section class="boites">
         <h2>Ton carnet : ${toutes.length} mot${toutes.length > 1 ? "s" : ""}</h2>
         <div class="boites-grille">
@@ -1424,7 +1560,7 @@
       <section class="carte-blanche">
         <h2>Les guides</h2>
         ${Object.entries(G).map(([k, g]) => `<div class="guide-ligne">${portrait(k, "s")}<div><b>${g.nom}</b><small>${esc(g.roles || g.role)}</small></div></div>`).join("")}
-        <a class="lien" href="#/credits">Crédits des images</a>
+        <a class="lien" href="#/credits">Crédits</a>
       </section>`;
     carteRappel();
     $$("[data-vitesse]").forEach((b) => (b.onclick = () => { D.reglages.vitesse = +b.dataset.vitesse; sauver(); ecranPlus(); }));
@@ -1500,14 +1636,16 @@
     app.innerHTML = `<header class="entete"><a class="bouton-rond" href="#/plus" aria-label="Retour">${ICONE.retour}</a><div><h1>Crédits</h1></div></header>
       <section class="carte-blanche">
         <p>Polices : Fredoka et Nunito (SIL Open Font License). Bâtiments et décors dessinés pour l'appli. Avatars dessinés pour l'appli. Voix : Kokoro (licence Apache 2.0).</p>
+        <p>Relecture des petits textes : liste de mots tirée de FrequencyWords, de Hermit Dave (CC BY-SA 4.0), triée pour l'appli et partagée sous la même licence. Roman, série et packs écrits pour l'appli.</p>
       </section>`;
   }
 
   route(/^\/$/, () => ecranVille());
   route(/^\/ville\/(\w+)$/, ecranVille);
-  route(/^\/test\/(\w+)$/, ecranTest, (id) => [ville(VILLES.some((v) => v.id === id) && id)]);
+  const correction = (id) => (id && id !== "A1" ? [fichier("contenu/ecrit.js", () => window.REGLES_ECRIT), fichier("contenu/dico.js", () => window.DICO)] : []); // pour les petits textes
+  route(/^\/test\/(\w+)$/, ecranTest, (id) => [ville(VILLES.some((v) => v.id === id) && id), ...correction(id)]);
   route(/^\/quartier\/([\w-]+)$/, ecranQuartier, (id) => [ville(villeQ(id))]);
-  route(/^\/lecon\/([\w-]+)$/, ecranLecon, (id) => [ville(villeL(id))]);
+  route(/^\/lecon\/([\w-]+)$/, ecranLecon, (id) => [ville(villeL(id)), ...correction(villeL(id))]);
   route(/^\/mission\/([\w-]+)$/, ecranMission, (id) => [ville(villeQ(id))]);
   route(/^\/revision$/, ecranRevision);
   route(/^\/parler$/, ecranParler);
@@ -1516,6 +1654,11 @@
   route(/^\/progres$/, ecranProgres);
   route(/^\/plus$/, ecranPlus);
   route(/^\/credits$/, ecranCredits);
+  // Les grandes parties à part (histoires.js…) : elles reçoivent les outils de l'appli et ajoutent leurs écrans.
+  const OUTILS = { D: () => D, $, $$, esc, G, VOIX, VILLES, ICONE, iso, ajout, ecart, sauver, pratique, statsSemaine, villeOuverte, ajouterMots, plein, ongletActif: (n) => ongletActif(n), route, fichier, bip, toast, muet, boutonSon, dire, prononcer, taire, sansVoix, auTelephone, PAUSE, melange, guideBulle, animerBulles, decorLieu, jouerSerie, ecranFin, enCours, enTrain, bandeReprise, empreinte: P.empreinte, villeCourante, rejouer: (f) => { rejouer = f; }, confettis, ronds };
+  histoires = window.HISTOIRES(OUTILS);
+  packs = window.PACKS_DE_MOTS(OUTILS);
+  window.VIDEOS(OUTILS);
   route(/.*/, () => ecranVille());
   window.addEventListener("hashchange", naviguer);
   window.__ecrans = routes.slice(0, -1).map(([re]) => re); // pour les tests automatiques

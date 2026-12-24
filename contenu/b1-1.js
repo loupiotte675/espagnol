@@ -1,6 +1,6 @@
 // Puerto Azul (B1), 1/2 : le bureau, les appels et mails, le garage. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 window.QUARTIERS_B1 = [];
 
 // ───────────────────────────── 1. LE BUREAU ─────────────────────────────
@@ -43,6 +43,13 @@ A | Sí. Es él, el del fondo. Lo contratamos. | Si. C'est lui, là-bas au fond.
 Qu'est devenu le technicien ? | Un employé du bureau | Il est parti fâché | C'est le chef`),
     }),
     lecon("bureau-2", "En réunion", "es importante que…", {
+      r: redac("Après la réunion", 35, "Marta n'était pas à la réunion. Résume-lui ce qui a été décidé.", [
+      ["Dis quand ou avec qui était la réunion", "\\breunion\\b", "Esta mañana hemos tenido una reunión."],
+      ["Dis ce qui a été décidé", "\\b(hemos decidido|decidimos|se ha decidido|han decidido)\\b", "Hemos decidido cambiar la fecha."],
+      ["Dis ce qu'elle doit faire", "\\b(tienes que|deberias|hay que|es necesario que|necesito que)\\b", "Tienes que preparar el informe."],
+      ["Propose ton aide", "\\bsi\\b.*\\b(ayud\\w*|llam\\w*|escrib\\w*|dime|avisame)\\b", "Si necesitas ayuda, llámame."]],
+      "Hola, Marta: Esta mañana hemos tenido la reunión con el equipo. Hemos decidido cambiar la fecha del proyecto, porque nos falta tiempo. Tienes que preparar el informe antes del viernes. Si necesitas ayuda, llámame. ¡Hasta mañana!",
+      "Bonjour Marta, ce matin nous avons eu la réunion avec l'équipe. Nous avons décidé de changer la date du projet, parce que nous manquons de temps. Tu dois préparer le rapport avant vendredi. Si tu as besoin d'aide, appelle-moi. À demain !"),
       n: [
         note("Donner un avis sur un fait : <b>es importante que</b>, <b>es normal que</b>, <b>es una pena que</b>, <b>me alegro de que</b> + subjonctif. Mais ce qui est sûr reste à l'indicatif : <b>es verdad que</b>, <b>está claro que</b>, <b>creo que</b> + présent normal.", "Es importante que lleguemos a tiempo.", "Il est important que nous arrivions à l'heure.",
           q("Es normal que ___ nervioso.", "estés | estás | estarás"),
@@ -224,6 +231,14 @@ cuanto antes mejor | le plus tôt sera le mieux | Conteste, cuanto antes mejor. 
 Que s'est-il passé avec sa tortilla ? | Les pompiers sont venus | Elle était délicieuse | Il l'a vendue`),
     }),
     lecon("appels-3", "Réclamer", "exijo una solución", {
+      r: redac("Une réclamation", 40, "Ton colis est arrivé abîmé. Écris un mail poli mais ferme au magasin.", [
+      ["Commence poliment", "\\b(estimad[oa]s?|buenos dias|buenas tardes)\\b", "Estimados señores:"],
+      ["Explique ce que tu as acheté et quand", "\\b(compre|pedi|he comprado|recibi|he recibido)\\b", "La semana pasada compré una lámpara."],
+      ["Dis le problème", "\\b(rot[oa]|no funciona|estropead[oa]|danad[oa]|falta|defecto)\\b", "La lámpara ha llegado rota."],
+      ["Demande une solution", "\\b(reembolso|dinero|cambi\\w*|devol\\w*|solucion|otra)\\b", "Me gustaría recibir otra."],
+      ["Termine poliment", "\\b(atentamente|un saludo|saludos|gracias)\\b", "Un saludo."]],
+      "Estimados señores: La semana pasada compré una lámpara en su tienda. Hoy he recibido el paquete, pero la lámpara está rota. Les envío una foto. Me gustaría recibir otra lo antes posible o, si no es posible, un reembolso completo. Espero su respuesta. Un saludo.",
+      "Mesdames, Messieurs, la semaine dernière, j'ai acheté une lampe dans votre magasin. Aujourd'hui, j'ai reçu le colis, mais la lampe est cassée. Je vous envoie une photo. J'aimerais en recevoir une autre dès que possible ou, si ce n'est pas possible, un remboursement complet. J'attends votre réponse. Cordialement."),
       n: [
         note("Interdire à un ami : <b>no</b> + subjonctif. ¡Habla! → <b>¡No hables!</b> ¡Ven! → <b>¡No vengas!</b> ¡Hazlo! → <b>¡No lo hagas!</b> Et les pronoms repassent devant.", "No cuelgues, por favor.", "Ne raccroche pas, s'il te plaît.",
           q("« Ne le fais pas ! »", "¡No lo hagas! | ¡No hazlo! | ¡No lo haces!"),
@@ -314,6 +329,13 @@ window.QUARTIERS_B1.push({
   bonjour: ["Mi coche hace un ruido raro…", "Les trains ne tombent jamais en panne, eux. Enfin, presque. On apprend à décrire un problème, à négocier un devis et à bricoler."],
   lecons: [
     lecon("garage-1", "La panne", "se ha estropeado", {
+      r: redac("La panne", 35, "Ta voiture est tombée en panne. Raconte à un ami ce qui s'est passé.", [
+      ["Dis où tu allais (imparfait)", "\\b(iba|volvia|estaba|conducia|ibamos)\\b", "Iba al trabajo."],
+      ["Dis ce qui s'est passé", "\\b(se paro|paro|se rompio|se averio|empezo|oi|vi|exploto|se encendio)\\b", "De repente, el coche se paró."],
+      ["Dis ce que tu as fait", "\\b(llame|tuve que|espere|busque|pedi)\\b", "Llamé a la grúa."],
+      ["Dis comment ça finit", "\\b(al final|por suerte|ahora|por fin)\\b", "Al final llegué dos horas tarde."]],
+      "Ayer iba al trabajo cuando, de repente, el coche empezó a hacer un ruido muy raro y se paró en medio de la carretera. Llamé a la grúa y esperé una hora bajo la lluvia. Al final llegué al trabajo en autobús.",
+      "Hier, j'allais au travail quand, soudain, la voiture s'est mise à faire un bruit très bizarre et s'est arrêtée au milieu de la route. J'ai appelé la dépanneuse et j'ai attendu une heure sous la pluie. Finalement, je suis arrivé au travail en bus."),
       n: [
         note("Pour un accident sans coupable, l'espagnol dit que la chose se casse « à moi » : <b>se me ha roto el móvil</b> (j'ai cassé mon portable), <b>se me ha olvidado</b> (j'ai oublié). Très pratique pour ne pas se sentir coupable !", "Se me ha caído el móvil.", "J'ai fait tomber mon portable.",
           q("« J'ai oublié les clés » (sans faire exprès) :", "Se me han olvidado las llaves. | Me he olvidado se las llaves. | Se han las llaves olvidado."),

@@ -15,6 +15,7 @@ import { RACINE, textesDe } from "./voix-textes.mjs";
 const KOKORO = {
   lucia: "ef_dora", mateo: "em_alex", carmen: "ef_dora:0.5+af_bella:0.5", hugo: "em_alex:0.4+im_nicola:0.6",
   pablo: "em_alex:0.4+am_puck:0.6", ana: "ef_dora:0.4+af_heart:0.6", javier: "em_santa:0.5+bm_george:0.5", marta: "ef_dora:0.3+if_sara:0.7", diego: "em_santa:0.4+am_michael:0.6", elena: "ef_dora:0.4+bf_isabella:0.6",
+  leo: "em_alex:0.5+bm_lewis:0.5", farero: "em_santa:0.3+bm_daniel:0.7", aurelio: "em_alex:0.3+am_onyx:0.7", narrateur: "em_santa", ecran: "am_onyx",
 };
 const VITESSE = 0.95;
 const RECETTE = 1; // à augmenter si voix.py change le son : tout est alors réenregistré

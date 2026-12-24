@@ -1,5 +1,5 @@
 // Contrôle tout le contenu, puis fabrique ce qui en découle :
-//   contenu/sommaire.js (chargé au démarrage) et la liste FICHIERS de sw.js.
+//   contenu/sommaire.js (chargé au démarrage), la liste FICHIERS de sw.js, et le lexique du roman.
 // À lancer après chaque changement :   node outils/construire.mjs            (contrôle + fabrication)
 //                                      node outils/construire.mjs --version  (en plus : VERSION + 1 dans sw.js)
 // S'arrête avec une erreur si quelque chose ne va pas : dans ce cas, ne pas pousser.
@@ -17,7 +17,7 @@ const erreurs = [], alertes = [];
 const faute = (ou, quoi) => erreurs.push(`${ou} : ${quoi}`);
 const alerte = (ou, quoi) => alertes.push(`${ou} : ${quoi}`);
 
-["contenu/guides.js", "contenu/villes.js", "contenu/entrees.js", "lecons.js"].forEach(charger);
+["contenu/guides.js", "contenu/villes.js", "contenu/entrees.js", "lecons.js", "contenu/ecrit.js", "contenu/dico.js"].forEach(charger);
 const V = window.VILLES;
 V.forEach((v) => (v.fichiers || []).forEach(charger));
 const G = window.GUIDES, VOIX = window.VOIX;
@@ -43,6 +43,7 @@ function verifierEtape(e, ou) {
   else if (e.type === "paires") { besoin(e.paires.length >= 3 && e.paires.flat().every(plein), "paires vides"); besoin(new Set(e.paires.map((p) => p[1])).size === e.paires.length, `deux traductions identiques : ${e.paires.map((p) => p[1])}`); }
   else if (e.type === "dialogue") { besoin(e.lignes.length >= 3, "trop court"); e.lignes.forEach((l) => { besoin(l.length === 3 && l.every(plein), `réplique incomplète : ${l.join(" | ")}`); besoin(G[e.voix[l[0]]] || VOIX[e.voix[l[0]]], `voix inconnue : ${l[0]}`); }); }
   else if (e.type === "lecture") besoin(plein(e.titre) && plein(e.en) && plein(e.fr), "texte ou traduction vide");
+  else if (e.type === "redaction") verifierRedaction(e, ou);
   else faute(ou, `type inconnu : ${e.type}`);
 }
 // La vraie fonction de l'appli, pour juger les réponses libres comme elle.
@@ -50,6 +51,12 @@ let norm = null;
 {
   const app = lire("app.js"), i = app.indexOf("  const nettoyer"), j = app.indexOf("  function distance(");
   norm = vm.runInContext(`(() => {${app.slice(i, j)}; return norm; })()`, bac);
+}
+function verifierRedaction(e, ou) {
+  if (!plein(e.modele) || !plein(e.modeleFr)) return faute(ou, "petit texte sans modèle");
+  const n = norm(e.modele), nb = e.modele.split(/\s+/).length;
+  if (nb < e.mots) faute(ou, `modèle trop court (${nb} mots pour ${e.mots}) : ${e.titre}`);
+  e.points.forEach(([quoi, re, ex, brut]) => { if (!new RegExp(re, "i").test(n) || (brut && !e.modele.includes(brut))) faute(ou, `le modèle ne coche pas « ${quoi} » (${e.titre})`); if (!plein(ex)) faute(ou, `point sans exemple : ${quoi}`); });
 }
 function verifierMission(q) {
   const m = q.mission; if (!m) return faute(q.id, "pas de mission");
@@ -106,7 +113,9 @@ V.forEach((v) => { if ((v.quartiers || []).length && !(v.prevus || []).length &&
 
 fs.writeFileSync(path.join(RACINE, "contenu/sommaire.js"), `// Fabriqué par outils/construire.mjs : ne pas modifier à la main.\nwindow.SOMMAIRE = ${JSON.stringify(sommaire)};\n`);
 
-const bilan = {};
+// ───────────── Les autres contenus (roman, épisodes, packs…) ─────────────
+const suite = existe("outils/suite.mjs") ? await import("./suite.mjs") : null;
+const bilan = suite ? suite.controler({ window, charger, lire, existe, faute, alerte, vus, cle, plein, RACINE, G, VOIX }) : {};
 
 // ───────────── Les voix : chaque texte dit à voix haute a son enregistrement (outils/voix.mjs) ─────────────
 const { textesDe } = await import("./voix-textes.mjs");

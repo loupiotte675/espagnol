@@ -18,8 +18,9 @@ function chercherTextes(niveau) {
   const charger = (f) => vm.runInContext(fs.readFileSync(path.join(RACINE, f), "utf8"), bac, { filename: f });
   ["contenu/guides.js", "contenu/villes.js", "contenu/entrees.js", "decoupe.js", "lecons.js"].forEach(charger);
   const ville = window.VILLES.find((v) => v.id === niveau); ville.fichiers.forEach(charger);
-  const nv = niveau.toLowerCase();
-  const { cleVoix, phrasesLecture, espagnol } = window.TEXTES_VOIX, { GUIDES } = window;
+  const nv = niveau.toLowerCase(), optionnel = (f) => { if (fs.existsSync(path.join(RACINE, f))) charger(f); };
+  ["roman", "serie", "packs"].forEach((x) => optionnel(`contenu/${x}-${nv}.js`));
+  const { cleVoix, enPhrases, couperChapitre, phrasesLecture, espagnol } = window.TEXTES_VOIX, { GUIDES } = window;
 
   const sortie = new Map(); // « voix|clé » → { voix, cle, texte, paquet }
   const francais = new Set();
@@ -38,6 +39,7 @@ function chercherTextes(niveau) {
     if (e.type === "qcm") { dit(p, g, e.audio); const b = e.choix[e.bonne]; if (espagnol(b, e.choix)) dit(p, g, b); else francais.add(b); }
     if (["ecoute", "dictee", "parler"].includes(e.type)) dit(p, g, e.en);
     if (e.type === "parler") e.en.split(" ").forEach((m) => dit(p, g, m.replace(/[.,!?¡¿]/g, "")));
+    if (e.type === "redaction") phrasesLecture(e.modele).forEach((x) => dit(p, g, x));
     if (e.type === "ecrire" || e.type === "trou") dit(p, g, e.reponses[0]);
     if (e.type === "ordre") dit(p, g, e.mots.join(" "));
     if (e.type === "paires") e.paires.forEach(([en]) => dit(p, g, en));
@@ -64,6 +66,27 @@ function chercherTextes(niveau) {
     });
   });
   (window.TESTS[niveau] || []).forEach((e) => etape(`test-${nv}`, "hugo", e));
+  // Les mots qu'on touche un par un sont dits par la voix du téléphone (trop nombreux pour être enregistrés).
+  ((window.ROMAN || {})[niveau] || []).forEach((c, i) => {
+    const p = `roman-${nv}-${i + 1}`, neufs = window.LECONS.lireMots(c.mots);
+    couperChapitre(c.texte).forEach((b) => {
+      (b.ecran ? b.en : enPhrases(b.en[0])).forEach((x) => dit(p, b.ecran ? "ecran" : "leo", b.ecran ? x.toLowerCase() : x));
+      if (!b.ecran) neufs.forEach((m) => { if (b.en[0].toLowerCase().includes(m.en.toLowerCase())) dit(p, "leo", m.en); });
+    });
+    mots(p, "hugo", neufs);
+    c.questions.trim().split("\n").forEach((l) => { const [consigne, ...choix] = l.split("|").map((s) => s.trim()); etape(p, "hugo", { type: "qcm", consigne, choix, bonne: 0 }); });
+  });
+  // La série : les lieux par le narrateur, chaque réplique par son personnage.
+  const questions = (p, g, t) => t.trim().split("\n").forEach((l) => { const [consigne, ...choix] = l.split("|").map((s) => s.trim()); etape(p, g, { type: "qcm", consigne, choix, bonne: 0 }); });
+  const episode = (p, e) => {
+    const v = Object.fromEntries(e.voix.split(",").map((x) => x.trim().split("=")));
+    e.scenes.forEach((s) => {
+      dit(p, "narrateur", s.lieu.split("|")[0]);
+      s.lignes.trim().split("\n").forEach((l) => { const [q, en] = l.split("|").map((x) => x.trim()); dit(p, v[q] || q, en); });
+    });
+  };
+  ((window.SERIE || {})[niveau] || []).forEach((e, i) => { const p = `serie-${nv}-${i + 1}`; episode(p, e); mots(p, "hugo", window.LECONS.lireMots(e.mots)); questions(p, "hugo", e.questions); });
+  ((window.PACKS || {})[niveau] || []).forEach((k, i) => window.LECONS.pack(k, niveau).forEach((e) => etape(`mots-${nv}-${1 + Math.floor(i / 10)}`, "hugo", e)));
   return { textes: [...sortie.values()], francais: [...francais], VOIX: { ...window.GUIDES, ...window.VOIX } };
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {

@@ -1,6 +1,6 @@
 // Ciudad Estudio (C1), 2/2 : les expressions, les podcasts, le studio TV. Format : voir a1-1.js.
 (() => {
-const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre } = window.EC;
+const { lecon, note, t, q, o, e, dial, lect, dit, choix, libre, redac } = window.EC;
 
 // ───────────────────────────── 4. LE BAR DES EXPRESSIONS ─────────────────────────────
 window.QUARTIERS_C1.push({
@@ -106,6 +106,13 @@ A | No, hijo, no. Una cabra. Se llama Manolo. | Non, mon petit, non. Une chèvre
 Pourquoi Hugo se trompe-t-il ? | Il pense à l'expression | Il entend mal | Il connaît Manolo`),
     }),
     lecon("bar-4", "Les proverbes", "más vale pájaro en mano", {
+      r: redac("Le proverbe", 60, "Choisis un proverbe espagnol et raconte un moment de ta vie qui lui donne raison… ou tort.", [
+      ["Cite le proverbe", "\\b(refran|proverbio|dice[n]?|dicho)\\b", "Mi abuela siempre decía un refrán."],
+      ["Raconte un moment précis", "\\b(una vez|hace \\w+ anos?|cuando|un dia)\\b", "Hace unos años perdí un tren."],
+      ["Relie l'histoire au proverbe", "\\b(por eso|asi que|gracias a|de no haber|si no hubiera|si hubiera)\\b", "Si no hubiera perdido aquel tren, no la habría conocido."],
+      ["Donne ton avis aujourd'hui", "\\b(ahora|hoy|desde entonces|sigo|reconozco|creo)\\b", "Hoy reconozco que tenía razón."]],
+      "Mi abuela repetía siempre el mismo refrán: no hay mal que por bien no venga. A mí me parecía una frase para consolar a los niños. Hace unos años perdí el último tren a Sevilla y tuve que pasar la noche en la estación. Allí, junto a la máquina de café, una desconocida me prestó su manta. Hablamos hasta el amanecer. Si no hubiera perdido aquel tren, nunca la habría conocido. Hoy vivimos juntos y reconozco que mi abuela tenía razón.",
+      "Ma grand-mère répétait toujours le même proverbe : à quelque chose malheur est bon. Cela me semblait une phrase pour consoler les enfants. Il y a quelques années, j'ai raté le dernier train pour Séville et j'ai dû passer la nuit à la gare. Là, près de la machine à café, une inconnue m'a prêté sa couverture. Nous avons parlé jusqu'à l'aube. Si je n'avais pas raté ce train, je ne l'aurais jamais connue. Aujourd'hui, nous vivons ensemble et je reconnais que ma grand-mère avait raison."),
       n: [
         note("On dit souvent <b>seulement le début</b> d'un proverbe : <b>A quien madruga…</b> (Dios le ayuda : le monde appartient à ceux qui se lèvent tôt), <b>Más vale pájaro en mano…</b> (que ciento volando : un tiens vaut mieux…). À l'autre de finir dans sa tête !", "Ya sabes: a quien madruga…", "Tu connais : le monde appartient à ceux…",
           q("Complète : Más vale pájaro en mano…", "que ciento volando | que gato en casa | que Dios le ayuda"),
@@ -220,6 +227,13 @@ Que reconnaît-elle en 1976 ? | L'odeur du pain | Sa maison | Sa mère
 Que révèle la dernière phrase ? | L'exil ne l'a jamais quittée | Elle aime voyager | Elle veut vendre la valise`),
     }),
     lecon("podcast-3", "Vulgariser", "dicho de otro modo", {
+      r: redac("Expliquer simplement", 60, "Explique une chose compliquée (ton métier, un appareil, une science) à quelqu'un qui n'y connaît rien.", [
+      ["Pose une question pour accrocher", "\\b(alguna vez|te has preguntado|sabes|imagina\\w*|por que)\\b", "¿Te has preguntado alguna vez por qué el cielo es azul?"],
+      ["Utilise une image du quotidien", "\\b(como si|es como|parecid[oa] a|imagina\\w*|igual que)\\b", "Imagina una cocina llena de gente."],
+      ["Reformule", "\\b(es decir|o sea|dicho de otro modo|en otras palabras|en pocas palabras)\\b", "Es decir, la luz se divide."],
+      ["Donne l'essentiel à retenir", "\\b(lo importante|en resumen|quedate con|al fin y al cabo|en definitiva)\\b", "Lo importante es esto."]],
+      "¿Te has preguntado alguna vez cómo encuentra tu móvil el camino a casa? Imagina que estás perdido en una plaza y que tres amigos te gritan desde lejos. Si sabes a qué distancia está cada uno, puedes calcular dónde estás tú. Los satélites hacen lo mismo que esos amigos: envían la hora sin parar. Es decir, el teléfono compara relojes, no mapas. Lo importante es que nadie te sigue desde el cielo: eres tú quien escucha.",
+      "T'es-tu déjà demandé comment ton portable trouve le chemin de la maison ? Imagine que tu es perdu sur une place et que trois amis te crient quelque chose de loin. Si tu sais à quelle distance est chacun, tu peux calculer où tu es. Les satellites font comme ces amis : ils envoient l'heure sans arrêt. Autrement dit, le téléphone compare des horloges, pas des cartes. L'important, c'est que personne ne te suit depuis le ciel : c'est toi qui écoutes."),
       n: [
         note("Expliquer simplement : <b>dicho de otro modo</b> (autrement dit), <b>es como si</b> + subjonctif imparfait (c'est comme si), <b>pongamos que</b> (mettons que), <b>a grandes rasgos</b> (dans les grandes lignes), <b>viene a ser</b> (ça revient à).", "Es como si buscaras una aguja en un pajar.", "C'est comme si tu cherchais une aiguille dans une botte de foin.",
           t("Es como si ___ magia. (ser)", "C'est comme si c'était de la magie.", "fuera"),
@@ -418,6 +432,13 @@ Que regrette le père ? | De ne pas avoir appelé | D'avoir vendu la maison | D'
 Où est la clé ? | Au-dessus de la porte | Dans la boîte | Chez le notaire`),
     }),
     lecon("studio-4", "Épisode 4 : El final", "capítulo final", {
+      r: redac("La scène finale", 65, "Écris la dernière scène d'une série : un lieu, deux personnages, un secret révélé.", [
+      ["Plante le décor", "\\b(noche|dia|interior|exterior|llueve|estacion|cocina|puerto|calle|casa|playa)\\b", "Es de noche y llueve en el puerto."],
+      ["Fais parler un personnage", "\\b(dice|pregunta|responde|contesta|susurra|murmura|grita)\\b", "Ella pregunta sin mirarlo."],
+      ["Révèle un secret", "\\b(secreto|la verdad|en realidad|nunca te (dije|conte)|siempre (lo )?(supe|he sabido))\\b", "En realidad, yo escribí la carta."],
+      ["Termine sur une image", "\\b(se apaga|se aleja|cierra|silencio|la puerta|la luz|desaparece|sonrie)\\b", "La luz del faro se apaga."]],
+      "Es de noche y llueve en el puerto. Clara espera bajo un paraguas roto. Llega su hermano, con la misma maleta de hace diez años. Ella pregunta, sin mirarlo, por qué ha vuelto. Él tarda en contestar. En realidad, nunca se fue: alquiló una habitación frente a la casa y la vio crecer desde la ventana. Clara no grita. Le da el paraguas y se aleja despacio bajo la lluvia. Detrás de ella, él sonríe por primera vez. La luz del faro se apaga.",
+      "Il fait nuit et il pleut sur le port. Clara attend sous un parapluie cassé. Son frère arrive, avec la même valise qu'il y a dix ans. Elle demande, sans le regarder, pourquoi il est revenu. Il met du temps à répondre. En réalité, il n'est jamais parti : il a loué une chambre en face de la maison et l'a vue grandir depuis la fenêtre. Clara ne crie pas. Elle lui donne le parapluie et s'éloigne lentement sous la pluie. Derrière elle, il sourit pour la première fois. La lumière du phare s'éteint."),
       n: [
         note("La fin ouverte joue sur les temps : <b>quién nos iba a decir que…</b> (qui aurait cru que), <b>al fin y al cabo</b>, <b>lo que tenga que ser, será</b> (advienne que pourra). <b>Pase lo que pase</b> = quoi qu'il arrive.", "Pase lo que pase, estaré aquí.", "Quoi qu'il arrive, je serai là.",
           t("Pase lo que ___.", "Quoi qu'il arrive.", "pase"),
